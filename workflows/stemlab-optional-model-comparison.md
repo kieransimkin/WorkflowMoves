@@ -16,8 +16,8 @@ accuracy and artistic approval.*
 
 Check the current official StemLab release, imported distribution and command
 help. Inspect `doctor`, `models`, `midi-models` and `evidence-models`; consult
-the matching [evidence](https://github.com/kieransimkin/stemlab/blob/v1.14.4/docs/evidence-models.md)
-and [MIDI](https://github.com/kieransimkin/stemlab/blob/v1.14.4/docs/midi.md)
+the matching [evidence](https://github.com/kieransimkin/stemlab/blob/v1.15.0/docs/evidence-models.md)
+and [MIDI](https://github.com/kieransimkin/stemlab/blob/v1.15.0/docs/midi.md)
 contracts. The `all` extra omits specialist alignment, MIDI, evidence and
 research extras. Audit every declared extra rather than treating `all` as a
 complete installation.
@@ -38,6 +38,14 @@ exercise the actual StemLab adapter on a bounded authorised input. Preserve
 failure logs and unsupported/platform/licence states. A registry entry for an
 external command does not mean the upstream application is provisioned.
 
+StemLab 1.15.0 also reads selected evidence-worker defaults from the trusted
+host's `STEMLAB_PROJECT_BACKENDS` inventory. CLI, Python and MCP evidence jobs
+can therefore share the same qualified worker/checkpoint bindings. Set that
+absolute private inventory path before starting the host; explicit CLI/API
+mappings win. It enables no additional model, download or device choice.
+Remote MCP requests still cannot supply executable or model paths. Keep
+running services' startup state distinct from a saved future configuration.
+
 Keep the machine-specific inventory in `Tools/StemLab-optional-backends.json`
 or the job's configured private inventory. Record model ID, worker Python,
 checkpoint path, terms, status, verification receipt and unavailable reason.
@@ -49,7 +57,7 @@ arguments rather than relying on the interactive shell's `PYTHONPATH`.
 
 | Question | Independent evidence to compare | Source and acceptance |
 | --- | --- | --- |
-| Word onsets, releases and missing lyrics | Faster Whisper recognition, stable-ts known-text alignment, bounded wav2vec2 CTC and Qwen; HeartTranscriptor where provisioned | Exact canonical occurrences on master-aligned lead/full vocals and master context; score onsets and releases separately; repeat doubtful crop edges; preserve unmatched words |
+| Word onsets, releases and missing lyrics | Faster Whisper recognition, stable-ts, wav2vec2 CTC, Qwen and Parakeet CTC; SOFA-SynthGT for eligible non-commercial research; HeartTranscriptor where provisioned | Exact canonical occurrences on master-aligned lead/full vocals and master context; score onsets and releases separately; retain CTC emission-duration flags and SOFA native phonemes; repeat doubtful crop edges; preserve unmatched words |
 | Vocal entrances, gaps and sustained releases | FireRed AED, vocal waveform/energy and SwiftF0 beside word estimates | Activity/pitch supports inspection, with source/frame mapping; neither supplies missing words nor establishes silence alone |
 | Beats, tempo changes and rhythmic cuts | Beat This, BeatNet, Beat Transformer and eligible Vamp evidence on master and labelled percussion | Compare half/double tempo, phase and fixed-grid residuals; one vote per detector family per cluster |
 | Pitched notes and instrument parts | Basic Pitch on pitched stems; Transkun and high-resolution piano transcription on piano; MR-MT3 and YourMT3 on the mix | Reuse saved separation; compare onset/release, pitch and instrument identity on suitable sources; estimated MIDI parts are distinct from audio stems |
@@ -80,6 +88,43 @@ to new directories, with per-model raw artifacts and logs. Preserve canonical
 masters, approved lyrics, timings and previous results. The default offline
 guard remains in force; explicitly provision useful authorised checkpoints
 before running a selected model.
+
+## Compare Parakeet and SOFA on bounded known text
+
+Use `parakeet_ctc` for English excerpts up to 360 seconds and `sofa_synthgt`
+for English excerpts up to 30 seconds. Both require the exact supplied lyrics
+for the excerpt. Preserve the original recording hash and exact source-frame
+crop origin; add that origin once when moving excerpt evidence to the master.
+SOFA needs a reviewed local source/checkpoint bundle and a compatible isolated
+worker. Its SynthGT checkpoint is CC-BY-NC-SA-4.0 and remains an explicit
+research selection, outside normal production defaults. Unknown words need
+reviewed pronunciation overrides; never silently skip or respell them.
+
+With the trusted host inventory configured, the existing commands resolve the
+selected workers. Otherwise supply native `--backend-python` and `--model-path`
+arguments explicitly:
+
+```text
+stemlab evidence vocal-excerpt.wav --output aligner-comparison --model qwen_forced_aligner --model parakeet_ctc --canonical-text excerpt-lyrics.txt --device cpu
+stemlab evidence vocal-excerpt.wav --output sofa-research-comparison --model sofa_synthgt --canonical-text excerpt-lyrics.txt --device cpu
+```
+
+The second command is for an explicitly eligible research comparison. Keep each
+raw `alignment.json` and SOFA's `phonemes.json`, pronunciation choices and phone
+to canonical-word occurrence mapping. Parakeet's minimal CTC token activations
+can be brief spikes inside longer words; retain
+`ctc_token_occupancy_not_phonetic_duration`. These spans do not independently
+establish acoustic releases or complete word-highlighting durations.
+
+![Actual four-model word candidates on one synthetic speech recording](https://raw.githubusercontent.com/kieransimkin/stemlab/v1.15.0/examples/known-text-aligners/comparison.png)
+
+*Actual native CPU outputs: Parakeet, SOFA, retained Qwen and wav2vec2 CTC on
+the same seven-word synthetic recording. Pairwise disagreement is not accuracy;
+startup plus inference timings are not a controlled speed ranking.*
+[Exact synthetic audio and numerical comparison](https://github.com/kieransimkin/stemlab/tree/v1.15.0/examples/known-text-aligners).
+The static result chart explains the experiment; use the existing word-audition
+demonstration below for listening review. A terminal-loading video adds no
+useful timing evidence. Read the [native setup and limits](https://github.com/kieransimkin/stemlab/blob/v1.15.0/docs/known-text-aligners.md).
 
 ## Evaluate before choosing or combining
 

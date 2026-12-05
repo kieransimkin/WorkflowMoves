@@ -12,3 +12,10 @@ Preserve canonical clocks/lyrics, checkpoint terms, active resource ownership,
 cost limits and listening review. Repeat crops/stems share one model family;
 more models do not automatically justify averaging their timestamps. Quiet or
 read-only jobs reuse only evidence within their existing scope.
+
+For supplied English lyrics, compare Parakeet CTC (up to 360 seconds) and,
+only for eligible non-commercial research, SOFA-SynthGT (up to 30 seconds).
+Retain native phonemes/pronunciations and exact excerpt-to-master mapping;
+CTC token spikes do not establish complete word duration. Trusted host inventory
+bindings can serve CLI, Python and MCP evidence jobs without exposing executable
+paths as remote request inputs. Verify the current host and reuse saved results.
