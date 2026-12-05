@@ -6,9 +6,22 @@ gates and a separate candidate-analysis index. Retain partial artist decisions
 and older reviewed drafts. Preserve StemLab 1.15.1 Qwen timestamp-repair flags
 and treat unaudited legacy edges as comparisons. Focused additive routes retain
 the exact 0.1.76 comparison-guide predecessor and surrounding project text.
+Complete editable candidates use the native combined line/word contract with
+source-frame round-trip checks. Preserve native worker ownership through
+transient progress-file failures and retain unsupported canonical occurrences.
 The guide includes labelled contract and native-audition media; private songs,
 timings and runtime paths are not included. Installation grants no extra
 inference, model-download, service-restart, publication or adoption authority.
+
+# WorkflowMoves v0.1.77
+
+Carry fractional position, translation and scale through native FrameRudiments
+sampling for cameras, sprites, particles and every supported motion-control
+input. Add a focused guarded route into the render workflow, portable skill
+and project instructions, preserving surrounding text and frozen jobs. Include
+actual60fps native camera/rain/grouped-reveal media and a real GPU4K qualification.
+Keep continuous control interpolation distinct from deliberate discrete events,
+lyric timing approval, perceptual review and final-resolution throughput.
 
 # WorkflowMoves v0.1.76
 
