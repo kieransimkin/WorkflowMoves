@@ -6,6 +6,9 @@ Destination surfaces: {platform, format, aspect/dimensions, crops and overlay ev
 Audience/listening objective: {audience, emotional promise, intended next action}.
 Scope/resources: {full song or excerpt, duration, budget/tool constraints}.
 
+Lyric container: {required asset ID, individual imagegen baseline/prompt/reference hashes, alpha and inner reading bounds}.
+Native lettering: {pinned cleared font; bevel and drop-shadow settings; entrance/hold/clear; longest-phrase and small-view review}.
+
 ## Source and creative brief
 
 | Evidence ID | Exact source / media hash / date | Authority and useful finding | Decision or remaining uncertainty |

@@ -8,6 +8,10 @@ WorkflowMoves is the guarded workflow layer of the DanceFlow ecosystem. It packa
 
 The public repository contains only reusable workflow material. Song audio, artwork, reports, credentials, correspondence, private coordination and rights evidence remain outside it.
 
+## Generated lyric containers
+
+Every new or revised lyric video uses an individual generated carrier with editable native words and appropriate bevel and drop shadow. [Illustrated production contract](workflows/generated-lyric-containers.md). Preview and apply `generated-lyric-containers-routes.json`, then verify the repeat preview is current.
+
 ## What it adds
 
 - **Guarded installation.** `install.py` validates every selected route before it writes, preserves surrounding text and stops on an unknown or edited managed block.

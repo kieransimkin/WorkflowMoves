@@ -1,0 +1,96 @@
+[
+  {
+    "target": "skill-source/storyboard-lyric-videos/SKILL.md",
+    "source": "skills/storyboard-lyric-videos/SKILL.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.73/skills/storyboard-lyric-videos/SKILL.md"
+    ]
+  },
+  {
+    "target": ".agents/skills/storyboard-lyric-videos/SKILL.md",
+    "source": "skills/storyboard-lyric-videos/SKILL.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.73/skills/storyboard-lyric-videos/SKILL.md"
+    ]
+  },
+  {
+    "target": "skill-source/storyboard-lyric-videos/references/asset-preparation.md",
+    "source": "skills/storyboard-lyric-videos/references/asset-preparation.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.73/skills/storyboard-lyric-videos/references/asset-preparation.md"
+    ]
+  },
+  {
+    "target": ".agents/skills/storyboard-lyric-videos/references/asset-preparation.md",
+    "source": "skills/storyboard-lyric-videos/references/asset-preparation.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.73/skills/storyboard-lyric-videos/references/asset-preparation.md"
+    ]
+  },
+  {
+    "target": "skill-source/storyboard-lyric-videos/assets/storyboard-template.md",
+    "source": "skills/storyboard-lyric-videos/assets/storyboard-template.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.73/skills/storyboard-lyric-videos/assets/storyboard-template.md"
+    ]
+  },
+  {
+    "target": ".agents/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+    "source": "skills/storyboard-lyric-videos/assets/storyboard-template.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.73/skills/storyboard-lyric-videos/assets/storyboard-template.md"
+    ]
+  },
+  {
+    "target": "Workflows/lyric-video-storyboarding.md",
+    "source": "workflows/lyric-video-storyboarding.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.73/workflows/lyric-video-storyboarding.md"
+    ]
+  },
+  {
+    "target": "Workflows/generated-lyric-containers.md",
+    "source": "workflows/generated-lyric-containers.md",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/media/lyric-container-layers.svg",
+    "source": "workflows/media/lyric-container-layers.svg",
+    "mode": "copy"
+  },
+  {
+    "target": "AGENTS.md",
+    "source": "rules/generated-lyric-containers.md",
+    "mode": "insert",
+    "anchor": "## Target at least 60 fps",
+    "identity": "## Generate lyric containers and style editable words"
+  },
+  {
+    "target": "Workflows/framerudiments-rendering.md",
+    "source": "rules/generated-lyric-containers.md",
+    "mode": "insert",
+    "anchor": "## Choose rendering and visualisation features",
+    "identity": "## Generate lyric containers and style editable words"
+  },
+  {
+    "target": "skill-source/render-bpm-cue-videos/SKILL.md",
+    "source": "rules/generated-lyric-containers.md",
+    "mode": "insert",
+    "anchor": "## Choose rendering and visualisation features",
+    "identity": "## Generate lyric containers and style editable words"
+  },
+  {
+    "target": ".agents/skills/render-bpm-cue-videos/SKILL.md",
+    "source": "rules/generated-lyric-containers.md",
+    "mode": "insert",
+    "anchor": "## Choose rendering and visualisation features",
+    "identity": "## Generate lyric containers and style editable words"
+  }
+]

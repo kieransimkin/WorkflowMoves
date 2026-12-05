@@ -1,3 +1,7 @@
+# WorkflowMoves v0.1.74
+
+Require an individually image-generated lyric container with separate native editable lettering, appropriate bevel and drop shadow, and delivered/small-size review. Add a focused guarded installer, preserve exact predecessor bytes, and carry the requirement through storyboarding, asset preparation, the template and rendering entrypoints. Materials remain campaign-specific; existing accepted films and publication gates are preserved.
+
 # WorkflowMoves v0.1.73
 
 Add platform-specific Shorts learning, controlled opening-test contracts and a
