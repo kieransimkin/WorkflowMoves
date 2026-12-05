@@ -69,6 +69,10 @@ Use the task's real resource limits. Preserve an active render's GPU and
 frozen files. Select CPU, bounded threads and sequential heavyweight workers
 when needed. Record elapsed startup-plus-inference time, source view and
 failure logs. Check disk activity before declaring a quiet process stalled.
+Preflight a newly created temporary directory and a temporary file in the
+actual model-cache location from the worker's execution context. A plain
+parent-directory write is insufficient. Resolve a denied cache/temp write
+through the project's authorised recovery route before expensive inference.
 Keep native children owned through exit if a progress write fails. Windows
 readers can briefly deny an atomic rename; use bounded retries, preserve
 the previous record and inspect retained native outputs before resuming.
