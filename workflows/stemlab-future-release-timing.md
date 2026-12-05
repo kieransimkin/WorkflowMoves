@@ -69,6 +69,10 @@ Use the task's real resource limits. Preserve an active render's GPU and
 frozen files. Select CPU, bounded threads and sequential heavyweight workers
 when needed. Record elapsed startup-plus-inference time, source view and
 failure logs. Check disk activity before declaring a quiet process stalled.
+Keep native children owned through exit if a progress write fails. Windows
+readers can briefly deny an atomic rename; use bounded retries, preserve
+the previous record and inspect retained native outputs before resuming.
+Metadata failure must not abandon a weighted worker or trigger duplicate inference.
 Keep weights and model-specific caches under the owning project's ignored
 `models/`; this guide grants no new download, credit, upload or spending scope.
 
