@@ -24,7 +24,8 @@
     "source": "workflows/lyric-video-storyboarding.md",
     "mode": "copy",
     "previous_sources": [
-      "previous/0.1.72/workflows/lyric-video-storyboarding.md"
+      "previous/0.1.72/workflows/lyric-video-storyboarding.md",
+      "previous/0.1.73/workflows/lyric-video-storyboarding.md"
     ]
   },
   {

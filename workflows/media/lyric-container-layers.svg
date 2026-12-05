@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-label="Three layers: generated blank carrier, editable native lyrics, reviewed composite">
+<rect width="1100" height="430" fill="#07162b"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#eefcf8">
+<text x="550" y="48" font-size="28">Generate the carrier. Keep the words editable.</text>
+<g stroke="#59dabe" stroke-width="3" fill="#163a4b"><path d="M50 150 Q165 116 310 150 L320 230 Q160 210 40 230Z"/><path d="M780 150 Q920 116 1050 150 L1060 230 Q900 210 770 230Z"/></g>
+<text x="180" y="100" font-size="21">Generated blank carrier</text><text x="550" y="100" font-size="21">Native font and effects</text><text x="915" y="100" font-size="21">Reviewed composite</text>
+<text x="550" y="195" font-size="29" stroke="#0b0c21" stroke-width="1">Editable lyrics</text><text x="915" y="195" font-size="29" stroke="#0b0c21" stroke-width="1">Editable lyrics</text>
+<text x="365" y="195" font-size="40">+</text><text x="725" y="195" font-size="40">→</text>
+<text x="180" y="290" font-size="18">Actual individual imagegen asset</text><text x="550" y="290" font-size="18">Shallow bevel + soft shadow</text><text x="915" y="290" font-size="18">Delivery size + small-size review</text>
+<text x="550" y="365" font-size="17" fill="#a9c5d4">Schematic illustration only • preserve source timing, alpha, contrast and 60 fps motion</text></g></svg>

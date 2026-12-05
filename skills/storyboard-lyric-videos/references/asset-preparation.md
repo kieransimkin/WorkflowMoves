@@ -32,6 +32,12 @@ For an online reference, retain original item page and direct file URLs, creator
 
 Each asset's prompt pack needs a reference table: `R1`, exact file/hash, origin/licence, visual role, borrow these details, do not borrow these details, attachment order, and any provider-specific mapping. Provide the actual images alongside the table or linked local thumbnails. If one image supplies palette and another supplies shape, say so in every prompt. Identify one stable named subject per character reference; avoid passing a multi-view character sheet to a video route that may interpret its views as multiple people. Select the appropriate single view instead.
 
+## Required generated lyric container
+
+For every new or revised lyric video or lyric visualiser, make a required individual image-generated lyric container and keep the sung words in a separate native editable font layer. Apply appropriate material styling including shallow bevel and drop shadow, omit a plain native panel, and inspect both layers together at delivery and small viewing sizes. A prompt, flat rectangle or composite contact sheet cannot replace the container baseline. Preserve explicit later artist direction. See [the generated-container production contract](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/generated-lyric-containers.md).
+
+Register the carrier, quiet inner reading bounds, alpha, source-clocked reveal/hold/clear, font identity and glyph-effect settings. Generate a blank asset without words; typography remains native. Validate geometry against actual reference photographs rather than remembered model details, including small identity features and their correct placement.
+
 ## Detailed prompts for every generated asset
 
 Complete [the per-asset template](../assets/asset-prompt-template.md) before the first generation call. For each asset and required distinct variant, write fully populated Seedance, Nano Banana and GPT prompt files; template placeholders or a generic campaign-wide style paragraph do not satisfy this step.
