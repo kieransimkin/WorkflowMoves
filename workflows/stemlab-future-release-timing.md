@@ -124,10 +124,17 @@ review LRC. Retain source/lyric hashes and a batch index with completed,
 failed, unavailable, restricted and held states. A completed analysis can
 still have a held export.
 
-StemEdit's separate word import requires observed starts and ends inside
-existing timed lyric lines. Import a complete line LRC before a complete word
-track. A diagnostic word JSON containing untimed canonical occurrences is
-review evidence; resolve those holds before importing a full word track.
+For complete editable candidates, prefer the native combined line and word
+LRC contract. Round-trip it through the native parser and verify canonical
+text, every source-frame boundary and any artist visibility override. Keep
+the original line-only and word JSON evidence. StemEdit's separate word
+import requires observed starts and ends inside existing timed lyric lines;
+diagnostic JSON with untimed occurrences remains review evidence until the
+holds are resolved. A parser check does not establish listening approval.
+
+![Actual native combined line and word LRC import/export controls](https://raw.githubusercontent.com/kieransimkin/stemlab/v1.15.0/docs/screenshots/stemedit-combined-lrc.png)
+
+*Existing interface on a synthetic fixture, separate from release listening QA.*
 
 In My Songs, use a separate candidate-analysis index at
 `Releases/lyric-timing-analysis-registry.json`. Bind every entry to the actual
