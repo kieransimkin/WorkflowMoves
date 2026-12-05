@@ -1,4 +1,4 @@
-# WorkflowMoves v0.1.77
+# WorkflowMoves v0.1.78
 
 Add a forthcoming-release lyric-timing procedure with approved-manual exclusions,
 source/clock checks, independent model comparison, native complete-word/line
