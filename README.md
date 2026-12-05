@@ -302,6 +302,16 @@ The existing assess-visual-identity skill now routes still-image measurements th
 Generated inputs; rendered results belong to each experiment. [Playable pipeline demo with transcript](https://kieransimkin.github.io/DanceFlow/framerudiments.html).
 
 
+## Optional StemLab model comparisons
+
+The [optional-model comparison workflow](workflows/stemlab-optional-model-comparison.md)
+covers all declared extras, isolated compatible workers, actual adapter
+verification and broad comparisons across lyrics, activity, pitch, beats,
+MIDI, sections and harmony. Preserve every model's source-bound result and
+disagreement before selecting or combining evidence. Preview the focused
+`stemlab-optional-model-routes.json` installer before applying it; it preserves
+the current launcher, local worker inventory and surrounding workflow text.
+
 ## Full ecosystem release and capability routes
 
 `ecosystem-preflight-routes.json` adds the shared release preflight, complete capability references and full FrameRudiments compositor guide, plus additive root/skill discovery blocks. Preview with `python install.py --root WORKSPACE --routes ecosystem-preflight-routes.json --check`, inspect the receipt, then apply that same manifest and verify a second check reports current. The runtime checker and package installations remain separate from this guarded text installer. Existing model/asset data, job schedules, stop rules and public-save gates are preserved.
