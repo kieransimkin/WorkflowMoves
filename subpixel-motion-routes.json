@@ -1,0 +1,10 @@
+[
+  {"target":"Workflows/subpixel-motion.md","source":"workflows/subpixel-motion.md","mode":"copy"},
+  {"target":"Workflows/media/subpixel-meteor.png","source":"workflows/media/subpixel-meteor.png","mode":"copy"},
+  {"target":"Workflows/media/subpixel-meteor.mp4","source":"workflows/media/subpixel-meteor.mp4","mode":"copy"},
+  {"target":"Workflows/media/subpixel-rain-qualification.json","source":"workflows/media/subpixel-rain-qualification.json","mode":"copy"},
+  {"target":"AGENTS.md","source":"fragments/subpixel-motion.md","mode":"insert","anchor":"## Target at least 60 fps","identity":"## Preserve fractional movement"},
+  {"target":"Workflows/framerudiments-rendering.md","source":"fragments/subpixel-motion.md","mode":"insert","anchor":"## Choose foreground or operating-system render ownership","identity":"## Preserve fractional movement"},
+  {"target":"skill-source/render-bpm-cue-videos/SKILL.md","source":"fragments/subpixel-motion.md","mode":"insert","anchor":"## Establish timing authority","identity":"## Preserve fractional movement"},
+  {"target":".agents/skills/render-bpm-cue-videos/SKILL.md","source":"fragments/subpixel-motion.md","mode":"insert","anchor":"## Establish timing authority","identity":"## Preserve fractional movement"}
+]

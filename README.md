@@ -8,6 +8,16 @@ WorkflowMoves is the guarded workflow layer of the DanceFlow ecosystem. It packa
 
 The public repository contains only reusable workflow material. Song audio, artwork, reports, credentials, correspondence, private coordination and rights evidence remain outside it.
 
+## Subpixel movement
+
+The [fractional-motion workflow](workflows/subpixel-motion.md) keeps camera and
+layer positions/scales continuous through FrameRudiments0.4.56+ sampling,
+including DanceRudiments, recording, FFT/peak and keyframe controls. Inspect the
+[actual native60fps demonstration](workflows/media/subpixel-meteor.mp4).
+Preview `subpixel-motion-routes.json` with `--check`, apply the reviewed plan and
+require a repeat preview to be current. This preserves frozen jobs and does not
+claim adoption by another running chat or real-time4K60 performance.
+
 ## Generated lyric containers
 
 Every new or revised lyric video uses an individual generated carrier with editable native words and appropriate bevel and drop shadow. [Illustrated production contract](workflows/generated-lyric-containers.md). Preview and apply `generated-lyric-containers-routes.json`, then verify the repeat preview is current.
