@@ -1,0 +1,5 @@
+[
+  {"target":"Workflows/stemlab-future-release-timing.md","source":"workflows/stemlab-future-release-timing.md","mode":"copy"},
+  {"target":"Workflows/media/stemlab-model-comparison.svg","source":"workflows/media/stemlab-model-comparison.svg","mode":"copy"},
+  {"target":"Workflows/lyric-timing-review.md","source":"fragments/stemlab-future-release-timing.md","mode":"insert","anchor":"## Establish the recording and the words","identity":"## Forthcoming releases without approved manual lyric timing"}
+]

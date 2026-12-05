@@ -128,6 +128,12 @@ useful timing evidence. Read the [native setup and limits](https://github.com/ki
 
 ## Evaluate before choosing or combining
 
+For an authorised catalogue batch, use the
+[forthcoming-release timing procedure](stemlab-future-release-timing.md).
+Exclude approved manually corrected timing and keep a separate source-bound
+candidate index. Preserve earlier artist decisions and reviewed candidates;
+new model output or a newer analysis date alone does not approve replacement.
+
 Compare the same recording, occurrence and sample bounds. Retain source hash,
 rate/frame count, input view, model family/checkpoint, crop/context and
 crop-to-master mapping. Alternate crops and stems from one checkpoint remain
@@ -144,6 +150,14 @@ Do not average every timestamp or select a model solely by its whole-song
 match score. A forced match can attach supplied words to the wrong repetition
 or follow a crop edge. More independent evidence helps expose these failures;
 it does not guarantee a better combined track.
+
+StemLab 1.15.1 also retains Qwen's raw predictions before upstream timestamp
+repair. Changed edges can include interpolation and carry review flags;
+canonical reconciliation preserves those flags. Keep them in ensemble
+observations so repaired estimates cannot count as clean corroboration. An
+unavailable audit is explicit. Older reports without the audit remain useful
+comparisons but cannot establish whether returned edges were repaired.
+[Audit fields, synthetic example and limits](https://github.com/kieransimkin/stemlab/blob/v1.15.1/docs/evidence-models.md#qwen-timestamp-repair-provenance).
 
 The [published crop experiment](https://kieransimkin.co.uk/2026/11/13/when-the-word-moves-with-the-crop/)
 shows why repeated crop checks and separate word/line policies matter. Retain
