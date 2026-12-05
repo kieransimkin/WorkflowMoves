@@ -124,6 +124,11 @@ review LRC. Retain source/lyric hashes and a batch index with completed,
 failed, unavailable, restricted and held states. A completed analysis can
 still have a held export.
 
+StemEdit's separate word import requires observed starts and ends inside
+existing timed lyric lines. Import a complete line LRC before a complete word
+track. A diagnostic word JSON containing untimed canonical occurrences is
+review evidence; resolve those holds before importing a full word track.
+
 In My Songs, use a separate candidate-analysis index at
 `Releases/lyric-timing-analysis-registry.json`. Bind every entry to the actual
 master and lyric snapshot, result paths and review state. Keep it separate
