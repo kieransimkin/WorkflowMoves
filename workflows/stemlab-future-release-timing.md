@@ -82,11 +82,13 @@ times are not a model speed ranking.
 
 If an aligner rejects text containing an unsupported token, inspect the exact
 local tokenizer and identify the affected canonical occurrence. Keep the
-failure and the original wording. When useful, retry supported line blocks
-around it with observed audio boundaries, exact source-frame mappings and
-explicit search context. Do not silently spell out a number or discard a word
-to make the backend pass. One rejected line need not remove the rest of a
-recording from comparison; recovered blocks remain the same model family.
+failure and the original wording. When useful, retry supported line or word
+blocks around it with observed audio boundaries, exact source-frame and
+canonical-occurrence mappings, and explicit search context. An omitted token
+stays untimed in that model's complete canonical inventory. Do not silently
+spell out a number or discard a word to make the backend pass. One rejected
+token need not remove the rest of a recording from comparison; recovered
+blocks remain the same model family.
 
 Use native `lyric-ensemble` to select source-bound observed edges. Replay
 suspect crop edges with more real context and retain the alternatives. Never
