@@ -1,7 +1,7 @@
 [
-  {"target":"Workflows/stemlab-optional-model-comparison.md","source":"workflows/stemlab-optional-model-comparison.md","mode":"copy"},
+  {"target":"Workflows/stemlab-optional-model-comparison.md","source":"workflows/stemlab-optional-model-comparison.md","mode":"copy","previous_source":"previous/0.1.75/workflows/stemlab-optional-model-comparison.md"},
   {"target":"Workflows/media/stemlab-model-comparison.svg","source":"workflows/media/stemlab-model-comparison.svg","mode":"copy"},
-  {"target":"Workflows/lyric-timing-review.md","source":"fragments/stemlab-optional-model-comparison.md","mode":"insert","anchor":"## Establish the recording and the words","identity":"## Compare relevant optional StemLab models"},
-  {"target":"Workflows/ecosystem-tool-workflows.md","source":"fragments/stemlab-optional-model-comparison.md","mode":"insert","anchor":"### DanceRudiments","identity":"## Compare relevant optional StemLab models"},
-  {"target":"Workflows/scheduled-danceflow-tool-use.md","source":"fragments/stemlab-optional-model-comparison.md","mode":"insert","anchor":"## Apply the plan to the job","identity":"## Compare relevant optional StemLab models"}
+  {"target":"Workflows/lyric-timing-review.md","source":"fragments/stemlab-optional-model-comparison.md","mode":"insert","anchor":"## Establish the recording and the words","identity":"## Compare relevant optional StemLab models","previous_source":"previous/0.1.75/fragments/stemlab-optional-model-comparison.md"},
+  {"target":"Workflows/ecosystem-tool-workflows.md","source":"fragments/stemlab-optional-model-comparison.md","mode":"insert","anchor":"### DanceRudiments","identity":"## Compare relevant optional StemLab models","previous_source":"previous/0.1.75/fragments/stemlab-optional-model-comparison.md"},
+  {"target":"Workflows/scheduled-danceflow-tool-use.md","source":"fragments/stemlab-optional-model-comparison.md","mode":"insert","anchor":"## Apply the plan to the job","identity":"## Compare relevant optional StemLab models","previous_source":"previous/0.1.75/fragments/stemlab-optional-model-comparison.md"}
 ]

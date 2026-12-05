@@ -312,6 +312,11 @@ disagreement before selecting or combining evidence. Preview the focused
 `stemlab-optional-model-routes.json` installer before applying it; it preserves
 the current launcher, local worker inventory and surrounding workflow text.
 
+The guide includes StemLab 1.15.0 Parakeet CTC and SOFA-SynthGT, with actual
+synthetic comparison media, trusted host bindings for CLI/API/MCP, explicit
+non-commercial eligibility, native phoneme retention and CTC duration limits.
+Exact 0.1.75 predecessors support guarded upgrades while retaining local edits.
+
 ## Full ecosystem release and capability routes
 
 `ecosystem-preflight-routes.json` adds the shared release preflight, complete capability references and full FrameRudiments compositor guide, plus additive root/skill discovery blocks. Preview with `python install.py --root WORKSPACE --routes ecosystem-preflight-routes.json --check`, inspect the receipt, then apply that same manifest and verify a second check reports current. The runtime checker and package installations remain separate from this guarded text installer. Existing model/asset data, job schedules, stop rules and public-save gates are preserved.

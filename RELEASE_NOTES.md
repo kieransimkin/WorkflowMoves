@@ -1,3 +1,14 @@
+# WorkflowMoves v0.1.76
+
+Extend StemLab comparison guidance for the 1.15.0 Parakeet CTC and
+SOFA-SynthGT integrations. Retain actual synthetic result media, native phoneme
+and pronunciation evidence, separate onset/release review, CTC emission-duration
+limits and explicit non-commercial eligibility. Trusted host inventory bindings
+serve future CLI, Python and MCP evidence requests. Guarded routes preserve
+exact 0.1.75 predecessors, surrounding project text and private runtime paths.
+This release adds no inference, service restart, publication or model-download
+authority to an existing job.
+
 # WorkflowMoves v0.1.75
 
 Add optional StemLab dependency and comparison guidance with a focused additive
