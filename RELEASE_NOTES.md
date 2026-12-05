@@ -1,3 +1,13 @@
+# WorkflowMoves v0.1.77
+
+Carry fractional position, translation and scale through native FrameRudiments
+sampling for cameras, sprites, particles and every supported motion-control
+input. Add a focused guarded route into the render workflow, portable skill
+and project instructions, preserving surrounding text and frozen jobs. Include
+actual60fps native camera/rain/grouped-reveal media and a real GPU4K qualification.
+Keep continuous control interpolation distinct from deliberate discrete events,
+lyric timing approval, perceptual review and final-resolution throughput.
+
 # WorkflowMoves v0.1.76
 
 Extend StemLab comparison guidance for the 1.15.0 Parakeet CTC and
