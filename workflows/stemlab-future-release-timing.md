@@ -27,7 +27,9 @@ duration alone does not prove stem identity: retain its hash-matched source,
 separation clock contract or measured mapping. Keep crop offsets explicit.
 
 When recovering lyrics from an authorised service, retain the actual lyric
-field and its owned song identity. Save any tag-free derivative separately.
+field and its owned song identity. Exclude interactive controls such as an
+expanded field's More/Less button from the lyric-only derivative; retain the
+raw container and document the exclusion. Save any tag-free derivative separately.
 For an edited master, verify the relevant source passages and keep partial
 matches distinct from whole-programme identity. Written lyrics, free ASR and
 performed wording answer different questions; retain omitted or disputed
