@@ -80,6 +80,14 @@ word populations, onset and release disagreement, coverage and tail values.
 Disagreement is not error against annotated truth, and uncontrolled wall
 times are not a model speed ranking.
 
+If an aligner rejects text containing an unsupported token, inspect the exact
+local tokenizer and identify the affected canonical occurrence. Keep the
+failure and the original wording. When useful, retry supported line blocks
+around it with observed audio boundaries, exact source-frame mappings and
+explicit search context. Do not silently spell out a number or discard a word
+to make the backend pass. One rejected line need not remove the rest of a
+recording from comparison; recovered blocks remain the same model family.
+
 Use native `lyric-ensemble` to select source-bound observed edges. Replay
 suspect crop edges with more real context and retain the alternatives. Never
 interpolate missing words or lines, spread them uniformly, snap them to beats
