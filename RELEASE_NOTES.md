@@ -1,3 +1,13 @@
+# WorkflowMoves v0.1.75
+
+Add optional StemLab dependency and comparison guidance with a focused additive
+installer, illustrated worker isolation and the actual word-audition media.
+Audit specialist extras beyond `all`, keep incompatible workers separate and
+verify real adapter outputs. Compare all relevant eligible independent models
+on a shared source clock while preserving per-family evidence, crop checks,
+canonical lyrics, checkpoint terms and resource ownership. Local worker paths,
+private media and installation receipts remain outside the package.
+
 # WorkflowMoves v0.1.74
 
 Require an individually image-generated lyric container with separate native editable lettering, appropriate bevel and drop shadow, and delivered/small-size review. Add a focused guarded installer, preserve exact predecessor bytes, and carry the requirement through storyboarding, asset preparation, the template and rendering entrypoints. Materials remain campaign-specific; existing accepted films and publication gates are preserved.
