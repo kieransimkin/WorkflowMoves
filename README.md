@@ -317,6 +317,16 @@ synthetic comparison media, trusted host bindings for CLI/API/MCP, explicit
 non-commercial eligibility, native phoneme retention and CTC duration limits.
 Exact 0.1.75 predecessors support guarded upgrades while retaining local edits.
 
+For authorised catalogue work, the [forthcoming-release timing procedure](workflows/stemlab-future-release-timing.md)
+protects approved manual timing, retains a source-bound candidate index,
+compares useful independent families and holds incomplete word/line exports.
+It also preserves StemLab 1.15.1 Qwen timestamp-repair flags; older unaudited
+edges remain comparison evidence. Preview `stemlab-future-timing-routes.json`
+and the updated optional-model routes before applying them. Exact 0.1.76
+predecessor bytes keep the comparison-guide upgrade guarded. No catalogue
+sweep, model download, runtime restart or timing adoption is authorised by
+installing the guidance.
+
 ## Full ecosystem release and capability routes
 
 `ecosystem-preflight-routes.json` adds the shared release preflight, complete capability references and full FrameRudiments compositor guide, plus additive root/skill discovery blocks. Preview with `python install.py --root WORKSPACE --routes ecosystem-preflight-routes.json --check`, inspect the receipt, then apply that same manifest and verify a second check reports current. The runtime checker and package installations remain separate from this guarded text installer. Existing model/asset data, job schedules, stop rules and public-save gates are preserved.

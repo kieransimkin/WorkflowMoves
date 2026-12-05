@@ -1,3 +1,15 @@
+# WorkflowMoves v0.1.77
+
+Add a forthcoming-release lyric-timing procedure with approved-manual exclusions,
+source/clock checks, independent model comparison, native complete-word/line
+gates and a separate candidate-analysis index. Retain partial artist decisions
+and older reviewed drafts. Preserve StemLab 1.15.1 Qwen timestamp-repair flags
+and treat unaudited legacy edges as comparisons. Focused additive routes retain
+the exact 0.1.76 comparison-guide predecessor and surrounding project text.
+The guide includes labelled contract and native-audition media; private songs,
+timings and runtime paths are not included. Installation grants no extra
+inference, model-download, service-restart, publication or adoption authority.
+
 # WorkflowMoves v0.1.76
 
 Extend StemLab comparison guidance for the 1.15.0 Parakeet CTC and
