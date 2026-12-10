@@ -2,7 +2,10 @@
   {
     "target": "Workflows/render-motion-diagnosis.md",
     "source": "workflows/render-motion-diagnosis.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.78/workflows/render-motion-diagnosis.md"
+    ]
   },
   {
     "target": "Workflows/media/render-motion-comparison.png",
@@ -22,12 +25,18 @@
   {
     "target": "skill-source/diagnose-rendered-video-motion/SKILL.md",
     "source": "skills/diagnose-rendered-video-motion/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.78/skills/diagnose-rendered-video-motion/SKILL.md"
+    ]
   },
   {
     "target": ".agents/skills/diagnose-rendered-video-motion/SKILL.md",
     "source": "skills/diagnose-rendered-video-motion/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.78/skills/diagnose-rendered-video-motion/SKILL.md"
+    ]
   },
   {
     "target": "Workflows/framerudiments-rendering.md",

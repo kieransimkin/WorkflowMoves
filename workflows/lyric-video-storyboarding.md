@@ -16,7 +16,18 @@ Before choosing a treatment or assets, follow the skill's [current capability an
 
 Use the [DanceRudiments motion/cue contract](https://github.com/kieransimkin/WorkflowMoves/blob/main/skills/storyboard-lyric-videos/references/motion-cue-planning.md) to identify real native patterns, finite recordings or rig motions and bind specific actions to source cue landmarks. Deliver the motion shortlist and cue/action ledger with exact axes/rig channels, timing/phase, lead-in/hold/release, one-shot/loop/finite policy and output occurrence mapping. Sample the actual components instead of inferring their axes from a motion name; keep proposed cues separate from accepted timing files.
 
-**Outputs:** contrasting treatments and a reasoned choice; source-bound shot/state timing; opening/development/payoff contact sheets; a sourced asset pack; complete Seedance, Nano Banana and GPT prompts with actual references/usage notes for every generated asset; individual built-in GPT baseline drafts; a scoped test plan and an immediate skill retrospective. Use the skill's [storyboard template](https://github.com/kieransimkin/WorkflowMoves/blob/main/skills/storyboard-lyric-videos/assets/storyboard-template.md), [evidence guide](https://github.com/kieransimkin/WorkflowMoves/blob/main/skills/storyboard-lyric-videos/references/evidence-and-learning.md) and [asset-preparation contract](https://github.com/kieransimkin/WorkflowMoves/blob/main/skills/storyboard-lyric-videos/references/asset-preparation.md).
+Follow [animated storyboards](animated-storyboards.md) to deliver a playable
+native **60 fps or higher animatic** of the opening and representative build,
+transition and payoff as part of normal storyboarding. Review all applicable
+available effects through the full FrameRudiments 1.0/current catalogue and
+choose complementary combinations, including lighting/material response,
+audio-driven secondary action and motivated handoffs. Retain exact native
+projects, effect opportunity and cue/action ledgers, source-time action phases,
+fractional movement and actual encoded review. Still panels support composition;
+they cannot accept an unpreviewed motion/effect treatment. Name exact missing
+authorised inputs or explicit still-only scope if the animatic remains pending.
+
+**Outputs:** playable animatics and native projects; effect opportunity ledger; contrasting treatments and a reasoned choice; source-bound shot/state timing; opening/development/payoff contact sheets; a sourced asset pack; complete Seedance, Nano Banana and GPT prompts with actual references/usage notes for every generated asset; individual built-in GPT baseline drafts; a scoped test plan and an immediate skill retrospective. Use the skill's [storyboard template](https://github.com/kieransimkin/WorkflowMoves/blob/main/skills/storyboard-lyric-videos/assets/storyboard-template.md), [evidence guide](https://github.com/kieransimkin/WorkflowMoves/blob/main/skills/storyboard-lyric-videos/references/evidence-and-learning.md) and [asset-preparation contract](https://github.com/kieransimkin/WorkflowMoves/blob/main/skills/storyboard-lyric-videos/references/asset-preparation.md).
 
 **Acceptance:** every selected interval and meaningful lyric/music change is accounted for; source and output clocks stay distinct; the hook develops and pays off; lyric meaning, campaign identity, text and destination crops remain reviewable; audience claims match their evidence. Every required asset is accounted for with actual files or an exact hold, and every required generated asset has its three prompt versions, supplied references and GPT baseline. Actual mesh/rig and motion readiness remain separate from concept-image completion. Each run records what could improve the skill itself, applies a justified authorised correction or retains its exact blocker, and records why no change is needed when appropriate. Finish with the project's blogworthiness assessment and evidence.
 
@@ -30,4 +41,4 @@ Before an audience-facing opening test, apply [Shorts performance learning](shor
 
 ## Potential problems
 
-If source identities conflict, keep precise timing pending and retain the conceptual brief. If audience evidence is missing, label the creative hypothesis and plan a later native readback. If the chosen hook cannot be judged from stills, use an authorised bounded animatic, preserving its original source clock; a contact sheet cannot verify continuous motion. See the skill's Potential problems for recovery and installation holds.
+If source identities conflict, keep precise timing pending and retain the conceptual brief. If audience evidence is missing, label the creative hypothesis and plan a later native readback. Normal storyboarding includes bounded native animatics, preserving their original source clock; a contact sheet cannot verify continuous motion. See the skill's Potential problems for recovery and installation holds.

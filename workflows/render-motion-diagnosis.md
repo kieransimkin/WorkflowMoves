@@ -5,6 +5,17 @@ flickery or smeared. Compare the exact encoded file with the expected
 movement. Keep the authorised audio, cue timing and delivery rate fixed
 through a comparison.
 
+For new or materially revised effects, use the [complete feature guide](framerudiments-rendering-features.md)
+and [animated-storyboard contract](animated-storyboards.md). Carry the selected
+1.0/current native effect plan, source controls and layer/history order into the
+review. Include lead-in, strongest pose/contact, readable hold and recovery;
+check effect interactions, continuous subpixel movement, exact source/output
+mapping and at least 60 fps authored motion. Sample ISF/graph transition endpoints,
+sprite/particle handoffs, control-take releases and temporal dependencies when
+present. Verify the actual backend and encoded frames; a named effect, still or
+passing import cannot establish that the treatment was rendered correctly.
+
+
 ## Find where the motion changes
 
 1. Verify decoded frame count and presentation timestamps with

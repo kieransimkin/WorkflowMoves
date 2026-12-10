@@ -32,6 +32,23 @@ Read the maintained [feature-selection guide](https://github.com/kieransimkin/Wo
 
 Inspect current additions beyond these examples when they serve the brief. Do not add every family to every video. Before relying on a chosen effect in production, use the native plan and a bounded representative preflight under the rendering skill, retaining actual backend/fallback and encoded review. GPU selection, an import or a successful metadata command is not visual acceptance. Target at least 60 fps and preserve normal render ownership, cost and source-identity rules.
 
+### Apply the 1.0 catalogue to a moving board
+
+The reviewed FrameRudiments 1.0.0 baseline executes trusted, guarded ISF audio,
+image/footage and transition routes; metadata inspection itself remains
+non-executing. Inspect `effect-controls` sections for renderers, graph, materials,
+visual, temporal, particles, full-frame and composition. The feature guide maps
+artwork impacts, Show Effects, Beat Prism, Relight the Set, Type Choreography,
+Performance Score, Depth Echo, ISF, sonic/stem/MIDI views, sprites/groups and
+chained particle programmes alongside established compositing and feedback.
+Use later tagged contracts when the selected runtime changes.
+
+Review all applicable available effects, then map chosen combinations and
+omissions to their visible purpose. Follow [animated-storyboard acceptance](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/animated-storyboards.md):
+playable native 60 fps previews, source-timed action landmarks, controlled
+layer/history interactions, fractional movement and encoded review. A capability
+matrix and static raster baselines alone do not verify the dynamic treatment.
+
 ## StemLab: turn retained analysis into storyboard decisions
 
 Use the maintained `use-and-improve-stemlab` skill and the selected release's analysis/docs index. Start with the release's saved evidence and exact master hash. Discover a missing output before invoking any costly analysis. The following workflows are routing examples; verify their current installed/released contents and Potential problems before use.
@@ -58,3 +75,9 @@ Hand off one traceable chain: approved source → saved analysis/cue → storybo
 For named, finite or rigged motion, follow [motion and cue planning](motion-cue-planning.md) and deliver the specific native selection plus source-timed action landmarks; generic "dance on the beat" wording does not identify a reproducible action.
 
 In every retrospective, check whether a stale guide, missing registry/API review, repeated analysis or overlooked native effect led to a weaker or more expensive plan. Apply the smallest verified reusable correction to this skill/reference/template; record why no change is warranted when the existing routes meet the need.
+
+Retain the [portable production lessons](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/framerudiments-production-handoffs.md)
+when authoring the effect plan: cumulative brief inheritance, native cache and
+finite-take contracts, coherent asset attachments and real feedback-intensity
+auditions. Machine paths, private examples and a particular campaign's numeric
+settings remain project-owned rather than universal defaults.

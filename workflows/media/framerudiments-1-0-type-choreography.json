@@ -1,0 +1,22 @@
+{
+  "context": "Actual synthetic native software fixture; not a campaign film or audience result",
+  "framerudiments_version": "1.0.0",
+  "source_commit": "a9c798f168db73b512a6dc9149a3cebc952be0a9",
+  "description": "White ONE MUSICAL CLOCK lettering holds steady while cyan, amber and magenta musical accents move around it. A synthetic tone plays for two seconds.",
+  "fps": "60/1",
+  "duration_seconds": 2,
+  "decoded_frames": 120,
+  "distinct_decoded_frames": 120,
+  "adjacent_duplicate_frames": 0,
+  "poster_time_seconds": 1.5,
+  "files": {
+    "framerudiments-1-0-type-choreography.mp4": {
+      "sha256": "cd48224165976d15e2fca39b2ea4e142b909eba64020e7640f7d23a9e4bf883d",
+      "bytes": 107503
+    },
+    "framerudiments-1-0-type-choreography.png": {
+      "sha256": "e866ad9fb9a8d848bf3e9aeb49ed212baa3877137620fffc729174b5ff0414f6",
+      "bytes": 66606
+    }
+  }
+}

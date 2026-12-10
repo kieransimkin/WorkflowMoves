@@ -64,6 +64,21 @@ Exploration operators: {relevant choices from creative-direction-and-ideas; purp
 Typography/material specification: {campaign type and native effects, title/artist hierarchy, short/long line cases, palette/contrast; reference comparison}.
 State progression through the full song: {what each recurrence changes; section/character worlds, quiet space, instrumental/coda role and ending}.
 
+## Effect opportunities and animated previs
+
+Catalogue receipt: {official release/source, actual native runtime, effect-controls hash/date; sections reviewed and optional host limits}.
+
+| Shot/system and purpose | Applicable families / exact selected route | Source inputs, controls and units | Layer/history order and interactions | Selection/omission reason and readiness |
+| --- | --- | --- | --- | --- |
+| {visible action and meaning} | {actual native IDs/fields, complementary effects or purposeful hold} | {cue/peak/FFT/MIDI/motion/finite take; evidence/hash} | {mask, lighting, particles, feedback, clean text; seed/reset} | {selected, previewed, conditional, unsuitable; smallest next proof} |
+
+Animatic scope: {opening, representative build, transition and payoff source/output intervals; entire board coverage retained}.
+Native project and encode: {project/hash, interpreter/version, backend/extras; preview dimensions, >=60 fps and final-quality differences}.
+Action phases: {lead-in, on-cue landmark, readable hold, recovery/end state; source/output mapping and rounding}.
+Ownership decision: {representative measured estimate, active session or qualifying OS job; exact owner/receipts}.
+Playable media and review: {actual files/hashes, encoded cadence, adjacent changing frames, phone-size glyph/safe-region checks, history/seam/seek, audio and separate human review state}.
+Pending: {unrendered mechanism or missing authorised input, exact hold, owner and continuation; no still-only motion pass}.
+
 ## DanceRudiments motion selections
 
 | Selection ID / target asset or control | Actual native pattern, finite recording or rig-motion/profile identity | Fit evidence / source section / grid / descriptor / alternatives | Sampled axes or rig binding / units / sign / amplitude / bounds | Period / rate / phase / origin / playback mode | Review state / remaining check |
@@ -101,7 +116,7 @@ Asset sourcing evidence: {original item/file URLs, saved licence/attribution, re
 
 ## Visual review and production handoff
 
-{Embed opening/development/payoff contact sheets beside their explanation. Caption sources and label concepts/synthetic imagery. Link a bounded animatic only if made.}
+{Embed opening/development/payoff contact sheets beside their explanation. Caption sources and label concepts/synthetic imagery. Embed/link the required playable native animatic and project, or name the exact missing input/still-only scope and continuation; do not imply motion acceptance from panels.}
 
 Actual review: {what was inspected, normal-speed motion / phone-size readability / listening, results and remaining limits}.
 Media omitted: {optional medium and reason; required baseline omissions remain explicit pending asset IDs}.

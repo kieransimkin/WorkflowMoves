@@ -1,4 +1,4 @@
 interface:
   display_name: "Storyboard Lyric Videos and Shorts"
-  short_description: "Plan song stories, source assets and generate GPT drafts"
-  default_prompt: "Use $storyboard-lyric-videos to compare treatments, prepare the timed board and asset pack, write reference-led Seedance and Nano Banana prompts, generate every required GPT baseline, and review improvements to the skill."
+  short_description: "Animate song stories with native effects and sourced assets"
+  default_prompt: "Use $storyboard-lyric-videos to compare treatments, prepare the timed board, effect opportunity ledger, playable native 60 fps animatic and asset pack, write reference-led Seedance and Nano Banana prompts, generate every required GPT baseline, and review improvements to the skill."

@@ -17,3 +17,13 @@ Use the maintained [encoded verification workflow](https://github.com/kieransimk
 8. Keep the owning report and Blogworthiness assessment current. Public workflow material uses sanitised examples and public-safe demonstrations; private art, masters, account evidence and operational identifiers stay in the private job.
 
 A priority or resource observation is diagnostic evidence, not proof of an underlying OS fault or authority to change unrelated applications. Native uploads, copy/cover audits, truthful provenance fields and independently read-back future schedules remain a separate authorised workflow.
+
+Use the [current native feature guide](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/framerudiments-rendering-features.md)
+and [animated-storyboard effect contract](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/animated-storyboards.md)
+when a selected effect is revised or verified. Carry the effect opportunity
+ledger and exact 1.0/current route, inputs, controls, source-time action phases,
+layer/history order, fractional movement and >=60 fps target into the check.
+Inspect actual encoded interactions, onset/landmark/recovery, readable holds,
+transition endpoints, particle/sprite events, control releases and temporal
+dependencies as applicable. Preserve the original task's scope and authority;
+review guidance does not authorise a new render or a change to frozen work.

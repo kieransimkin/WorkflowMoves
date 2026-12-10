@@ -3,84 +3,99 @@
     "target": "Workflows/framerudiments-rendering-features.md",
     "source": "workflows/framerudiments-rendering-features.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.65/framerudiments-rendering-features.md"
+    "previous_source": "previous/0.1.65/framerudiments-rendering-features.md",
+    "previous_sources": [
+      "previous/0.1.78/workflows/framerudiments-rendering-features.md",
+      "previous/0.1.78/local-adopted/framerudiments-rendering-features.md"
+    ]
   },
   {
     "target": "Workflows/framerudiments-rendering.md",
     "source": "fragments/framerudiments-rendering-features.md",
     "mode": "insert",
     "anchor": "Portable CLI examples (replace paths with pinned authorised inputs):",
-    "identity": "## Choose rendering and visualisation features"
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
   },
   {
     "target": "Workflows/SHORT-FORM-VIDEO-WORKFLOW.md",
     "source": "fragments/framerudiments-rendering-features.md",
     "mode": "insert",
     "anchor": "## Acceptance checklist",
-    "identity": "## Choose rendering and visualisation features"
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
   },
   {
     "target": "Workflows/scheduled-danceflow-tool-use.md",
     "source": "fragments/framerudiments-rendering-features.md",
     "mode": "insert",
     "anchor": "## Establish the capability plan",
-    "identity": "## Choose rendering and visualisation features"
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
   },
   {
     "target": "Workflows/DanceFlow/workflows/framerudiments-complete.md",
     "source": "fragments/framerudiments-rendering-features.md",
     "mode": "insert",
     "anchor": "## Choose inputs and clocks first",
-    "identity": "## Choose rendering and visualisation features"
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
   },
   {
     "target": "Workflows/DanceFlow/capabilities/framerudiments.md",
     "source": "fragments/framerudiments-rendering-features.md",
     "mode": "insert",
     "anchor": "## Current README feature routes",
-    "identity": "## Choose rendering and visualisation features"
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
   },
   {
     "target": "skill-source/render-bpm-cue-videos/SKILL.md",
     "source": "fragments/framerudiments-rendering-features.md",
     "mode": "insert",
     "anchor": "## Select motion with StemLab's DanceRudiments matcher",
-    "identity": "## Choose rendering and visualisation features"
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
   },
   {
     "target": "skill-source/render-bpm-cue-videos/references/render-contract.md",
     "source": "fragments/framerudiments-rendering-features.md",
     "mode": "insert",
     "anchor": "## Evidence and inputs",
-    "identity": "## Choose rendering and visualisation features"
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
   },
   {
     "target": "skill-source/dance-animations-and-effects/SKILL.md",
     "source": "fragments/framerudiments-rendering-features.md",
     "mode": "insert",
     "anchor": "## Implement mechanics in DanceMoves first",
-    "identity": "## Choose rendering and visualisation features"
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
   },
   {
     "target": ".agents/skills/render-bpm-cue-videos/SKILL.md",
     "source": "fragments/framerudiments-rendering-features.md",
     "mode": "insert",
     "anchor": "## Select motion with StemLab's DanceRudiments matcher",
-    "identity": "## Choose rendering and visualisation features"
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
   },
   {
     "target": ".agents/skills/render-bpm-cue-videos/references/render-contract.md",
     "source": "fragments/framerudiments-rendering-features.md",
     "mode": "insert",
     "anchor": "## Evidence and inputs",
-    "identity": "## Choose rendering and visualisation features"
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
   },
   {
     "target": ".agents/skills/dance-animations-and-effects/SKILL.md",
     "source": "fragments/framerudiments-rendering-features.md",
     "mode": "insert",
     "anchor": "## Implement mechanics in DanceMoves first",
-    "identity": "## Choose rendering and visualisation features"
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
   },
   {
     "target": "Workflows/ecosystem-tool-workflows.md",
@@ -88,5 +103,41 @@
     "mode": "insert",
     "anchor": "### DanceMoves",
     "identity": "Select a native view, source signal, composition stage and backend with the"
+  },
+  {
+    "target": "Workflows/animated-storyboards.md",
+    "source": "workflows/animated-storyboards.md",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/media/framerudiments-1-0-type-choreography.mp4",
+    "source": "workflows/media/framerudiments-1-0-type-choreography.mp4",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/media/framerudiments-1-0-type-choreography.png",
+    "source": "workflows/media/framerudiments-1-0-type-choreography.png",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/media/framerudiments-1-0-type-choreography.json",
+    "source": "workflows/media/framerudiments-1-0-type-choreography.json",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/framerudiments-production-handoffs.md",
+    "source": "workflows/framerudiments-production-handoffs.md",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/platform-media-layout.md",
+    "source": "workflows/platform-media-layout.md",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/media/shorts-tiktok-reels-planning-overlay.svg",
+    "source": "workflows/media/shorts-tiktok-reels-planning-overlay.svg",
+    "mode": "copy",
+    "previous_source": "previous/0.1.78/shorts-tiktok-reels-planning-overlay.svg"
   }
 ]

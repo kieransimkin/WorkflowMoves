@@ -7,6 +7,17 @@ and the first and last affected source/output frames. Include entrances,
 transitions, temporal sampling and any effect history that carries the change
 past the edited interval.
 
+For new or materially revised effects, use the [complete feature guide](framerudiments-rendering-features.md)
+and [animated-storyboard contract](animated-storyboards.md). Carry the selected
+1.0/current native effect plan, source controls and layer/history order into the
+review. Include lead-in, strongest pose/contact, readable hold and recovery;
+check effect interactions, continuous subpixel movement, exact source/output
+mapping and at least 60 fps authored motion. Sample ISF/graph transition endpoints,
+sprite/particle handoffs, control-take releases and temporal dependencies when
+present. Verify the actual backend and encoded frames; a named effect, still or
+passing import cannot establish that the treatment was rendered correctly.
+
+
 ## Audition the change
 
 Check the proposed change with the smallest proof that can demonstrate it.

@@ -1,0 +1,446 @@
+[
+  {
+    "target": "Workflows/framerudiments-rendering-features.md",
+    "source": "workflows/framerudiments-rendering-features.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.65/framerudiments-rendering-features.md",
+    "previous_sources": [
+      "previous/0.1.78/workflows/framerudiments-rendering-features.md",
+      "previous/0.1.78/local-adopted/framerudiments-rendering-features.md"
+    ]
+  },
+  {
+    "target": "Workflows/framerudiments-rendering.md",
+    "source": "fragments/framerudiments-rendering-features.md",
+    "mode": "insert",
+    "anchor": "Portable CLI examples (replace paths with pinned authorised inputs):",
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
+  },
+  {
+    "target": "Workflows/SHORT-FORM-VIDEO-WORKFLOW.md",
+    "source": "fragments/framerudiments-rendering-features.md",
+    "mode": "insert",
+    "anchor": "## Acceptance checklist",
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
+  },
+  {
+    "target": "Workflows/scheduled-danceflow-tool-use.md",
+    "source": "fragments/framerudiments-rendering-features.md",
+    "mode": "insert",
+    "anchor": "## Establish the capability plan",
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
+  },
+  {
+    "target": "Workflows/DanceFlow/workflows/framerudiments-complete.md",
+    "source": "fragments/framerudiments-rendering-features.md",
+    "mode": "insert",
+    "anchor": "## Choose inputs and clocks first",
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
+  },
+  {
+    "target": "Workflows/DanceFlow/capabilities/framerudiments.md",
+    "source": "fragments/framerudiments-rendering-features.md",
+    "mode": "insert",
+    "anchor": "## Current README feature routes",
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
+  },
+  {
+    "target": "skill-source/render-bpm-cue-videos/SKILL.md",
+    "source": "fragments/framerudiments-rendering-features.md",
+    "mode": "insert",
+    "anchor": "## Select motion with StemLab's DanceRudiments matcher",
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
+  },
+  {
+    "target": "skill-source/render-bpm-cue-videos/references/render-contract.md",
+    "source": "fragments/framerudiments-rendering-features.md",
+    "mode": "insert",
+    "anchor": "## Evidence and inputs",
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
+  },
+  {
+    "target": "skill-source/dance-animations-and-effects/SKILL.md",
+    "source": "fragments/framerudiments-rendering-features.md",
+    "mode": "insert",
+    "anchor": "## Implement mechanics in DanceMoves first",
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
+  },
+  {
+    "target": ".agents/skills/render-bpm-cue-videos/SKILL.md",
+    "source": "fragments/framerudiments-rendering-features.md",
+    "mode": "insert",
+    "anchor": "## Select motion with StemLab's DanceRudiments matcher",
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
+  },
+  {
+    "target": ".agents/skills/render-bpm-cue-videos/references/render-contract.md",
+    "source": "fragments/framerudiments-rendering-features.md",
+    "mode": "insert",
+    "anchor": "## Evidence and inputs",
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
+  },
+  {
+    "target": ".agents/skills/dance-animations-and-effects/SKILL.md",
+    "source": "fragments/framerudiments-rendering-features.md",
+    "mode": "insert",
+    "anchor": "## Implement mechanics in DanceMoves first",
+    "identity": "## Choose rendering and visualisation features",
+    "previous_source": "previous/0.1.78/fragments/framerudiments-rendering-features.md"
+  },
+  {
+    "target": "Workflows/ecosystem-tool-workflows.md",
+    "source": "fragments/framerudiments-feature-map.md",
+    "mode": "insert",
+    "anchor": "### DanceMoves",
+    "identity": "Select a native view, source signal, composition stage and backend with the"
+  },
+  {
+    "target": "Workflows/animated-storyboards.md",
+    "source": "workflows/animated-storyboards.md",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/media/framerudiments-1-0-type-choreography.mp4",
+    "source": "workflows/media/framerudiments-1-0-type-choreography.mp4",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/media/framerudiments-1-0-type-choreography.png",
+    "source": "workflows/media/framerudiments-1-0-type-choreography.png",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/media/framerudiments-1-0-type-choreography.json",
+    "source": "workflows/media/framerudiments-1-0-type-choreography.json",
+    "mode": "copy"
+  },
+  {
+    "target": "skill-source/storyboard-lyric-videos/SKILL.md",
+    "source": "skills/storyboard-lyric-videos/SKILL.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.68/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/0.1.69/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/0.1.70/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/0.1.71/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/0.1.73/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/0.1.78/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/SKILL.md"
+    ]
+  },
+  {
+    "target": "skill-source/storyboard-lyric-videos/references/evidence-and-learning.md",
+    "source": "skills/storyboard-lyric-videos/references/evidence-and-learning.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.68/skills/storyboard-lyric-videos/references/evidence-and-learning.md"
+    ]
+  },
+  {
+    "target": "skill-source/storyboard-lyric-videos/assets/storyboard-template.md",
+    "source": "skills/storyboard-lyric-videos/assets/storyboard-template.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.68/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+      "previous/0.1.69/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+      "previous/0.1.70/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+      "previous/0.1.71/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+      "previous/0.1.73/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+      "previous/0.1.78/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+      "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/assets/storyboard-template.md"
+    ]
+  },
+  {
+    "target": "skill-source/storyboard-lyric-videos/assets/treatment-comparison.svg",
+    "source": "skills/storyboard-lyric-videos/assets/treatment-comparison.svg",
+    "mode": "copy"
+  },
+  {
+    "target": "skill-source/storyboard-lyric-videos/agents/openai.yaml",
+    "source": "skills/storyboard-lyric-videos/agents/openai.yaml",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.68/skills/storyboard-lyric-videos/agents/openai.yaml",
+      "previous/0.1.78/skills/storyboard-lyric-videos/agents/openai.yaml"
+    ]
+  },
+  {
+    "target": ".agents/skills/storyboard-lyric-videos/SKILL.md",
+    "source": "skills/storyboard-lyric-videos/SKILL.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.68/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/0.1.69/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/0.1.70/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/0.1.71/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/0.1.73/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/0.1.78/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/SKILL.md"
+    ]
+  },
+  {
+    "target": ".agents/skills/storyboard-lyric-videos/references/evidence-and-learning.md",
+    "source": "skills/storyboard-lyric-videos/references/evidence-and-learning.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.68/skills/storyboard-lyric-videos/references/evidence-and-learning.md"
+    ]
+  },
+  {
+    "target": ".agents/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+    "source": "skills/storyboard-lyric-videos/assets/storyboard-template.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.68/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+      "previous/0.1.69/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+      "previous/0.1.70/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+      "previous/0.1.71/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+      "previous/0.1.73/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+      "previous/0.1.78/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+      "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/assets/storyboard-template.md"
+    ]
+  },
+  {
+    "target": ".agents/skills/storyboard-lyric-videos/assets/treatment-comparison.svg",
+    "source": "skills/storyboard-lyric-videos/assets/treatment-comparison.svg",
+    "mode": "copy"
+  },
+  {
+    "target": ".agents/skills/storyboard-lyric-videos/agents/openai.yaml",
+    "source": "skills/storyboard-lyric-videos/agents/openai.yaml",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.68/skills/storyboard-lyric-videos/agents/openai.yaml",
+      "previous/0.1.78/skills/storyboard-lyric-videos/agents/openai.yaml"
+    ]
+  },
+  {
+    "target": "Workflows/lyric-video-storyboarding.md",
+    "source": "workflows/lyric-video-storyboarding.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.68/workflows/lyric-video-storyboarding.md",
+      "previous/0.1.69/workflows/lyric-video-storyboarding.md",
+      "previous/0.1.70/workflows/lyric-video-storyboarding.md",
+      "previous/0.1.71/workflows/lyric-video-storyboarding.md",
+      "previous/0.1.72/workflows/lyric-video-storyboarding.md",
+      "previous/0.1.73/workflows/lyric-video-storyboarding.md",
+      "previous/0.1.78/workflows/lyric-video-storyboarding.md",
+      "previous/0.1.78/local-adopted/workflows/lyric-video-storyboarding.md"
+    ]
+  },
+  {
+    "target": "Workflows/media/storyboard-treatment-comparison.svg",
+    "source": "skills/storyboard-lyric-videos/assets/treatment-comparison.svg",
+    "mode": "copy"
+  },
+  {
+    "target": "skill-source/storyboard-lyric-videos/references/asset-preparation.md",
+    "source": "skills/storyboard-lyric-videos/references/asset-preparation.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.73/skills/storyboard-lyric-videos/references/asset-preparation.md",
+      "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/references/asset-preparation.md"
+    ]
+  },
+  {
+    "target": "skill-source/storyboard-lyric-videos/assets/asset-prompt-template.md",
+    "source": "skills/storyboard-lyric-videos/assets/asset-prompt-template.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.69/skills/storyboard-lyric-videos/assets/asset-prompt-template.md",
+      "previous/0.1.71/skills/storyboard-lyric-videos/assets/asset-prompt-template.md"
+    ]
+  },
+  {
+    "target": ".agents/skills/storyboard-lyric-videos/references/asset-preparation.md",
+    "source": "skills/storyboard-lyric-videos/references/asset-preparation.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.73/skills/storyboard-lyric-videos/references/asset-preparation.md",
+      "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/references/asset-preparation.md"
+    ]
+  },
+  {
+    "target": ".agents/skills/storyboard-lyric-videos/assets/asset-prompt-template.md",
+    "source": "skills/storyboard-lyric-videos/assets/asset-prompt-template.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.69/skills/storyboard-lyric-videos/assets/asset-prompt-template.md",
+      "previous/0.1.71/skills/storyboard-lyric-videos/assets/asset-prompt-template.md"
+    ]
+  },
+  {
+    "target": "skill-source/storyboard-lyric-videos/references/tool-capability-planning.md",
+    "source": "skills/storyboard-lyric-videos/references/tool-capability-planning.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.70/skills/storyboard-lyric-videos/references/tool-capability-planning.md",
+      "previous/0.1.78/skills/storyboard-lyric-videos/references/tool-capability-planning.md"
+    ]
+  },
+  {
+    "target": "skill-source/storyboard-lyric-videos/assets/tool-capability-plan.svg",
+    "source": "skills/storyboard-lyric-videos/assets/tool-capability-plan.svg",
+    "mode": "copy"
+  },
+  {
+    "target": ".agents/skills/storyboard-lyric-videos/references/tool-capability-planning.md",
+    "source": "skills/storyboard-lyric-videos/references/tool-capability-planning.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.70/skills/storyboard-lyric-videos/references/tool-capability-planning.md",
+      "previous/0.1.78/skills/storyboard-lyric-videos/references/tool-capability-planning.md"
+    ]
+  },
+  {
+    "target": ".agents/skills/storyboard-lyric-videos/assets/tool-capability-plan.svg",
+    "source": "skills/storyboard-lyric-videos/assets/tool-capability-plan.svg",
+    "mode": "copy"
+  },
+  {
+    "target": "skill-source/storyboard-lyric-videos/references/motion-cue-planning.md",
+    "source": "skills/storyboard-lyric-videos/references/motion-cue-planning.md",
+    "mode": "copy"
+  },
+  {
+    "target": ".agents/skills/storyboard-lyric-videos/references/motion-cue-planning.md",
+    "source": "skills/storyboard-lyric-videos/references/motion-cue-planning.md",
+    "mode": "copy"
+  },
+  {
+    "target": "skill-source/storyboard-lyric-videos/references/creative-direction-and-ideas.md",
+    "source": "skills/storyboard-lyric-videos/references/creative-direction-and-ideas.md",
+    "mode": "copy"
+  },
+  {
+    "target": ".agents/skills/storyboard-lyric-videos/references/creative-direction-and-ideas.md",
+    "source": "skills/storyboard-lyric-videos/references/creative-direction-and-ideas.md",
+    "mode": "copy"
+  },
+  {
+    "target": "skill-source/storyboard-lyric-videos/assets/creative-mechanisms.svg",
+    "source": "skills/storyboard-lyric-videos/assets/creative-mechanisms.svg",
+    "mode": "copy"
+  },
+  {
+    "target": ".agents/skills/storyboard-lyric-videos/assets/creative-mechanisms.svg",
+    "source": "skills/storyboard-lyric-videos/assets/creative-mechanisms.svg",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/render-motion-diagnosis.md",
+    "source": "workflows/render-motion-diagnosis.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.78/workflows/render-motion-diagnosis.md"
+    ]
+  },
+  {
+    "target": "skill-source/diagnose-rendered-video-motion/SKILL.md",
+    "source": "skills/diagnose-rendered-video-motion/SKILL.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.78/skills/diagnose-rendered-video-motion/SKILL.md"
+    ]
+  },
+  {
+    "target": ".agents/skills/diagnose-rendered-video-motion/SKILL.md",
+    "source": "skills/diagnose-rendered-video-motion/SKILL.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.78/skills/diagnose-rendered-video-motion/SKILL.md"
+    ]
+  },
+  {
+    "target": "Workflows/rendered-video-revision.md",
+    "source": "workflows/rendered-video-revision.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.78/workflows/rendered-video-revision.md"
+    ]
+  },
+  {
+    "target": "skill-source/revise-rendered-music-video/SKILL.md",
+    "source": "skills/revise-rendered-music-video/SKILL.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.78/skills/revise-rendered-music-video/SKILL.md"
+    ]
+  },
+  {
+    "target": ".agents/skills/revise-rendered-music-video/SKILL.md",
+    "source": "skills/revise-rendered-music-video/SKILL.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.78/skills/revise-rendered-music-video/SKILL.md"
+    ]
+  },
+  {
+    "target": "Workflows/rendered-video-verification.md",
+    "source": "workflows/rendered-video-verification.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.60/rendered-video-verification.md",
+      "previous/0.1.62/rendered-video-verification.md",
+      "previous/0.1.63/rendered-video-verification.md",
+      "previous/0.1.64/rendered-video-verification.md",
+      "previous/0.1.78/workflows/rendered-video-verification.md"
+    ]
+  },
+  {
+    "target": "skill-source/verify-rendered-music-video/SKILL.md",
+    "source": "skills/verify-rendered-music-video/SKILL.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.60/verify-rendered-music-video.md",
+      "previous/0.1.63/verify-rendered-music-video.md",
+      "previous/0.1.64/verify-rendered-music-video.md",
+      "previous/0.1.78/skills/verify-rendered-music-video/SKILL.md"
+    ]
+  },
+  {
+    "target": ".agents/skills/verify-rendered-music-video/SKILL.md",
+    "source": "skills/verify-rendered-music-video/SKILL.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.60/verify-rendered-music-video.md",
+      "previous/0.1.63/verify-rendered-music-video.md",
+      "previous/0.1.64/verify-rendered-music-video.md",
+      "previous/0.1.78/skills/verify-rendered-music-video/SKILL.md"
+    ]
+  },
+  {
+    "target": "Workflows/framerudiments-production-handoffs.md",
+    "source": "workflows/framerudiments-production-handoffs.md",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/platform-media-layout.md",
+    "source": "workflows/platform-media-layout.md",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/media/shorts-tiktok-reels-planning-overlay.svg",
+    "source": "workflows/media/shorts-tiktok-reels-planning-overlay.svg",
+    "mode": "copy",
+    "previous_source": "previous/0.1.78/shorts-tiktok-reels-planning-overlay.svg"
+  },
+  {
+    "target": "Workflows/platform-media-safe-regions.md",
+    "source": "fragments/platform-media-layout.md",
+    "mode": "insert",
+    "anchor": "## Before generation or layout",
+    "identity": "## Shared platform layout guide"
+  }
+]

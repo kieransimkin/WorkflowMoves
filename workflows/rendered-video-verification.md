@@ -6,6 +6,17 @@ Use this after a native FrameRudiments render or when a render appears to have s
 
 *Generated contract illustration, not evidence that a job passed.*
 
+For new or materially revised effects, use the [complete feature guide](framerudiments-rendering-features.md)
+and [animated-storyboard contract](animated-storyboards.md). Carry the selected
+1.0/current native effect plan, source controls and layer/history order into the
+review. Include lead-in, strongest pose/contact, readable hold and recovery;
+check effect interactions, continuous subpixel movement, exact source/output
+mapping and at least 60 fps authored motion. Sample ISF/graph transition endpoints,
+sprite/particle handoffs, control-take releases and temporal dependencies when
+present. Verify the actual backend and encoded frames; a named effect, still or
+passing import cannot establish that the treatment was rendered correctly.
+
+
 ## Identify the job before acting
 
 Read the owning job's instructions, private coordination and active-attempt record. Record the exact operating-system task/service, run directory, worker and launcher PIDs, creation times, command lines, live ancestry, frozen-input hashes and state/log paths. Process names alone do not establish ownership. Preserve other campaigns and development checkouts.

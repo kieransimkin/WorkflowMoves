@@ -71,21 +71,26 @@
         "workflows/render-motion-diagnosis.md",
         "workflows/rendered-video-revision.md",
         "workflows/rendered-video-verification.md",
-        "workflows/lyric-video-storyboarding.md"
+        "workflows/lyric-video-storyboarding.md",
+        "workflows/animated-storyboards.md",
+        "workflows/framerudiments-production-handoffs.md"
       ],
-      "task": "Compose a deterministic offline video or bounded preset experiment",
+      "task": "Author animated native storyboards and compose deterministic offline videos or bounded preset experiments",
       "inputs": [
         "Pinned audio, timing, artwork/font hashes and source offsets",
-        "Native movement and reviewed renderer/preset parameters"
+        "Native movement and reviewed renderer/preset parameters",
+        "Full applicable effect catalogue, per-scene opportunity ledger and source-timed action phases"
       ],
       "outputs": [
-        "New encoded video, timing/frame ledger and optional response evidence"
+        "New encoded video, timing/frame ledger and optional response evidence",
+        "Playable native >=60 fps animatic, exact project and effect/asset handoff"
       ],
       "acceptance": [
         "Decode actual final bytes and inspect first frames, captions, crop, loop and soundtrack mapping",
         "Compare decoded object motion with the native source-time trajectory when the output looks stepped",
         "For feedback, replay preceding frames and compare programme, silence and probe conditions",
-        "For a bounded splice, verify decoded seams and any retained picture and soundtrack against the parent"
+        "For a bounded splice, verify decoded seams and any retained picture and soundtrack against the parent",
+        "Preview the chosen opening, development, transition and payoff; inspect actual selected effect interactions and readable holds"
       ],
       "limits": [
         "A controlled response or cached still does not prove musical quality",

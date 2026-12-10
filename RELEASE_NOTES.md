@@ -1,3 +1,20 @@
+# WorkflowMoves v0.1.79
+
+Bring video authoring and portable storyboarding/review skills onto the reviewed
+FrameRudiments 1.0.0 palette. Inspect the complete effect/control catalogue,
+choose complementary effects per scene, and carry their inputs, action phases,
+layer/history order and fractional motion into production and encoded review.
+Normal storyboarding now includes bounded playable native animatics at 60 fps
+or higher alongside full timing/asset boards. Correct the older metadata-only
+ISF execution guidance; retain trust, GPU, source-clock, readability, generated
+lyric-container and rights/cost gates. Include an actual native 1.0 title demo
+and guarded focused upgrade routes with exact predecessor preservation.
+Also generalise previously local production lessons: cumulative briefs,
+feedback-intensity auditions, independent layer caches, captured OSC/MIDI,
+full-song ownership/storage/resume and practical Short-form repairs. Package
+portable platform-layout and distinct-cover checks while retaining the local
+case evidence through an additive insertion.
+
 # WorkflowMoves v0.1.78
 
 Add a forthcoming-release lyric-timing procedure with approved-manual exclusions,
