@@ -1,19 +1,50 @@
 # FrameRudiments: capability and package reference
 
+Current authoring baseline reviewed 10 December 2026: **1.0.0**, source
+[`a9c798f168db73b512a6dc9149a3cebc952be0a9`](https://github.com/kieransimkin/FrameRudiments/tree/a9c798f168db73b512a6dc9149a3cebc952be0a9).
+Use the [complete current effect-selection guide](../../framerudiments-rendering-features.md)
+and [playable storyboard workflow](../../animated-storyboards.md), then inspect
+the selected runtime's `effect-controls` sections and tagged native contracts.
+This source/catalogue audit does not establish optional-host or song acceptance.
+The dated 0.4.7 material below is a historical reference, not the current feature ceiling.
+
 Audited 23 October 2026: **v0.4.7**, exact source [`abf7217bb8199b1d091b7d109ddea06484ae249f`](https://github.com/kieransimkin/FrameRudiments/tree/abf7217bb8199b1d091b7d109ddea06484ae249f). This is a dated source/documentation audit, not installed-runtime or end-to-end acceptance. [Check current releases before use](../workflows/release-preflight.md).
 
 ## Choose rendering and visualisation features
 
-For new or materially revised offline renders, use
-`Workflows/framerudiments-rendering-features.md`. Match the intended image to
-the installed native renderer, source signal, effect stage and backend.
-Consider procedural or recorded motion, calibrated spectra, sprite and 3D
-views, rich lyrics, graph transitions and warps, or sequential preset feedback
-as the scene calls for them. Preflight the chosen route and verify the exact
-encode. Use DanceMoves for live effects and playback.
-[WorkflowMoves feature guide](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/framerudiments-rendering-features.md).
+For new or materially revised offline work, review the complete current native
+effect inventory through `framerudiments effect-controls` as well as `renderers`,
+`sprites` and `visualisers`. The reviewed baseline is FrameRudiments 1.0.0;
+verify the actual runtime and current official release. Use
+`Workflows/framerudiments-rendering-features.md` to consider all applicable
+effects: artwork impacts/handoffs, Show Effects, Beat Prism, Relight the Set,
+Type Choreography, Performance Score, trusted ISF generators/filters/transitions,
+audio/stem/MIDI views, sprite groups, chained particles, graph/material/3D,
+temporal and full-frame feedback routes. Select complementary effects wherever
+they serve the scene; record their purpose, inputs, controls, order and timing.
+Readability and deliberate holds remain creative choices, not reasons to skip
+the catalogue review. No full-library render, paid generation or model download
+is implied.
+
+Use `Workflows/animated-storyboards.md` for playable native storyboards at 60 fps
+or higher, with source-timed lead/landmark/hold/recovery, fractional movement and
+an effect opportunity ledger. Carry the selected effects into production,
+revision and exact encoded verification. Pin native contracts, optional engines,
+seeds/history and assets; preflight the actual route and inspect decoded motion,
+lyric clarity and safe regions. Use DanceMoves for live effects and playback.
+[Feature guide](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/framerudiments-rendering-features.md) ·
+[Animated storyboards](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/animated-storyboards.md).
+
+Retain the reusable production details in
+`Workflows/framerudiments-production-handoffs.md`: cumulative creative briefs,
+matched intensity/quality auditions, native per-layer caches, note/MIDI/OSC
+evidence, storage waits and resumable OS-owned jobs, frame/cue QA and practical
+Short-form repairs. Keep deployment paths and private campaign evidence local.
+[Portable production lessons](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/framerudiments-production-handoffs.md).
 
 ## Current README feature routes
+
+The following links retain the historical 0.4.7 snapshot; use the 1.0 guide above for current authoring.
 
 - [Complete x264 preset range](https://github.com/kieransimkin/FrameRudiments/blob/abf7217bb8199b1d091b7d109ddea06484ae249f/README.md#complete-x264-preset-range)
 - [Palette-controlled high-detail feedback](https://github.com/kieransimkin/FrameRudiments/blob/abf7217bb8199b1d091b7d109ddea06484ae249f/README.md#palette-controlled-high-detail-feedback)

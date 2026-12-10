@@ -1,6 +1,6 @@
 ---
 name: storyboard-lyric-videos
-description: Storyboard lyric videos and music Shorts using campaign evidence, current FrameRudiments/StemLab workflows and DanceRudiments motion choices with song cue-point choreography. Source assets, write reference-led Seedance/Nano Banana prompts and generate each required GPT baseline. Use for creative planning, motion/action timing and asset preparation before production.
+description: Create animated storyboards and native 60 fps animatics for lyric videos and music Shorts using campaign evidence, the current FrameRudiments effect palette, StemLab timing and DanceRudiments cue-point choreography. Source assets, write reference-led generation prompts and create required GPT baselines. Use for creative planning, effect selection and playable motion previews before production.
 ---
 
 # Storyboard lyric videos and Shorts
@@ -85,6 +85,28 @@ Plan destination safe regions before image prompts or layout, using current nati
 
 For every new or revised lyric video or lyric visualiser, make a required individual image-generated lyric container and keep the sung words in a separate native editable font layer. Apply appropriate material styling including shallow bevel and drop shadow, omit a plain native panel, and inspect both layers together at delivery and small viewing sizes. A prompt, flat rectangle or composite contact sheet cannot replace the container baseline. Preserve explicit later artist direction. See [the generated-container production contract](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/generated-lyric-containers.md).
 
+### Make the board move with the chosen effects
+
+Follow [animated storyboards](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/animated-storyboards.md)
+before production handoff. Normal storyboarding includes a playable native
+animatic at **60 fps or higher**, covering the selected opening and representative
+development, transition and payoff; the timed board still covers the entire
+selected programme. Use FrameRudiments 1.0.0 or the verified current release,
+including its full `effect-controls` catalogue as well as renderer/sprite/
+visualiser inventories. Review every applicable available family and combine
+effects wherever they add useful movement, material/lighting, audio response
+or motivated transformations. Preserve purposeful holds and legibility.
+
+Complete the effect opportunity ledger and source-timed lead/landmark/hold/
+recovery contract. Carry the exact native route, assets, controls, layer order,
+seeds/history and sampled motion into the animatic and production project.
+Reduce spatial preview cost while keeping the frame-rate target and mechanism;
+measure the preflight and apply normal render ownership. Static panels, prompt
+text and image crossfades cannot accept an untested dynamic effect. If missing
+authorised inputs or a still-only request prevent an animatic, retain the exact
+hold and continuation. Normal bounded local previs is part of storyboarding;
+paid generation, new downloads, full production and publication keep their gates.
+
 ## 5. Find and prepare the actual assets
 
 Read [asset sourcing and generation](references/asset-preparation.md) and use [the per-asset prompt template](assets/asset-prompt-template.md). Turn the selected board into a deduplicated asset register linked to shot IDs. Cover scene backgrounds/clean plates, separate foreground objects and sprites, textures/mattes, footage, 3D props/environments, rigged characters and other mixed media that the board actually needs. Choose reuse, open-licence sourcing, generation or a justified combination for each; do not leave the asset search as an unspecified production task.
@@ -107,7 +129,7 @@ Compare the alternatives against the same brief, excerpt and constraints where p
 
 ## 7. Hand off for production and later learning
 
-Deliver the selected board, alternatives/rejection reasons, source map, motion shortlist/selections and cue/action ledger, contact sheet, asset register and acquired files, complete Seedance/Nano Banana/GPT prompt packs, actual reference images with usage notes, every required GPT baseline draft, implementation/timing notes, acceptance checks and unresolved production dependencies. Link each shot to its cues/motions/assets and each generated asset to its prompt/reference/output evidence. State `proposed`, `baseline_generated`, `production_ready`, `previewed` or `accepted` accurately. A baseline-complete pack can still have a named mesh/rig or video-generation dependency; do not conflate the two. Rendering and publishing retain their existing workflow and approval requirements.
+Deliver the selected board, playable native animatic(s) and exact project, effect opportunity ledger, alternatives/rejection reasons, source map, motion shortlist/selections and cue/action ledger, contact sheet, asset register and acquired files, complete Seedance/Nano Banana/GPT prompt packs, actual reference images with usage notes, every required GPT baseline draft, implementation/timing notes, acceptance checks and unresolved production dependencies. Link each shot to its cues/motions/assets and each generated asset to its prompt/reference/output evidence. State `proposed`, `baseline_generated`, `production_ready`, `previewed` or `accepted` accurately. A baseline-complete pack can still have a named mesh/rig or video-generation dependency; do not conflate the two. Rendering and publishing retain their existing workflow and approval requirements.
 
 Before an authorised audience test, write a prediction, the changed variable, platform-specific primary capture metric, retention/meaning guardrails, comparison baseline, observation window and sufficient-exposure rule. See [evidence and learning](references/evidence-and-learning.md). Capture, sustained attention and downstream listening are different outcomes. Record the next review point and owner; do not create a schedule or publish test variants merely because a test plan exists.
 

@@ -8,7 +8,10 @@
   {
     "target": "Workflows/rendered-video-revision.md",
     "source": "workflows/rendered-video-revision.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.78/workflows/rendered-video-revision.md"
+    ]
   },
   {
     "target": "Workflows/media/video-revision-comparison.png",
@@ -29,7 +32,10 @@
   {
     "target": "skill-source/revise-rendered-music-video/SKILL.md",
     "source": "skills/revise-rendered-music-video/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.78/skills/revise-rendered-music-video/SKILL.md"
+    ]
   },
   {
     "target": ".agents/skills/review-lyric-timing/SKILL.md",
@@ -40,7 +46,10 @@
   {
     "target": ".agents/skills/revise-rendered-music-video/SKILL.md",
     "source": "skills/revise-rendered-music-video/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.78/skills/revise-rendered-music-video/SKILL.md"
+    ]
   },
   {
     "target": "Workflows/framerudiments-rendering.md",

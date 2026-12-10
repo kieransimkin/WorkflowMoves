@@ -8,6 +8,22 @@ WorkflowMoves is the guarded workflow layer of the DanceFlow ecosystem. It packa
 
 The public repository contains only reusable workflow material. Song audio, artwork, reports, credentials, correspondence, private coordination and rights evidence remain outside it.
 
+## Animated storyboards and the FrameRudiments 1.0 palette
+
+The [animated-storyboard workflow](workflows/animated-storyboards.md) makes
+playable native previews part of storyboarding, with an effect opportunity
+ledger and source-timed action phases. The [feature guide](workflows/framerudiments-rendering-features.md)
+covers the complete current effect catalogue, including impacts, show effects,
+visual performance, trusted ISF, sonic/MIDI views, sprites and particle chains.
+[Watch the actual native 60 fps title example](workflows/media/framerudiments-1-0-type-choreography.mp4).
+Preview `framerudiments-1-0-routes.json` with `--check`, apply the same reviewed
+manifest, then require a repeat preview to be current. Local text, frozen jobs,
+source clocks, readable lyrics and optional-engine qualifications remain guarded.
+
+The [portable production handoff](workflows/framerudiments-production-handoffs.md)
+also retains previously local iteration, caching, captured-performance, storage/
+resume and Short-form lessons. It excludes private media and machine bindings.
+
 ## Subpixel movement
 
 The [fractional-motion workflow](workflows/subpixel-motion.md) keeps camera and

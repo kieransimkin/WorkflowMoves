@@ -1,0 +1,147 @@
+# Animate the storyboard before production
+
+Use this with [lyric-video storyboarding](lyric-video-storyboarding.md) for music
+videos, Shorts, lyric films, visualisers and Canvas-style clips. Normal
+storyboarding includes a **playable native animatic at 60 fps or higher** of the
+selected opening and representative development, transition and payoff. Keep a
+timed board for the entire selected programme, including deliberate holds. A
+full-song animatic is useful when requested or when the whole progression needs
+review; a bounded proof need not render the full song.
+
+![Actual FrameRudiments 1.0 Type Choreography frame: steady lettering surrounded by moving musical accents](media/framerudiments-1-0-type-choreography.png)
+
+[Play the actual 60 fps native example](media/framerudiments-1-0-type-choreography.mp4).
+This two-second synthetic software fixture shows steady type with animated
+accents on one source clock. It contains 120 distinct decoded frames, with a
+synthetic tone, and is not a song storyboard or evidence of audience response.
+[Media identity and description](media/framerudiments-1-0-type-choreography.json).
+For broader motion references, compare the native
+[Visual Performance Suite](https://kieransimkin.github.io/FrameRudiments/visual-performance-suite/),
+[Show Effects Pack](https://kieransimkin.github.io/FrameRudiments/show-effects/) and
+[artwork impacts/handoffs](https://kieransimkin.github.io/FrameRudiments/impact-effects/handoffs/).
+
+## Start from the complete effect inventory
+
+Check the official release, actual runtime and matching tagged contracts. The
+reviewed baseline is [FrameRudiments 1.0.0](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.0.0).
+Use the [feature-selection guide](framerudiments-rendering-features.md) to explore
+**every applicable available family**, including unfamiliar effects. Save the
+native `effect-controls` catalogue identity once per runtime; query its sections
+as needed. Renderer IDs alone omit graph, material, temporal and full-frame
+effects, and the catalogue does not prove optional engines work on this host.
+
+Default to an animated treatment with complementary effects wherever they help
+the scene: subject/camera motion, material or lighting response, a secondary
+audio-reactive action, and a motivated reveal or transition. Develop those
+choices across the song rather than freezing the first chorus treatment. Try
+new families against the same source window before falling back to a familiar
+pulse or preset. A held pose or quiet reading interval can be deliberate; record
+its purpose. Avoid stacking effects whose contributions obscure one another or
+the lyrics. There is no effect-count quota and no requirement to run a full
+catalogue render, analysis sweep or paid generator.
+
+Keep a compact **effect opportunity ledger**. Review families once, then name
+the selected combination per shot or shared scene system:
+
+| Shot / visible purpose | Candidate family and exact native configuration | Inputs and control | Layer order / interaction | Decision and next proof |
+| --- | --- | --- | --- | --- |
+| Opening image unfolds into the world | Artwork impact or show-effect material; identify the released mode | Pinned artwork, authored cue/accepted peak, lead and recovery | Hero silhouette protected; background reacts behind it | Selected / compare same-window alternative / conditional / unsuitable, with reason |
+| Refrain gains energy without losing its words | Type Choreography, native lyric effects, Relight the Set, particles or sprites | Separate editable glyphs and generated carrier; approved timing and cleared font | Stable reading interval above disruptive feedback; bounded accents | Check longest phrase, glyph counters and effect extremes |
+| A world changes at a musical turn | Beat Prism, Depth Echo, ISF/graph transition, feedback or particle programme | Source clips/maps, cue and history dependencies | Specify live/held/earlier-time regions, reset and clean overlays | Encode through the handoff and recovery; a still is insufficient |
+
+These are composition recipes, not a required style or executable project. Use
+the exact selected release's fields and parameter bounds. Record absent inputs
+or unqualified backends as dependencies, and retain a supported alternative.
+
+Use the [portable platform-layout guide](platform-media-layout.md) to plan
+quiet text space, distinct named covers and current native crops/overlays before
+generation, then inspect the exact moving encode and saved destination.
+
+## Give each effect a visible action and a musical landmark
+
+For each selected layer/effect, identify the source and output interval, native
+ID/field path, baseline and range, source signal, units, backend/extras, asset
+hashes and readiness. Map authored controls to retained StemLab evidence only
+when that evidence exists. Separate FFT bands, peaks, MIDI notes, motion
+recordings and artistic cue states; one cannot stand in for another.
+
+Specify **lead-in → landmark → readable/visible hold → recovery/end state**.
+An impact may need to start before the cue to land its strongest pose on the
+hit. An authored Performance Score can layer a finite take over section states;
+record precedence, beat-duration fades, musical holds and smooth release. Check
+whether a sprite programme emits once, a finite recording ends, or a control
+continues on the source clock. Preserve original offsets, variable-tempo beat
+maps and each output occurrence after cuts/repeats. Keep 64 native pips per beat
+distinct from other clock units.
+
+Carry fractional position, translation, scale and continuous control values
+through raster sampling. Choose native interpolation for continuous controls
+and explicit events for discrete changes. Define seeds, reset/seek behaviour,
+feedback history, time sampling, mask ownership and loop closure. A global
+opacity pulse is not a replacement for a specified subject action.
+
+## Build and inspect the playable animatic
+
+1. Use the selected treatment's actual available assets and a small native
+   `framerudiments.project.v1`. Preserve references, independent generated GPT
+   baselines and the [generated lyric-container contract](generated-lyric-containers.md).
+   Mark substitute plates, pending rigs and synthetic control data explicitly.
+   A static image supplied by a generator does not implement a native effect.
+2. Keep the exact source excerpt, lyric/cue ledger, effect order and timing that
+   production will consume. Use FrameRudiments `plan`, a bounded `preflight` and
+   a fresh preview `render`. Inspect the selected source's CLI help for supported
+   bounds. A `--max-frames` prefix does not inspect a later scene. Stateful effects
+   need real sequential history or documented cold-seek reconstruction.
+3. Reduce spatial resolution or expensive spatial quality for an affordable
+   animatic while preserving **at least 60 fps**, fractional movement and the
+   mechanism being judged. Record preview versus final settings. Measure a
+   representative preflight and choose ownership before encoding: an ordinary
+   bounded preview stays in-session; a full-length video or an estimate over
+   15 minutes uses the established OS-owned route. Do not duplicate a live job.
+4. Review the actual encoded opening, build, effect extrema, transition and
+   payoff at normal speed, then consecutive frames around the chosen landmark.
+   Check readability at delivery and phone size, safe regions through motion,
+   native overlays, alpha/borders, clears and sound sync. A 60 fps header alone
+   does not prove 60 fps changing motion; deliberate static holds are valid.
+5. For loops, feedback, source-time echoes, temporal remaps and chained particles,
+   test the end/restart and random seek where supported. Retain frame/dependency
+   inspection and exact native health, hashes and decoded cadence. Audio identity,
+   automated QA, attended listening and artist approval remain separate states.
+
+Carry the [portable production lessons](framerudiments-production-handoffs.md)
+forward too: cumulative accepted direction, coherent part attachments, matched
+feedback-intensity auditions, cache ownership and complete technical handoff.
+
+## Deliver something that production can continue
+
+Deliver the full timed board plus the playable animatic(s), annotated key poses,
+exact native project, effect opportunity ledger, cue/action ledger, analysis and
+asset identities, runtime/backend receipt and review notes. Link each selected
+effect to the shot and its tested interval. State what was actually previewed
+and what remains conditional; do not label an unrendered effect accepted. Use
+the same project/control contract for production, recording any deliberate
+quality or delivery changes instead of rebuilding the scene in another engine.
+
+Still panels remain useful for composition and generation briefs. They cannot
+close motion, feedback, transition or musical-action acceptance. An explicit
+still-only request or missing authorised inputs may leave the animatic pending:
+name the smallest missing input and continuation. Local preview preparation does
+not authorise paid external generation, model downloads, final production or
+publication. Record the storyboarding retrospective and blogworthiness decision
+in the existing task report.
+
+## Potential problems
+
+- **The board says “add effects later”.** Complete the opportunity ledger, choose
+  actual released routes and preview the visible mechanism before handoff.
+- **Motion exists only in a prompt or crossfade between still panels.** Encode
+  the planned native actions, material changes and transitions. Label a simple
+  assembly animatic separately from an effect proof.
+- **An effect lands late.** Inspect lead/peak/contact/recovery and source/output
+  mapping; align the intended landmark without moving the canonical soundtrack.
+- **A richer scene becomes unreadable or slow.** Scope masks/history, protect
+  reading space, change competing intensities and measure the actual route.
+  Preserve the requested look and frame-rate target while resolving the cause.
+- **An ISF name is mistaken for universal compatibility.** Pin reviewed source,
+  declared controls and required textures; verify the trusted guarded path and
+  actual GPU. A catalogue match is distinct from a successful preview.

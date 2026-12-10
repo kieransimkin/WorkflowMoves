@@ -1,0 +1,20 @@
+[
+  {
+    "target": "Workflows/platform-media-layout.md",
+    "source": "workflows/platform-media-layout.md",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/media/shorts-tiktok-reels-planning-overlay.svg",
+    "source": "workflows/media/shorts-tiktok-reels-planning-overlay.svg",
+    "mode": "copy",
+    "previous_source": "previous/0.1.78/shorts-tiktok-reels-planning-overlay.svg"
+  },
+  {
+    "target": "Workflows/platform-media-safe-regions.md",
+    "source": "fragments/platform-media-layout.md",
+    "mode": "insert",
+    "anchor": "## Before generation or layout",
+    "identity": "## Shared platform layout guide"
+  }
+]
