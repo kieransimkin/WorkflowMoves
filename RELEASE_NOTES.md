@@ -1,3 +1,12 @@
+# WorkflowMoves v0.1.80
+
+Check the authorised original lyric field before recovering words with ASR,
+including exact owned Suno version/source provenance and separate written versus
+performed review. Remove older optional-animatic wording so storyboarding
+consistently includes native 60 fps motion previews, with explicit still-only
+and missing-input holds. Guarded upgrades preserve the exact 0.1.79 sources and
+local equivalents. No private song records or additional service authority ship.
+
 # WorkflowMoves v0.1.79
 
 Bring video authoring and portable storyboarding/review skills onto the reviewed
