@@ -147,6 +147,8 @@ what appeared. One still supports a claim about that moment alone.
 
 ### Check captions, prop bounds and effect regions
 
+Compare the finished video with the [transition ledger](animated-storyboards.md#define-the-transitions). Check the scene handoff, lyric swap, lyric card clear and card return, including a closely spaced cue and an instrumental or ending when applicable. Check real readability and layer order, such as glyphs remaining clear through a scene effect and the card becoming fully absent when planned.
+
 For a centred caption panel, compare the panel centre with the painted ink,
 stroke and shadow of the complete wrapped block. Nominal line heights can
 leave the visible text high or low. Verify short, long and wrapped states

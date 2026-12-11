@@ -87,6 +87,8 @@ Plan destination safe regions before image prompts or layout, using current nati
 
 For every new or revised lyric video or lyric visualiser, make a required individual image-generated lyric container and keep the sung words in a separate native editable font layer. Apply appropriate material styling including shallow bevel and drop shadow, omit a plain native panel, and inspect both layers together at delivery and small viewing sizes. A prompt, flat rectangle or composite contact sheet cannot replace the container baseline. Preserve explicit later artist direction. See [the generated-container production contract](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/generated-lyric-containers.md).
 
+Define all four applicable transition types in the timed board: scene change, lyric change, lyric card disappearance and lyric card reappearance. Use the [animated storyboard transition contract](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/animated-storyboards.md#define-the-transitions) and the template's transition ledger. Check the selected behaviour in a playable native 60 fps preview before production handoff.
+
 ### Make the board move with the chosen effects
 
 Follow [animated storyboards](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/animated-storyboards.md)

@@ -64,6 +64,17 @@ Exploration operators: {relevant choices from creative-direction-and-ideas; purp
 Typography/material specification: {campaign type and native effects, title/artist hierarchy, short/long line cases, palette/contrast; reference comparison}.
 State progression through the full song: {what each recurrence changes; section/character worlds, quiet space, instrumental/coda role and ending}.
 
+## Transition ledger
+
+| Boundary type | Affected source cues / output frames | Outgoing, effect, incoming and layer order | Lead, duration and settled/clear state | Playable proof / phone-size check |
+| --- | --- | --- | --- | --- |
+| Scene change | {shot IDs and source/output mapping} | {scene effect, carry or purposeful cut/hold} | {before, transition and new scene readable} | {clip, time and verification} |
+| Lyric change | {line occurrences, canonical start and clear} | {outgoing/incoming glyph motion, overlap, card hold} | {first readable frame and settle} | {ordinary and tight handoff} |
+| Lyric card disappears | {short-gap rule, instrumental/ending, clear cue} | {text clear and card exit effect} | {start, duration and fully absent frame} | {clip through the clear} |
+| Lyric card reappears | {first onset and any return after a gap} | {card entry and independent text arrival} | {start, card readable and on-cue lyric onset} | {clip through the return} |
+
+Group like transitions, record exceptions and mark inapplicable types explicitly.
+
 ## Effect opportunities and animated previs
 
 Catalogue receipt: {official release/source, actual native runtime, effect-controls hash/date; sections reviewed and optional host limits}.

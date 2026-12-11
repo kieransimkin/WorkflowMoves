@@ -80,6 +80,33 @@ and explicit events for discrete changes. Define seeds, reset/seek behaviour,
 feedback history, time sampling, mask ownership and loop closure. A global
 opacity pulse is not a replacement for a specified subject action.
 
+## Define the transitions
+
+Define each scene boundary and each applicable lyric boundary in the storyboard.
+Group repeated boundaries that use the same rule and record any exceptions.
+Mark unused types inapplicable. An intentional cut, hold or text-free interval
+can fulfil the requirement when the expected behaviour is explicit.
+
+| Boundary | What to define |
+| --- | --- |
+| Scene change | Outgoing and incoming shots, effect and layer or mask, trigger, lead-in and duration, point where the new shot reads, and any carried motion or feedback. |
+| Lyric change | Treatment for the outgoing and incoming glyphs, first readable frame, settle, overlap policy and whether the card holds still. Use the approved line start and clear, including same-frame handoffs. |
+| Lyric card disappears | Clear rule for the words, card exit trigger and effect, short-gap hold policy, and frame where the card is fully absent during a gap or after the last line. |
+| Lyric card reappears | Return effect, lead time and frame when the card is ready to read, its relation to the next approved lyric onset, and any different first entrance or post-instrumental rules. |
+
+Pin the source cue or lyric occurrence and map it to the output frame. Specify
+the selected native configuration, effect duration and final state. Keep the
+card and the live glyphs as separate controls. Animate presentation around the
+approved lyric timings and require any overlap to keep both the sung words and
+the intended reading order clear. A proposed correction to lyric timing uses
+the lyric-timing review workflow.
+
+Include playable 60 fps proofs that cross each applicable effect type. Check a
+scene handoff, a normal and a tight lyric swap, a long gap with a fully absent card,
+and the return of the card and words. Watch before, during and after at playback
+speed, then inspect the cue frame and adjacent frames at phone size. Where the
+chosen effect carries state across a boundary, include its actual lead-in.
+
 ## Build and inspect the playable animatic
 
 1. Use the selected treatment's actual available assets and a small native
