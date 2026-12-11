@@ -2,7 +2,8 @@
   {
     "target": "Tools/WordPress Blog API/wordpress_blog_api.ps1",
     "source": "tools/wordpress_blog_api.ps1",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": ["previous/0.1.80/tools/wordpress_blog_api.ps1", "previous/0.1.80-local/tools/wordpress_blog_api.ps1"]
   },
   {
     "target": "Workflows/wordpress-blog-rest-api.md",

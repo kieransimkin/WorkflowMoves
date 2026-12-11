@@ -1,5 +1,10 @@
 # WorkflowMoves v0.1.81
 
+Blog API collections stop at native X-WP-TotalPages, including exact full-page
+boundaries. ReadMedia and original-image byte verification recover uploads without
+duplicating them; unsafe original basenames remain rejected. Four guarded routes
+and real PowerShell entrypoint regressions preserve publication/schedule gates.
+
 Use StemLab 1.16.0's native saved-analysis fusion and pinned local acoustic model
 views through a dedicated, illustrated workflow and six guarded installation
 targets. Preserve exact master/canonical identity, vocal parts, original edges,
