@@ -8,6 +8,17 @@ WorkflowMoves is the guarded workflow layer of the DanceFlow ecosystem. It packa
 
 The public repository contains only reusable workflow material. Song audio, artwork, reports, credentials, correspondence, private coordination and rights evidence remain outside it.
 
+## Native lyric model fusion
+
+The [multi-analysis lyric workflow](workflows/stemlab-lyric-fusion.md) uses
+StemLab 1.16.0's native importer and pinned local acoustic views. It preserves
+source clocks, canonical occurrences, model-family grouping, excluded repaired
+timestamps and separate word/line export gates. Inspect the actual measured
+synthetic chart in the guide. Preview `stemlab-lyric-fusion-routes.json` with
+`--check`, apply that same reviewed plan, then verify a repeat check is current.
+This installs guidance only; it does not download models, adopt timings or restart
+workers. Artist listening approval remains separate.
+
 ## Animated storyboards and the FrameRudiments 1.0 palette
 
 The [animated-storyboard workflow](workflows/animated-storyboards.md) makes

@@ -1,3 +1,13 @@
+# WorkflowMoves v0.1.81
+
+Use StemLab 1.16.0's native saved-analysis fusion and pinned local acoustic model
+views through a dedicated, illustrated workflow and six guarded installation
+targets. Preserve exact master/canonical identity, vocal parts, original edges,
+model-family grouping, repaired-Qwen exclusions and separate word/line export
+holds. The actual synthetic chart demonstrates the selection; it is not an
+accuracy benchmark. No private song data, weights, timing adoption or worker
+restart is included.
+
 # WorkflowMoves v0.1.80
 
 Check the authorised original lyric field before recovering words with ASR,
