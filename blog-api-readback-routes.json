@@ -1,0 +1,6 @@
+[
+  {"target":"Tools/WordPress Blog API/wordpress_blog_api.ps1","source":"tools/wordpress_blog_api.ps1","mode":"copy","previous_sources":["previous/0.1.80/tools/wordpress_blog_api.ps1","previous/0.1.80-local/tools/wordpress_blog_api.ps1"]},
+  {"target":"Tools/WordPress Blog API/test-original-media.ps1","source":"tools/test-original-media.ps1","mode":"copy"},
+  {"target":"Workflows/wordpress-blog-readback-and-pagination.md","source":"workflows/wordpress-blog-readback-and-pagination.md","mode":"copy"},
+  {"target":"Workflows/wordpress-blog-rest-api.md","source":"fragments/blog-api-readback.md","mode":"insert","anchor":"![Separate story assessment, delivery and public verification](media/blogworthiness-flow.svg)","identity":"## Native media readback and complete collections"}
+]

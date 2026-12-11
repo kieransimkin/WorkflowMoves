@@ -8,6 +8,15 @@ WorkflowMoves is the guarded workflow layer of the DanceFlow ecosystem. It packa
 
 The public repository contains only reusable workflow material. Song audio, artwork, reports, credentials, correspondence, private coordination and rights evidence remain outside it.
 
+## Complete blog inventories and original-media readback
+
+The [native blog API recovery guide](workflows/wordpress-blog-readback-and-pagination.md)
+distinguishes uploaded originals from WordPress display derivatives and reads
+existing media without repeating uploads. Header-bounded collections handle exact
+100/200-record page boundaries. Preview `blog-api-readback-routes.json`, apply the
+reviewed four-target plan, then require a current repeat check. Existing manifest,
+publication and single-mutation guards remain in force.
+
 ## Native lyric model fusion
 
 The [multi-analysis lyric workflow](workflows/stemlab-lyric-fusion.md) uses

@@ -1,12 +1,13 @@
 #Requires -Version 7.5
 [CmdletBinding()]
 param(
-    [ValidateSet('Inventory','ReadPost','UploadMedia','CreateDraft','PublishPost','SchedulePost','UpdateScheduledPost')][string]$Mode='Inventory',
+    [ValidateSet('Inventory','ReadPost','ReadMedia','UploadMedia','CreateDraft','PublishPost','SchedulePost','UpdateScheduledPost')][string]$Mode='Inventory',
     [string]$SiteUrl='https://kieransimkin.co.uk',
     [string]$CredentialPath='Z:\My Songs\.secrets\wordpress-api\kieransimkin-epk.credential.xml',
     [string]$ManifestPath,
     [string]$ExpectedManifestSha256,
     [int]$PostId,
+    [int]$MediaId,
     [Parameter(Mandatory=$true)][string]$ReceiptOut,
     [switch]$Execute
 )
@@ -24,6 +25,19 @@ function Hash-Bytes([byte[]]$Bytes){
     try{return ([BitConverter]::ToString($sha.ComputeHash($Bytes))).Replace('-','').ToLowerInvariant()}
     finally{$sha.Dispose()}
 }
+function Get-OriginalMediaUrl($Attachment){
+    $url=[string]$Attachment.source_url
+    $details=$Attachment.PSObject.Properties['media_details']
+    if($details -and $details.Value){
+        $originalProperty=$details.Value.PSObject.Properties['original_image']
+        if($originalProperty -and $originalProperty.Value){
+            $original=[string]$originalProperty.Value
+            if($original -notmatch '^[a-zA-Z0-9_.-]+$' -or $original -in @('.','..')){throw 'Unsafe original image basename in WordPress media metadata'}
+            return [uri]::new([uri]$url,[uri]::EscapeDataString($original)).AbsoluteUri
+        }
+    }
+    return $url
+}
 function Same-Ids($Left,$Right){
     return ((@($Left|Sort-Object -Unique) -join ',') -ceq (@($Right|Sort-Object -Unique) -join ','))
 }
@@ -32,16 +46,19 @@ function Save-Json($Value){
     if($parent){New-Item -ItemType Directory -Path $parent -Force|Out-Null}
     [IO.File]::WriteAllText($ReceiptOut,($Value|ConvertTo-Json -Depth 30),$utf8)
 }
-function Request([string]$Method,[string]$Route,$Value=$null,[string]$File=$null,[string]$Mime=$null){
+function Request([string]$Method,[string]$Route,$Value=$null,[string]$File=$null,[string]$Mime=$null,$ResponseHeaders=$null){
+    if($null -ne $ResponseHeaders -and $ResponseHeaders -isnot [ref]){throw 'ResponseHeaders requires an explicit reference.'}
     try{
         $args=@{Method=$Method;Uri=($site+'/wp-json/wp/v2/'+$Route);Headers=$headers;TimeoutSec=90}
         if($File){$args.InFile=$File;$args.ContentType=$Mime}
         elseif($null -ne $Value){$args.Body=$utf8.GetBytes(($Value|ConvertTo-Json -Depth 25 -Compress));$args.ContentType='application/json; charset=utf-8'}
+        if($null -ne $ResponseHeaders){$args.ResponseHeadersVariable='wpBlogResponseHeaders'}
         $reply=Invoke-RestMethod @args
+        if($null -ne $ResponseHeaders){$ResponseHeaders.Value=$wpBlogResponseHeaders}
         return $reply
     }catch{
         $code='unavailable'
-        if($_.Exception.Response){try{$code=[int]$_.Exception.Response.StatusCode}catch{}}
+        if($_.Exception.PSObject.Properties.Name -contains 'Response' -and $null -ne $_.Exception.Response){try{$code=[int]$_.Exception.Response.StatusCode}catch{}}
         throw ('WordPress '+$Method+' request failed; HTTP '+$code+'. Outcome may be uncertain. Re-read; do not blindly repeat.')
     }
 }
@@ -68,12 +85,17 @@ function Assert-ReviewedSchedule($Manifest){
     if($when.UtcDateTime -le [DateTime]::UtcNow.AddMinutes(5)){throw 'Publication time must remain safely in the future'}
 }
 function Collection([string]$Route){
-    $all=@();$page=1
+    $all=@();$page=1;$lastPage=0
     do{
         $join=if($Route.Contains('?')){'&'}else{'?'}
-        $batch=@(Request 'Get' ($Route+$join+'per_page=100&page='+$page))
+        $pageHeaders=$null
+        $batch=@(Request -Method 'Get' -Route ($Route+$join+'per_page=100&page='+$page) -ResponseHeaders ([ref]$pageHeaders))
+        if($null -eq $pageHeaders){throw 'WordPress collection pagination headers are unavailable; no mutation attempted.'}
+        $pageCount=@($pageHeaders['X-WP-TotalPages'])
+        if($pageCount.Count -ne 1 -or -not [int]::TryParse([string]$pageCount[0],[ref]$lastPage) -or $lastPage -lt 0 -or $lastPage -gt 10000){throw 'Invalid WordPress X-WP-TotalPages; no mutation attempted.'}
+        if($page -gt [Math]::Max(1,$lastPage)){throw 'WordPress collection changed during pagination; inspect before continuing.'}
         $all+=$batch;$page++
-    }while($batch.Count -eq 100)
+    }while($page -le $lastPage)
     return $all
 }
 try{
@@ -89,6 +111,12 @@ try{
         if($PostId -lt 1){throw 'A positive PostId is required'}
         Save-Json (Review (Request 'Get' ('posts/'+$PostId+'?context=edit')))
         Write-Output ('Saved independent post readback '+$PostId)
+        return
+    }
+    if($Mode -eq 'ReadMedia'){
+        if($MediaId -lt 1){throw 'A positive MediaId is required'}
+        Save-Json ([ordered]@{state='verified_read';attachment=(Request 'Get' ('media/'+$MediaId+'?context=edit'))})
+        Write-Output ('Saved independent media readback '+$MediaId)
         return
     }
     if(-not $Execute){throw 'Mutation requires the explicit Execute switch'}
@@ -117,10 +145,11 @@ try{
         Save-Json ([ordered]@{state='uploaded';attachment=$uploaded;local_sha256=$manifest.sha256})
         $saved=Request 'Get' ('media/'+$uploaded.id+'?context=edit')
         if($saved.slug -ne $slug -or $saved.mime_type -ne $manifest.mime_type -or $saved.alt_text -ne $manifest.alt_text -or $saved.title.raw -ne $manifest.title -or $saved.caption.raw -ne $manifest.caption){throw 'Attachment metadata mismatch; initial receipt retained; do not repeat upload'}
-        $response=Invoke-WebRequest -Uri $saved.source_url -TimeoutSec 90
+        $originalUrl=Get-OriginalMediaUrl $saved
+        $response=Invoke-WebRequest -Uri $originalUrl -TimeoutSec 90
         $publicBytes=if($response.Content -is [byte[]]){$response.Content}else{$response.RawContentStream.ToArray()}
         if((Hash-Bytes $publicBytes) -ne $manifest.sha256){throw 'Hosted original media hash mismatch; initial receipt retained'}
-        Save-Json ([ordered]@{state='verified_hosted_bytes';attachment=$saved;local_sha256=$manifest.sha256;hosted_sha256=(Hash-Bytes $publicBytes);public_use_basis=$manifest.public_use_basis})
+        Save-Json ([ordered]@{state='verified_hosted_bytes';attachment=$saved;original_source_url=$originalUrl;display_source_url=$saved.source_url;local_sha256=$manifest.sha256;hosted_sha256=(Hash-Bytes $publicBytes);public_use_basis=$manifest.public_use_basis})
         Write-Output ('Verified attachment '+$saved.id)
         return
     }

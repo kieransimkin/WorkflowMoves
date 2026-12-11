@@ -27,7 +27,7 @@ $root='ROOT'
 $tool='TOOL'
 $global:MockPost=[pscustomobject]@{id=4;status='draft';date_gmt='';slug='synthetic-article';title=[pscustomobject]@{raw='Synthetic title'};content=[pscustomobject]@{raw='<p>Original</p><figure>Test</figure>'};excerpt=[pscustomobject]@{raw='Synthetic excerpt'};author=1;categories=@(21);tags=@();featured_media=9;link='https://example.invalid/synthetic-article/'}
 function Import-Clixml { param($LiteralPath) return [pscredential]::new('synthetic-user',(ConvertTo-SecureString 'synthetic-fixture-only' -AsPlainText -Force)) }
-function Invoke-RestMethod { param($Method,$Uri,$Headers,$TimeoutSec,$Body,$ContentType,$InFile)
+function Invoke-RestMethod { param($Method,$Uri,$Headers,$TimeoutSec,$Body,$ContentType,$InFile,$ResponseHeadersVariable)
  if($Method -eq 'Post'){
   $global:MockWrites++
   $global:LastFields=[Text.Encoding]::UTF8.GetString($Body)|ConvertFrom-Json -DateKind String
@@ -44,6 +44,11 @@ function Invoke-RestMethod { param($Method,$Uri,$Headers,$TimeoutSec,$Body,$Cont
   return $global:MockPost
  }
  $global:MockReads++
+ if($ResponseHeadersVariable){
+  $pages=if($Uri -match '/posts\\?' -and $global:Case -in @('inventory','inventory-200')){'2'}elseif($Uri -match '/posts\\?' -and $global:Case -in @('duplicate','inventory-100')){'1'}else{'0'}
+  $syntheticHeaders=if($global:Case -eq 'inventory-no-header'){@{}}else{@{'X-WP-TotalPages'=@($pages)}}
+  Set-Variable -Name $ResponseHeadersVariable -Value $syntheticHeaders -Scope 1
+ }
  if($Uri -match '/posts/4\\?'){ return $global:MockPost }
  if($Uri -match '/posts\\?' -and $global:Case -eq 'duplicate'){ return $global:MockPost }
  if($Uri -match '/posts\\?' -and $global:Case -eq 'inventory'){
@@ -51,15 +56,30 @@ function Invoke-RestMethod { param($Method,$Uri,$Headers,$TimeoutSec,$Body,$Cont
   Write-Output -NoEnumerate $items
   return
  }
+ if($Uri -match '/posts\\?' -and $global:Case -in @('inventory-100','inventory-200')){
+  $page=if($Uri -match 'page=(\\d+)$'){[int]$Matches[1]}else{throw 'No requested page'}
+  $limit=if($global:Case -eq 'inventory-100'){1}else{2}
+  if($page -gt $limit){throw 'Requested an out-of-range collection page'}
+  $start=($page-1)*100+1
+  Write-Output -NoEnumerate @($start..($start+99)|ForEach-Object{[pscustomobject]@{id=$_}})
+  return
+ }
  Write-Output -NoEnumerate @()
 }
 function Manifest($value,$name){$p=Join-Path $root $name;[IO.File]::WriteAllText($p,($value|ConvertTo-Json -Depth 20),[Text.UTF8Encoding]::new($false));return $p}
-if($global:Case -eq 'inventory'){
+if($global:Case -like 'inventory*'){
  $out=Join-Path $root 'inventory.json'
- & $tool -Mode Inventory -SiteUrl 'https://example.invalid' -ReceiptOut $out
- $saved=Get-Content -LiteralPath $out -Raw|ConvertFrom-Json
- if($saved.posts.Count -ne 101 -or $saved.posts[0].id -ne 1 -or $saved.posts[100].id -ne 101){throw 'Collection was truncated or nested'}
- if($saved.categories.Count -ne 0 -or $saved.tags.Count -ne 0){throw 'Empty arrays changed shape'}
+ $caught=$false
+ try{ & $tool -Mode Inventory -SiteUrl 'https://example.invalid' -ReceiptOut $out }catch{$caught=$true;if($global:Case -ne 'inventory-no-header'){throw}}
+ if($global:Case -eq 'inventory-no-header'){
+  if(-not $caught -or $global:MockWrites -ne 0 -or (Test-Path $out)){throw 'Missing headers were silently accepted'}
+ }else{
+  $saved=Get-Content -LiteralPath $out -Raw|ConvertFrom-Json
+  $expected=if($global:Case -eq 'inventory-100'){100}elseif($global:Case -eq 'inventory-200'){200}elseif($global:Case -eq 'inventory-empty'){0}else{101}
+  if($saved.posts.Count -ne $expected -or ($expected -gt 0 -and ($saved.posts[0].id -ne 1 -or $saved.posts[-1].id -ne $expected))){throw 'Collection was truncated or nested'}
+  if($saved.categories.Count -ne 0 -or $saved.tags.Count -ne 0){throw 'Empty arrays changed shape'}
+  if($global:MockReads -ne [Math]::Max(1,[Math]::Ceiling($expected/100.0))+2 -or $global:MockWrites -ne 0){throw 'Read beyond declared last page or mutated inventory'}
+ }
 }elseif($global:Case -eq 'draft'){
  $body=Join-Path $root 'body.html'
  [IO.File]::WriteAllText($body,$global:MockPost.content.raw,[Text.UTF8Encoding]::new($false))
@@ -141,6 +161,13 @@ Write-Output ('PASS '+$global:Case)
             self.assertIn('PASS ' + case, completed.stdout)
 
     def test_inventory_flattens_native_rest_arrays_and_pages(self): self.run_case('inventory')
+    def test_inventory_exactly_one_full_page_does_not_request_page_two(self): self.run_case('inventory-100')
+    def test_inventory_exactly_two_full_pages_does_not_request_page_three(self): self.run_case('inventory-200')
+    def test_empty_inventory_preserves_empty_arrays(self): self.run_case('inventory-empty')
+    def test_missing_pagination_headers_fail_without_mutation(self): self.run_case('inventory-no-header')
+    def test_original_media_url_uses_safe_original_basename(self):
+        run = subprocess.run([PWSH, '-NoProfile', '-File', str(SCRIPT.with_name('test-original-media.ps1'))], capture_output=True, text=True)
+        self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
     def test_draft_accepts_server_taxonomy_order_with_exact_membership(self): self.run_case('draft')
     def test_publish_is_one_status_only_write_after_review(self): self.run_case('publish')
     def test_stale_review_never_publishes(self): self.run_case('stale')
