@@ -2,6 +2,12 @@
 
 ## Full ecosystem and release preflight
 
+For native lyric model fusion, follow `workflows/stemlab-lyric-fusion.md` and
+preview its dedicated routes before installation. Require the actual qualified
+StemLab 1.16.0+ runtime, exact master and canonical occurrence identity, independent
+family grouping, retained repaired-edge exclusions and separate word/line gates.
+The guidance does not authorise model downloads, timing adoption or worker restarts.
+
 Before every new workflow run, check the latest stable official release and observe the actual runtime used by the job. Follow [the shared preflight](https://github.com/kieransimkin/DanceFlow/blob/main/docs/workflows/release-preflight.md), this project's [people-and-agent guide](docs/ECOSYSTEM.md), the selected route manifest and each relevant Potential problems section.
 
 Review the complete relevant capability inventory rather than only a familiar command. Use and compose every DanceFlow component that materially serves the authorised task: FrameRudiments for offline video composition, StemLab for audio and timing evidence, DanceRudiments for native movement, DanceMoves for live web motion, PrismMoves and PixelCue for visual evidence, and the other maintained packages through their supported file or API contracts. Preserve independent tool identities, exact source/package identity, clocks, privacy, costs and separate deployment gates.

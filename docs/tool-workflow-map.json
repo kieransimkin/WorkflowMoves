@@ -10,7 +10,8 @@
         "workflows/ecosystem-tool-workflows.md",
         "workflows/lyric-timing-review.md",
         "workflows/stemlab-phrase-and-clip-evidence.md",
-        "workflows/stemlab-fourier-frequency-bands.md"
+        "workflows/stemlab-fourier-frequency-bands.md",
+        "workflows/stemlab-lyric-fusion.md"
       ],
       "task": "Analyse selected audio/MIDI evidence or edit supported timing lanes",
       "inputs": [
@@ -23,7 +24,8 @@
       "acceptance": [
         "Compare original and offset beat grids, including half/double-time hypotheses",
         "Verify source-bound word edges and compare display starts and clears separately",
-        "Hash original inputs before/after; review estimated lyrics and MIDI"
+        "Hash original inputs before/after; review estimated lyrics and MIDI",
+        "Fuse exact-source saved native analyses with model-family grouping, repaired-edge exclusions and separate word/line gates"
       ],
       "limits": [
         "Detector confidence is not artist-approved BPM or transcription",
