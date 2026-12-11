@@ -1,3 +1,7 @@
+# WorkflowMoves v0.1.83
+
+Require a timed transition choice for scene cuts, lyric changes, lyric card disappearance and lyric card reappearance. The storyboard template records the native effect, clock and settled state, and the rendering and verification guides require playable 60 fps checks across each applicable boundary. Explicit cuts, holds and inapplicable cases are covered.
+
 # WorkflowMoves v0.1.82
 
 Add the tested 4K60 input-video composition route: native FrameRudiments motion

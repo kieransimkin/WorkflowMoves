@@ -11,7 +11,8 @@
       "previous/0.1.73/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.78/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/SKILL.md",
-      "previous/0.1.79/skills/storyboard-lyric-videos/SKILL.md"
+      "previous/0.1.79/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/0.1.82/skills/storyboard-lyric-videos/SKILL.md"
     ]
   },
   {
@@ -33,7 +34,8 @@
       "previous/0.1.71/skills/storyboard-lyric-videos/assets/storyboard-template.md",
       "previous/0.1.73/skills/storyboard-lyric-videos/assets/storyboard-template.md",
       "previous/0.1.78/skills/storyboard-lyric-videos/assets/storyboard-template.md",
-      "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/assets/storyboard-template.md"
+      "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+      "previous/0.1.82/skills/storyboard-lyric-videos/assets/storyboard-template.md"
     ]
   },
   {
@@ -62,7 +64,8 @@
       "previous/0.1.73/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.78/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/SKILL.md",
-      "previous/0.1.79/skills/storyboard-lyric-videos/SKILL.md"
+      "previous/0.1.79/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/0.1.82/skills/storyboard-lyric-videos/SKILL.md"
     ]
   },
   {
@@ -84,7 +87,8 @@
       "previous/0.1.71/skills/storyboard-lyric-videos/assets/storyboard-template.md",
       "previous/0.1.73/skills/storyboard-lyric-videos/assets/storyboard-template.md",
       "previous/0.1.78/skills/storyboard-lyric-videos/assets/storyboard-template.md",
-      "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/assets/storyboard-template.md"
+      "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+      "previous/0.1.82/skills/storyboard-lyric-videos/assets/storyboard-template.md"
     ]
   },
   {
@@ -220,7 +224,10 @@
   {
     "target": "Workflows/animated-storyboards.md",
     "source": "workflows/animated-storyboards.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.82/workflows/animated-storyboards.md"
+    ]
   },
   {
     "target": "Workflows/media/framerudiments-1-0-type-choreography.mp4",
