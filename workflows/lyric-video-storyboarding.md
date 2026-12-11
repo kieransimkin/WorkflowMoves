@@ -43,6 +43,18 @@ Use [lyric timing review](lyric-timing-review.md) for unresolved sung boundaries
 
 Before an audience-facing opening test, apply [Shorts performance learning](shorts-performance-learning.md) for platform-specific metrics, a single-variable control/treatment, source identity and comparable-age decisions. Keep a production preference distinct from an audience result.
 
+## Prepare 4K60 input video
+
+For lower-rate or lower-resolution footage, follow the maintained
+[4K60 input-video contract](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/prepare-video-4k60.md).
+Verify the actual FrameRudiments interpolation and RasterMoves video interfaces,
+source hashes and exact clocks. Compare processing order on a short real passage;
+retain the selected source-to 60 fps map, aspect-preserving UHD treatment and
+lossless handoff where needed. Keep editable words and native effects after
+footage interpolation. Budget the complete batch, prepared-PNG limits and
+physical capacity before freezing a scheduler-owned job. Encoded60 fps, visual
+quality, artist approval and publication remain separate evidence states.
+
 ## Potential problems
 
 If source identities conflict, keep precise timing pending and retain the conceptual brief. If audience evidence is missing, label the creative hypothesis and plan a later native readback. Normal storyboarding includes bounded native animatics, preserving their original source clock; a contact sheet cannot verify continuous motion. See the skill's Potential problems for recovery and installation holds.

@@ -2,6 +2,18 @@
 
 Audited 23 October 2026: **v0.3.4**, exact source [`db26fbf1211f04da5f2d4f6e0eb78387597f6149`](https://github.com/kieransimkin/RasterMoves/tree/db26fbf1211f04da5f2d4f6e0eb78387597f6149). This is a dated source/documentation audit, not installed-runtime or end-to-end acceptance. [Check current releases before use](../workflows/release-preflight.md).
 
+## Prepare 4K60 input video
+
+For lower-rate or lower-resolution footage, follow the maintained
+[4K60 input-video contract](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/prepare-video-4k60.md).
+Verify the actual FrameRudiments interpolation and RasterMoves video interfaces,
+source hashes and exact clocks. Compare processing order on a short real passage;
+retain the selected source-to 60 fps map, aspect-preserving UHD treatment and
+lossless handoff where needed. Keep editable words and native effects after
+footage interpolation. Budget the complete batch, prepared-PNG limits and
+physical capacity before freezing a scheduler-owned job. Encoded60 fps, visual
+quality, artist approval and publication remain separate evidence states.
+
 ## Current README feature routes
 
 - [Agents and contributors](https://github.com/kieransimkin/RasterMoves/blob/db26fbf1211f04da5f2d4f6e0eb78387597f6149/README.md#agents-and-contributors)

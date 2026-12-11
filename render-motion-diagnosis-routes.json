@@ -4,7 +4,8 @@
     "source": "workflows/render-motion-diagnosis.md",
     "mode": "copy",
     "previous_sources": [
-      "previous/0.1.78/workflows/render-motion-diagnosis.md"
+      "previous/0.1.78/workflows/render-motion-diagnosis.md",
+      "previous/0.1.81/workflows/render-motion-diagnosis.md"
     ]
   },
   {

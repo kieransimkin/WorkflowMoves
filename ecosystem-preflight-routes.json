@@ -61,7 +61,10 @@
   {
     "source": "workflows/danceflow/capabilities/rastermoves.md",
     "target": "Workflows/DanceFlow/capabilities/rastermoves.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.81/workflows/danceflow/capabilities/rastermoves.md"
+    ]
   },
   {
     "source": "workflows/danceflow/capabilities/react-timeline-sequence.md",

@@ -8,6 +8,19 @@ WorkflowMoves is the guarded workflow layer of the DanceFlow ecosystem. It packa
 
 The public repository contains only reusable workflow material. Song audio, artwork, reports, credentials, correspondence, private coordination and rights evidence remain outside it.
 
+## Source-bound 4K60 input video
+
+The [video-preparation guide](workflows/prepare-video-4k60.md) composes native
+FrameRudiments motion interpolation with RasterMoves 0.4.1 streaming upscaling.
+It covers exact rational clocks, bounded processing-order comparisons, lossless
+RGB handoffs, aspect-preserving UHD treatment, prepared-frame budgets and
+physically reserved OS-owned jobs. Editable lyrics and effects stay on the
+native final clock. Actual synthetic tool demonstrations and a labelled
+schematic distinguish interface evidence from source-specific visual approval.
+Preview `video-input-4k60-routes.json` with `--check`, apply that reviewed
+nine-target plan, then verify a repeat check is current. Feature availability
+still requires the actual released/installed/candidate identity check.
+
 ## Complete blog inventories and original-media readback
 
 The [native blog API recovery guide](workflows/wordpress-blog-readback-and-pagination.md)
