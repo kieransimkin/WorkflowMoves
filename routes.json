@@ -785,7 +785,8 @@
     "previous_source": "previous/0.1.24/workflows/scheduled-danceflow-tool-use.md",
     "previous_sources": [
       "previous/0.1.64/scheduled-danceflow-tool-use.md",
-      "previous/0.1.65/scheduled-danceflow-tool-use.md"
+      "previous/0.1.65/scheduled-danceflow-tool-use.md",
+      "previous/0.1.81/workflows/scheduled-danceflow-tool-use.md"
     ]
   },
   {
@@ -991,7 +992,8 @@
       "previous/0.1.73/workflows/lyric-video-storyboarding.md",
       "previous/0.1.78/workflows/lyric-video-storyboarding.md",
       "previous/0.1.78/local-adopted/workflows/lyric-video-storyboarding.md",
-      "previous/0.1.79/workflows/lyric-video-storyboarding.md"
+      "previous/0.1.79/workflows/lyric-video-storyboarding.md",
+      "previous/0.1.81/workflows/lyric-video-storyboarding.md"
     ]
   },
   {
@@ -1159,5 +1161,64 @@
     "source": "workflows/media/shorts-tiktok-reels-planning-overlay.svg",
     "mode": "copy",
     "previous_source": "previous/0.1.78/shorts-tiktok-reels-planning-overlay.svg"
+  },
+  {
+    "target": "Workflows/prepare-video-4k60.md",
+    "source": "workflows/prepare-video-4k60.md",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/media/video-4k60-pipeline.svg",
+    "source": "workflows/media/video-4k60-pipeline.svg",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/framerudiments-rendering.md",
+    "source": "fragments/video-input-4k60.md",
+    "mode": "insert",
+    "anchor": "## Review lyric timing and revisions",
+    "identity": "## Prepare 4K60 input video"
+  },
+  {
+    "target": "Workflows/lyric-video-storyboarding.md",
+    "source": "fragments/video-input-4k60.md",
+    "mode": "insert",
+    "anchor": "## Potential problems",
+    "identity": "## Prepare 4K60 input video"
+  },
+  {
+    "target": "Workflows/SHORT-FORM-VIDEO-WORKFLOW.md",
+    "source": "fragments/video-input-4k60.md",
+    "mode": "insert",
+    "anchor": "## Acceptance checklist",
+    "identity": "## Prepare 4K60 input video"
+  },
+  {
+    "target": "Workflows/scheduled-danceflow-tool-use.md",
+    "source": "fragments/video-input-4k60.md",
+    "mode": "insert",
+    "anchor": "## Establish the capability plan",
+    "identity": "## Prepare 4K60 input video"
+  },
+  {
+    "target": "Workflows/rendered-video-verification.md",
+    "source": "fragments/video-input-4k60.md",
+    "mode": "insert",
+    "anchor": "## Verify the exact final bytes",
+    "identity": "## Prepare 4K60 input video"
+  },
+  {
+    "target": "Workflows/render-motion-diagnosis.md",
+    "source": "fragments/video-input-4k60.md",
+    "mode": "insert",
+    "anchor": "## Choose a targeted correction",
+    "identity": "## Prepare 4K60 input video"
+  },
+  {
+    "target": "Workflows/DanceFlow/capabilities/rastermoves.md",
+    "source": "fragments/video-input-4k60.md",
+    "mode": "insert",
+    "anchor": "## Current README feature routes",
+    "identity": "## Prepare 4K60 input video"
   }
 ]

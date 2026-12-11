@@ -75,7 +75,8 @@
         "workflows/rendered-video-verification.md",
         "workflows/lyric-video-storyboarding.md",
         "workflows/animated-storyboards.md",
-        "workflows/framerudiments-production-handoffs.md"
+        "workflows/framerudiments-production-handoffs.md",
+        "workflows/prepare-video-4k60.md"
       ],
       "task": "Author animated native storyboards and compose deterministic offline videos or bounded preset experiments",
       "inputs": [
@@ -92,7 +93,8 @@
         "Compare decoded object motion with the native source-time trajectory when the output looks stepped",
         "For feedback, replay preceding frames and compare programme, silence and probe conditions",
         "For a bounded splice, verify decoded seams and any retained picture and soundtrack against the parent",
-        "Preview the chosen opening, development, transition and payoff; inspect actual selected effect interactions and readable holds"
+        "Preview the chosen opening, development, transition and payoff; inspect actual selected effect interactions and readable holds",
+        "Verify source-bound native motion interpolation, aspect-preserving UHD reconstruction, exact rational timestamps and separate editable overlays"
       ],
       "limits": [
         "A controlled response or cached still does not prove musical quality",
@@ -158,7 +160,8 @@
       "role": "component",
       "capabilities": "workflows/danceflow/capabilities/rastermoves.md",
       "workflows": [
-        "workflows/ecosystem-tool-workflows.md"
+        "workflows/ecosystem-tool-workflows.md",
+        "workflows/prepare-video-4k60.md"
       ],
       "task": "Prepare a reviewed upscale or bounded refinement comparison",
       "inputs": [
@@ -170,7 +173,8 @@
       ],
       "acceptance": [
         "Inspect actual delivered dimensions, alpha, edges and crop",
-        "Compare target-size candidates against the original"
+        "Compare target-size candidates against the original",
+        "Verify source-bound native motion interpolation, aspect-preserving UHD reconstruction, exact rational timestamps and separate editable overlays"
       ],
       "limits": [
         "A model catalogue entry is not an installed or useful model",

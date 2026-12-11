@@ -1,0 +1,61 @@
+[
+  {
+    "target": "Workflows/prepare-video-4k60.md",
+    "source": "workflows/prepare-video-4k60.md",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/media/video-4k60-pipeline.svg",
+    "source": "workflows/media/video-4k60-pipeline.svg",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/framerudiments-rendering.md",
+    "source": "fragments/video-input-4k60.md",
+    "mode": "insert",
+    "anchor": "## Review lyric timing and revisions",
+    "identity": "## Prepare 4K60 input video"
+  },
+  {
+    "target": "Workflows/lyric-video-storyboarding.md",
+    "source": "fragments/video-input-4k60.md",
+    "mode": "insert",
+    "anchor": "## Potential problems",
+    "identity": "## Prepare 4K60 input video"
+  },
+  {
+    "target": "Workflows/SHORT-FORM-VIDEO-WORKFLOW.md",
+    "source": "fragments/video-input-4k60.md",
+    "mode": "insert",
+    "anchor": "## Acceptance checklist",
+    "identity": "## Prepare 4K60 input video"
+  },
+  {
+    "target": "Workflows/scheduled-danceflow-tool-use.md",
+    "source": "fragments/video-input-4k60.md",
+    "mode": "insert",
+    "anchor": "## Establish the capability plan",
+    "identity": "## Prepare 4K60 input video"
+  },
+  {
+    "target": "Workflows/rendered-video-verification.md",
+    "source": "fragments/video-input-4k60.md",
+    "mode": "insert",
+    "anchor": "## Verify the exact final bytes",
+    "identity": "## Prepare 4K60 input video"
+  },
+  {
+    "target": "Workflows/render-motion-diagnosis.md",
+    "source": "fragments/video-input-4k60.md",
+    "mode": "insert",
+    "anchor": "## Choose a targeted correction",
+    "identity": "## Prepare 4K60 input video"
+  },
+  {
+    "target": "Workflows/DanceFlow/capabilities/rastermoves.md",
+    "source": "fragments/video-input-4k60.md",
+    "mode": "insert",
+    "anchor": "## Current README feature routes",
+    "identity": "## Prepare 4K60 input video"
+  }
+]

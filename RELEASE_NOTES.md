@@ -1,3 +1,14 @@
+# WorkflowMoves v0.1.82
+
+Add the tested 4K60 input-video composition route: native FrameRudiments motion
+interpolation, RasterMoves 0.4.1 video reconstruction, exact frame/PTS maps,
+lossless RGB handoffs and aspect-preserving UHD conformance. Compare processing
+order before freezing work, keep typography on the native final clock, and
+budget PNG limits plus physically reserved scheduler-owned batches. Nine
+guarded targets, public synthetic demonstrations and a labelled diagram retain
+identity/approval boundaries. Preserve the exact 0.1.81 source predecessors;
+private song assets, paths, scheduler definitions and model weights do not ship.
+
 # WorkflowMoves v0.1.81
 
 Blog API collections stop at native X-WP-TotalPages, including exact full-page

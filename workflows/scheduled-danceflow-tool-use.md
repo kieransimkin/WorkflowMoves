@@ -31,6 +31,18 @@ as the scene calls for them. Preflight the chosen route and verify the exact
 encode. Use DanceMoves for live effects and playback.
 [WorkflowMoves feature guide](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/framerudiments-rendering-features.md).
 
+## Prepare 4K60 input video
+
+For lower-rate or lower-resolution footage, follow the maintained
+[4K60 input-video contract](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/prepare-video-4k60.md).
+Verify the actual FrameRudiments interpolation and RasterMoves video interfaces,
+source hashes and exact clocks. Compare processing order on a short real passage;
+retain the selected source-to 60 fps map, aspect-preserving UHD treatment and
+lossless handoff where needed. Keep editable words and native effects after
+footage interpolation. Budget the complete batch, prepared-PNG limits and
+physical capacity before freezing a scheduler-owned job. Encoded60 fps, visual
+quality, artist approval and publication remain separate evidence states.
+
 ## Establish the capability plan
 
 Use the owning project's maintained DanceFlow ecosystem guide for membership. Review current released documentation, available commands/APIs, installed/imported runtime identity, reusable workflows and their Potential problems sections before selecting a route. Familiar entrypoints and loaded plugins do not represent the entire tool. Distinguish released, installed, served and merely staged capabilities; inspect tagged docs and feature coverage when release notes are sparse. Avoid historical checkout or policy-only release tags as runtime authority.
