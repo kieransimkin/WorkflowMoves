@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animate a Sprite Rig"
+  short_description: "Animate registered cutouts and verify contact poses"
+  default_prompt: "Use $animate-sprite-rig to animate my finished character and check a 60 fps contact preview."

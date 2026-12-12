@@ -1,0 +1,82 @@
+[
+  {
+    "target": "skill-source/animate-sprite-rig/SKILL.md",
+    "source": "skills/animate-sprite-rig/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "target": ".agents/skills/animate-sprite-rig/SKILL.md",
+    "source": "skills/animate-sprite-rig/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "target": "skill-source/animate-sprite-rig/agents/openai.yaml",
+    "source": "skills/animate-sprite-rig/agents/openai.yaml",
+    "mode": "copy"
+  },
+  {
+    "target": ".agents/skills/animate-sprite-rig/agents/openai.yaml",
+    "source": "skills/animate-sprite-rig/agents/openai.yaml",
+    "mode": "copy"
+  },
+  {
+    "target": "skill-source/animate-sprite-rig/scripts/probe_rig.py",
+    "source": "skills/animate-sprite-rig/scripts/probe_rig.py",
+    "mode": "copy"
+  },
+  {
+    "target": ".agents/skills/animate-sprite-rig/scripts/probe_rig.py",
+    "source": "skills/animate-sprite-rig/scripts/probe_rig.py",
+    "mode": "copy"
+  },
+  {
+    "target": "skill-source/generate-body-fragment-sprites/SKILL.md",
+    "source": "skills/generate-body-fragment-sprites/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "target": ".agents/skills/generate-body-fragment-sprites/SKILL.md",
+    "source": "skills/generate-body-fragment-sprites/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "target": "skill-source/generate-body-fragment-sprites/agents/openai.yaml",
+    "source": "skills/generate-body-fragment-sprites/agents/openai.yaml",
+    "mode": "copy"
+  },
+  {
+    "target": ".agents/skills/generate-body-fragment-sprites/agents/openai.yaml",
+    "source": "skills/generate-body-fragment-sprites/agents/openai.yaml",
+    "mode": "copy"
+  },
+  {
+    "target": "skill-source/generate-body-fragment-sprites/scripts/check_parts.py",
+    "source": "skills/generate-body-fragment-sprites/scripts/check_parts.py",
+    "mode": "copy"
+  },
+  {
+    "target": ".agents/skills/generate-body-fragment-sprites/scripts/check_parts.py",
+    "source": "skills/generate-body-fragment-sprites/scripts/check_parts.py",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/body-fragment-sprites.md",
+    "source": "workflows/body-fragment-sprites.md",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/media/rigged-sprites.png",
+    "source": "workflows/media/rigged-sprites.png",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/media/rigged-sprites.mp4",
+    "source": "workflows/media/rigged-sprites.mp4",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/platform-media-safe-regions.md",
+    "source": "workflows/platform-media-safe-regions.md",
+    "mode": "copy"
+  }
+]
