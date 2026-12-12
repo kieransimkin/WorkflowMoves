@@ -1,0 +1,110 @@
+{
+  "$schema": "./effect-harness.schema.json",
+  "schemaVersion": 1,
+  "effect": {
+    "slug": "sample-effect",
+    "title": "Sample effect",
+    "pageId": 1,
+    "rootSelector": "[data-epk-effect-root]",
+    "candidate": "candidate.html",
+    "productionCss": [],
+    "productionJs": [],
+    "productionHashes": {},
+    "inputModes": ["pointer", "keyboard", "cue"]
+  },
+  "release": {
+    "bpm": null,
+    "bpmSource": "unknown",
+    "masterSha256": "PENDING",
+    "masterDurationMilliseconds": null
+  },
+  "preview": {
+    "viewports": [
+      { "name": "desktop", "width": 1440, "height": 1000 },
+      { "name": "tablet", "width": 900, "height": 1100 },
+      { "name": "mobile", "width": 390, "height": 844 }
+    ],
+    "physicalDevices": ["iPhone Safari", "Android Chrome"]
+  },
+  "parameters": [
+    {
+      "id": "master-intensity",
+      "group": "master",
+      "label": "Master intensity",
+      "type": "range",
+      "default": 1,
+      "min": 0,
+      "max": 1.5,
+      "step": 0.01,
+      "unit": "",
+      "apply": "css-variable",
+      "target": "--epk-effect-master-intensity",
+      "performanceSensitive": true,
+      "description": "Scales the complete effect inside its hard production bounds."
+    },
+    {
+      "id": "smoothing-ms",
+      "group": "master",
+      "label": "Smoothing time constant",
+      "type": "range",
+      "default": 45,
+      "min": 0,
+      "max": 160,
+      "step": 1,
+      "unit": "ms",
+      "apply": "adapter",
+      "target": "smoothingMilliseconds",
+      "performanceSensitive": false,
+      "description": "Controls response smoothing without introducing a fixed visual cadence."
+    },
+    {
+      "id": "loop-ticks",
+      "group": "timing",
+      "label": "Primary loop",
+      "type": "range",
+      "default": 16,
+      "min": 1,
+      "max": 128,
+      "step": 1,
+      "unit": "ticks",
+      "apply": "css-variable",
+      "target": "--epk-effect-loop-ticks",
+      "performanceSensitive": true,
+      "description": "Sets the primary loop as a semiquaver tick count for live comparison."
+    },
+    {
+      "id": "effect-depth",
+      "group": "effect",
+      "label": "Effect depth",
+      "type": "range",
+      "default": 1,
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "unit": "",
+      "apply": "css-variable",
+      "target": "--epk-effect-depth",
+      "performanceSensitive": true,
+      "description": "Release-specific depth multiplier applied by the production adapter."
+    }
+  ],
+  "cues": [],
+  "selectors": {
+    "owned": ["[data-epk-effect-root]"],
+    "stableControls": []
+  },
+  "budgets": {
+    "orientationP95Milliseconds": 0.5,
+    "orientationP99Milliseconds": 1,
+    "rafFrameShare": 0.25,
+    "cueHandlerFrameShare": 0.25,
+    "cueTotalFrameShare": 0.5,
+    "droppedFrameDeltaPercentagePoints": 1,
+    "longTaskMilliseconds": 50,
+    "maximumSamples": 20000
+  },
+  "cssPolicy": {
+    "failContinuous": ["width", "height", "top", "right", "bottom", "left", "margin", "padding", "gap", "background-position", "background-size", "box-shadow", "text-shadow", "object-position", "mask-position", "mask-size"],
+    "review": ["filter", "backdrop-filter", "clip-path", "mask-image", "mix-blend-mode", "background-image", "border-radius", "will-change"]
+  }
+}

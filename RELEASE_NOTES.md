@@ -1,3 +1,7 @@
+# WorkflowMoves v0.1.84
+
+Add two standalone cutout character skills, a registration checker, a native pose and reverse-seek probe, and a 60 fps demonstration. The optional portable library includes 23 skills and 65 workflows for media production, campaign evidence, publishing and recovery. Existing installations retain their project-specific instructions. See docs/portable-library.md for the guarded installation sequence.
+
 # WorkflowMoves v0.1.83
 
 Require a timed transition choice for scene cuts, lyric changes, lyric card disappearance and lyric card reappearance. The storyboard template records the native effect, clock and settled state, and the rendering and verification guides require playable 60 fps checks across each applicable boundary. Explicit cuts, holds and inapplicable cases are covered.

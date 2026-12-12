@@ -11,7 +11,10 @@
         "workflows/lyric-timing-review.md",
         "workflows/stemlab-phrase-and-clip-evidence.md",
         "workflows/stemlab-fourier-frequency-bands.md",
-        "workflows/stemlab-lyric-fusion.md"
+        "workflows/stemlab-lyric-fusion.md",
+        "workflows/stemlab-loop-audition-packaging.md",
+        "workflows/stemlab-project-runtime.md",
+        "workflows/stemlab-radio-edit-workflow.md"
       ],
       "task": "Analyse selected audio/MIDI evidence or edit supported timing lanes",
       "inputs": [
@@ -40,7 +43,9 @@
       "workflows": [
         "workflows/ecosystem-tool-workflows.md",
         "workflows/stemlab-audio-motion-recordings.md",
-        "workflows/potbot-unity-integration.md"
+        "workflows/potbot-unity-integration.md",
+        "workflows/offline-native-dancerudiments-sprites.md",
+        "workflows/body-fragment-sprites.md"
       ],
       "task": "Select native movement or prepare a finite, typed rig recording",
       "inputs": [
@@ -76,7 +81,9 @@
         "workflows/lyric-video-storyboarding.md",
         "workflows/animated-storyboards.md",
         "workflows/framerudiments-production-handoffs.md",
-        "workflows/prepare-video-4k60.md"
+        "workflows/prepare-video-4k60.md",
+        "workflows/body-fragment-sprites.md",
+        "workflows/SHORT-FORM-VIDEO-WORKFLOW.md"
       ],
       "task": "Author animated native storyboards and compose deterministic offline videos or bounded preset experiments",
       "inputs": [
@@ -109,7 +116,9 @@
       "workflows": [
         "workflows/ecosystem-tool-workflows.md",
         "workflows/epk-mobile-motion.md",
-        "workflows/epk-evidence-gate.md"
+        "workflows/epk-evidence-gate.md",
+        "workflows/dancemoves-audio-recording-playback.md",
+        "workflows/epk-pointer-regression.md"
       ],
       "task": "Attach live web effects to a verified playback/input owner",
       "inputs": [
@@ -135,7 +144,9 @@
       "capabilities": "workflows/danceflow/capabilities/keywordmoves.md",
       "workflows": [
         "workflows/ecosystem-tool-workflows.md",
-        "workflows/cyclic-event-keyword-planning.md"
+        "workflows/cyclic-event-keyword-planning.md",
+        "workflows/keywordmoves-evidence-research.md",
+        "workflows/keyword-demand-priorities.md"
       ],
       "task": "Research and reconcile source-specific keyword observations",
       "inputs": [
@@ -161,7 +172,8 @@
       "capabilities": "workflows/danceflow/capabilities/rastermoves.md",
       "workflows": [
         "workflows/ecosystem-tool-workflows.md",
-        "workflows/prepare-video-4k60.md"
+        "workflows/prepare-video-4k60.md",
+        "workflows/body-fragment-sprites.md"
       ],
       "task": "Prepare a reviewed upscale or bounded refinement comparison",
       "inputs": [
@@ -316,7 +328,9 @@
       "capabilities": "workflows/danceflow/capabilities/epk-social-metadata.md",
       "workflows": [
         "workflows/ecosystem-tool-workflows.md",
-        "workflows/epk-evidence-gate.md"
+        "workflows/epk-evidence-gate.md",
+        "workflows/epk-video-metadata.md",
+        "workflows/epk-keyword-metadata.md"
       ],
       "task": "Stage canonical Open Graph, X and Schema.org music/page facts",
       "inputs": [

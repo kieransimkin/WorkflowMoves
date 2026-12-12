@@ -1,0 +1,4 @@
+interface:
+  display_name: "Body Fragment Sprites"
+  short_description: "Design, register and check articulated cutout artwork"
+  default_prompt: "Use $generate-body-fragment-sprites to prepare a transparent character kit with matched joints and variants."

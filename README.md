@@ -8,6 +8,14 @@ WorkflowMoves is the guarded workflow layer of the DanceFlow ecosystem. It packa
 
 The public repository contains only reusable workflow material. Song audio, artwork, reports, credentials, correspondence, private coordination and rights evidence remain outside it.
 
+## Portable skill library
+
+[Browse 23 skills and 65 guides](docs/portable-library.md) covering cutout animation, audio, release planning, publishing checks and recovery. Start with the [body fragment workflow](workflows/body-fragment-sprites.md) or [watch the native 60 fps demonstration](workflows/media/rigged-sprites.mp4).
+
+![Rendered synthetic sprite rig with interchangeable body parts](workflows/media/rigged-sprites.png)
+
+Preview only the character tools with `python install.py --root staging --routes sprite-rig-routes.json --check`. For the complete optional collection use `portable-library-routes.json`. No service or project permissions are included.
+
 ## Source-bound 4K60 input video
 
 The [video-preparation guide](workflows/prepare-video-4k60.md) composes native
