@@ -1,3 +1,7 @@
+# WorkflowMoves v0.1.88
+
+Choose a single lyric line transition for the storyboard, record exceptions by occurrence and verify the same behaviour during playback and delivery. A silent 60 fps example shows a line change and the return after a gap.
+
 # WorkflowMoves v0.1.87
 
 Storyboards now specify the motion in each panel and the transition at every join. The template and verification guide cover contact timing, movement continuity, lettering, cards, camera, props and effect tails.
