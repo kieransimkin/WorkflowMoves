@@ -1,5 +1,7 @@
 # LikenessForge: capability and package reference
 
+For new work use [v0.4.6](https://github.com/kieransimkin/LikenessForge/releases/tag/v0.4.6). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+
 Audited 23 October 2026: **v0.4.5**, exact source [`cc0ff31717bf69a98c6a59eaf9e9a1cdc1783024`](https://github.com/kieransimkin/LikenessForge/tree/cc0ff31717bf69a98c6a59eaf9e9a1cdc1783024). This is a dated source/documentation audit, not installed-runtime or end-to-end acceptance. [Check current releases before use](../workflows/release-preflight.md).
 
 ## Current README feature routes

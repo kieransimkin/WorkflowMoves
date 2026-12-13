@@ -1,5 +1,7 @@
 # React Timeline Sequence: capability and package reference
 
+For new work use [v0.8.1](https://github.com/kieransimkin/react-timeline-sequence/releases/tag/v0.8.1). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+
 Audited 23 October 2026: **v0.8.0**, exact source [`169edf420bc4eb5c0664a10fb962421a5afe0814`](https://github.com/kieransimkin/react-timeline-sequence/tree/169edf420bc4eb5c0664a10fb962421a5afe0814). This is a dated source/documentation audit, not installed-runtime or end-to-end acceptance. [Check current releases before use](../workflows/release-preflight.md).
 
 ## Current README feature routes

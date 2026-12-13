@@ -1,5 +1,9 @@
 # WorkflowMoves
 
+Check the [18 tool releases](workflows/danceflow/capabilities/index.md). To preview every workflow, both skill locations and the lyric review helpers in a clean project, run `python install.py --root PROJECT --routes complete-library-routes.json --check` from the package root. Remove `--check` to install, then repeat the preview. Review local customisations separately. The [complete manifest](complete-library-routes.json) leaves starter selection to the runtime installer.
+
+[Current starter versions and upgrade checks](workflows/danceflow-runtime-versions.md) · [Preview the guide alone](runtime-guide-routes.json) when your project has customised launchers.
+
 WorkflowMoves is the guarded workflow layer of the DanceFlow ecosystem. It packages versioned rules, reusable task guides, portable agent skills, validation tools and an additive installer so people and coding agents can adopt new DanceFlow capabilities without replacing project-owned instructions.
 
 ![WorkflowMoves overview: reviewed source blocks pass through guarded routes into project instructions, skills and workflows](docs/media/workflowmoves-overview.svg)
@@ -10,7 +14,7 @@ The public repository contains only reusable workflow material. Song audio, artw
 
 ## Portable skill library
 
-[Browse 23 skills and 65 guides](docs/portable-library.md) covering cutout animation, audio, release planning, publishing checks and recovery. Start with the [body fragment workflow](workflows/body-fragment-sprites.md) or [watch the native 60 fps demonstration](workflows/media/rigged-sprites.mp4).
+[Browse the curated skill and workflow selection](docs/portable-library.md) covering cutout animation, audio, release planning, publishing checks and recovery. Start with the [body fragment workflow](workflows/body-fragment-sprites.md) or [watch the native 60 fps demonstration](workflows/media/rigged-sprites.mp4).
 
 ![Rendered synthetic sprite rig with interchangeable body parts](workflows/media/rigged-sprites.png)
 

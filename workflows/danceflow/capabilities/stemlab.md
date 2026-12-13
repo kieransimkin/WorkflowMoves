@@ -1,5 +1,7 @@
 # StemLab: capability and package reference
 
+For new work use [v1.18.1](https://github.com/kieransimkin/stemlab/releases/tag/v1.18.1). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+
 Audited 23 October 2026: **v1.11.0**, exact source [`f15f3d38c5e337e7ddd86d36878b61a99bf8f5b0`](https://github.com/kieransimkin/stemlab/tree/f15f3d38c5e337e7ddd86d36878b61a99bf8f5b0). This is a dated source/documentation audit, not installed-runtime or end-to-end acceptance. [Check current releases before use](../workflows/release-preflight.md).
 
 For new StemLab word timing, verify that the runtime exposes `lyric-ensemble`

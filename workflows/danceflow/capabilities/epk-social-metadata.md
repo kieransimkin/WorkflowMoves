@@ -1,5 +1,7 @@
 # EPK Social Metadata: capability and package reference
 
+For new work use [v1.2.6](https://github.com/kieransimkin/kieran-epk-social-metadata/releases/tag/v1.2.6). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+
 Audited 23 October 2026: **v1.2.5**, exact source [`9e1470e7431629a15302773b04bfc622307d0f90`](https://github.com/kieransimkin/kieran-epk-social-metadata/tree/9e1470e7431629a15302773b04bfc622307d0f90). This is a dated source/documentation audit, not installed-runtime or end-to-end acceptance. [Check current releases before use](../workflows/release-preflight.md).
 
 ## Current README feature routes

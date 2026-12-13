@@ -388,7 +388,10 @@
     "target": "Workflows/stemlab-rudiment-motion-selection.md",
     "source": "workflows/stemlab-rudiment-motion-selection.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.17/workflows/stemlab-rudiment-motion-selection.md"
+    "previous_source": "previous/0.1.17/workflows/stemlab-rudiment-motion-selection.md",
+    "previous_sources": [
+      "previous/0.1.89/workflows/stemlab-rudiment-motion-selection.md"
+    ]
   },
   {
     "target": "Tools/StemLab.ps1",
@@ -397,7 +400,8 @@
     "previous_source": "previous/0.1.24/tools/StemLab.ps1",
     "previous_sources": [
       "previous/0.1.65/StemLab-1.6.0.ps1",
-      "previous/0.1.65/StemLab-1.12.1.ps1"
+      "previous/0.1.65/StemLab-1.12.1.ps1",
+      "previous/0.1.88/tools/StemLab.ps1"
     ]
   },
   {
@@ -567,7 +571,8 @@
     "source": "fragments/registry.md",
     "mode": "insert",
     "anchor": "## RasterMoves 0.3.0 full optional runtime",
-    "identity": "## Current StemLab motion matcher (11 October 2026)"
+    "identity": "## Current StemLab motion matcher (11 October 2026)",
+    "previous_source": "previous/0.1.88/fragments/registry.md"
   },
   {
     "target": "skill-source/use-and-improve-stemlab/SKILL.md",
@@ -689,12 +694,16 @@
     "target": "Workflows/stemlab-audio-motion-recordings.md",
     "source": "workflows/stemlab-audio-motion-recordings.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.24/workflows/stemlab-audio-motion-recordings.md"
+    "previous_source": "previous/0.1.24/workflows/stemlab-audio-motion-recordings.md",
+    "previous_sources": [
+      "previous/0.1.89/workflows/stemlab-audio-motion-recordings.md"
+    ]
   },
   {
     "target": "Workflows/stemlab-phrase-and-clip-evidence.md",
     "source": "workflows/stemlab-phrase-and-clip-evidence.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.89/workflows/stemlab-phrase-and-clip-evidence.md"
   },
   {
     "target": "skill-source/use-and-improve-stemlab/SKILL.md",
@@ -769,7 +778,10 @@
     "previous_source": "previous/0.1.17/fragments/stemlab-runtime.md",
     "mode": "insert",
     "anchor": "## RasterMoves",
-    "identity": "## Current StemLab motion matcher"
+    "identity": "## Current StemLab motion matcher",
+    "previous_sources": [
+      "previous/0.1.88/fragments/stemlab-runtime.md"
+    ]
   },
   {
     "target": ".codex-relocated-home/AGENTS.md",
@@ -786,7 +798,8 @@
     "previous_sources": [
       "previous/0.1.64/scheduled-danceflow-tool-use.md",
       "previous/0.1.65/scheduled-danceflow-tool-use.md",
-      "previous/0.1.81/workflows/scheduled-danceflow-tool-use.md"
+      "previous/0.1.81/workflows/scheduled-danceflow-tool-use.md",
+      "previous/0.1.88/workflows/scheduled-danceflow-tool-use.md"
     ]
   },
   {
@@ -837,7 +850,8 @@
   {
     "target": "Workflows/stemlab-fourier-frequency-bands.md",
     "source": "workflows/stemlab-fourier-frequency-bands.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.89/workflows/stemlab-fourier-frequency-bands.md"
   },
   {
     "target": "Tools/EPK Campaign Media/integrate_epk_media.py",
@@ -1129,7 +1143,11 @@
   {
     "target": "Workflows/animated-storyboards.md",
     "source": "workflows/animated-storyboards.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/animated-storyboards.md",
+    "previous_sources": [
+      "previous/0.1.89/workflows/animated-storyboards.md"
+    ]
   },
   {
     "target": "Workflows/media/framerudiments-1-0-type-choreography.mp4",
@@ -1149,7 +1167,8 @@
   {
     "target": "Workflows/framerudiments-production-handoffs.md",
     "source": "workflows/framerudiments-production-handoffs.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/framerudiments-production-handoffs.md"
   },
   {
     "target": "Workflows/platform-media-layout.md",

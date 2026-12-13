@@ -1,5 +1,7 @@
 # StemLab audio-derived movement recordings
 
+Use [StemLab 1.18.1](https://github.com/kieransimkin/stemlab/releases/tag/v1.18.1) for new analysis. Check the native dependency in the selected environment separately from standalone DanceRudiments 0.4.11. Older versioned examples describe the original measurements. See [current runtime checks](danceflow-runtime-versions.md).
+
 Use this route when the design needs movements derived directly from audio amplitude, separate stem roles or filtered frequency bands. Continue to use `stemlab-rudiment-motion-selection.md` to rank existing named catalogue movements before new rhythmic choreography. These are complementary routes: recordings capture measured envelopes; catalogue matching ranks reusable patterns. Neither decides creative suitability.
 
 ## Released runtime and ownership

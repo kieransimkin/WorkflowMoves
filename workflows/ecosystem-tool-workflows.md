@@ -1,5 +1,7 @@
 # Run the relevant DanceFlow tool workflow
 
+Check the [18 current releases](danceflow/capabilities/index.md) before selecting a runtime.
+
 This map supplies task, input, output and acceptance contracts for every current component and the separate discovery toolkit. Read the selected capability reference for native commands, options, examples and platform requirements; use the installed runtime's matching version. A passing map check establishes documentation coverage, not execution or host acceptance.
 
 ![Generated lesson-to-workflow contract illustration](media/tool-learning-contract.svg)

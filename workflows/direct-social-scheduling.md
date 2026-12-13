@@ -74,3 +74,7 @@ An upload acknowledgement proves byte transfer. A ready unpublished video and a 
 - An interrupted or vanished tab is not a failure receipt. Inspect the native queue and existing attempt before opening a replacement composer.
 - Do not leave an upload page until native processing and required platform checks are complete.
 - Close completed job tabs and verify a fresh inventory; an empty tool inventory proves only what the selected connection can see.
+
+## Choose the Facebook Page endpoint
+
+Use the authorised Meta app and Page API by default for every Page post. Confirm the Page identity and CREATE_CONTENT permission, intended audience, approved payload and publication time. Use Page Feed for a text or link post and the matching format endpoint for media. For video, use a Page-scoped resumable upload, verify the ready unpublished video, then schedule that same ID. Read back the stored ID, Page, status and scheduled time independently. Reconcile partial uploads and pending attempts before any retry or authorised fallback.

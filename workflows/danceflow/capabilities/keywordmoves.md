@@ -1,5 +1,7 @@
 # KeywordMoves: capability and package reference
 
+For new work use [v0.6.4](https://github.com/kieransimkin/keywordmoves/releases/tag/v0.6.4). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+
 Audited 23 October 2026: **v0.5.8**, exact source [`e07db45c506d1b31a9a6d8703130c150723fd5b1`](https://github.com/kieransimkin/keywordmoves/tree/e07db45c506d1b31a9a6d8703130c150723fd5b1). This is a dated source/documentation audit, not installed-runtime or end-to-end acceptance. [Check current releases before use](../workflows/release-preflight.md).
 
 ## Current README feature routes

@@ -18,3 +18,9 @@ Read the relevant installed guides under the project root. In the source package
 - `Workflows/offline-native-dancerudiments-sprites.md`
 - `Workflows/lyric-timing-manifest.md`
 - `Workflows/platform-media-safe-regions.md`
+
+## Check motion on FrameRudiments 1.5.2
+
+Inspect the installed renderers, sprite layers, visualisers, effect controls and standalone adapters before choosing a method. Pin the adapter version, input clock, output dimensions and alpha contract. Check both sides of a signed facing change for foot sliding and grip drift. Keep fractional position and scale until sampling. Check grading over transparency, including a seek back to the same frame.
+
+For UHD delivery, upscale individual undersized assets first. Compose editable words, the lyric card and scene layers at 3840×2160 and 60 fps. Record the scene transition, line change and card exit or return separately. Inspect successive native frames across each boundary and at phone size. Preserve frozen renders and approved timing.

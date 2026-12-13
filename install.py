@@ -55,8 +55,12 @@ def plan(root: Path, package: Path = PACKAGE, manifest: str = "routes.json") -> 
             old = before.decode("utf-8-sig")
             newline = "\r\n" if "\r\n" in old else "\n"
             snippet = source.decode("utf-8-sig").replace("\r\n", "\n").strip().replace("\n", newline)
-            previous = row.get("previous_source")
-            prior = contained(package, previous).read_text(encoding="utf-8-sig").replace("\r\n", "\n").strip().replace("\n", newline) if previous else None
+            predecessors = [row.get("previous_source"), *row.get("previous_sources", [])]
+            blocks = (contained(package, path).read_text(encoding="utf-8-sig").strip().replace("\n", newline)
+                      for path in predecessors if path)
+            # Prefer the longest matching block when one release extended another.
+            prior = max((block for block in blocks if block and old.count(block) == 1),
+                        key=len, default=None)
             if prior and snippet not in old and old.count(prior) == 1 and old.count(row["identity"]) == 1:
                 updated = old.replace(prior, snippet, 1)
             else:

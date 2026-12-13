@@ -6,7 +6,8 @@
     "previous_source": "previous/0.1.57/workflows/ecosystem-tool-workflows.md",
     "previous_sources": [
       "previous/0.1.64/ecosystem-tool-workflows.md",
-      "previous/0.1.65/ecosystem-tool-workflows.md"
+      "previous/0.1.65/ecosystem-tool-workflows.md",
+      "previous/0.1.88/workflows/ecosystem-tool-workflows.md"
     ]
   },
   {
@@ -24,7 +25,10 @@
     "source": "workflows/danceflow/capabilities/workflowmoves.md",
     "target": "Workflows/DanceFlow/capabilities/workflowmoves.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.40/workflowmoves-capability.md"
+    "previous_source": "previous/0.1.40/workflowmoves-capability.md",
+    "previous_sources": [
+      "previous/0.1.88/workflows/danceflow/capabilities/workflowmoves.md"
+    ]
   },
   {
     "source": "fragments/tool-learning.md",

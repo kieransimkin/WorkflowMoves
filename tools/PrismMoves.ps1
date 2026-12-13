@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Stop'
-$prismPython = Join-Path $PSScriptRoot 'PrismMoves/.venv/Scripts/python.exe'
+$prismPython = Join-Path $PSScriptRoot 'PrismMoves/.venv-0.3.0-pixelcue-0.10.0/Scripts/python.exe'
 $prismModels = Join-Path (Split-Path $PSScriptRoot -Parent) 'Repositories/PrismMoves/models'
 if (-not (Test-Path -LiteralPath $prismPython)) { throw 'PrismMoves runtime missing; see Workflows/prismmoves-visual-analysis.md.' }
 $prismNames = @('PIXELCUE_MODELS_DIR','HF_HOME','TORCH_HOME','OMP_NUM_THREADS','MKL_NUM_THREADS')

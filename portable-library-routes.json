@@ -57,7 +57,8 @@
   {
     "target": "Workflows/codex-browser-runtime-recovery.md",
     "source": "workflows/codex-browser-runtime-recovery.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/codex-browser-runtime-recovery.md"
   },
   {
     "target": "Workflows/codex-external-browser-routing.md",
@@ -222,7 +223,8 @@
   {
     "target": "Workflows/SHORT-FORM-VIDEO-WORKFLOW.md",
     "source": "workflows/SHORT-FORM-VIDEO-WORKFLOW.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.89/workflows/SHORT-FORM-VIDEO-WORKFLOW.md"
   },
   {
     "target": "Workflows/spotify-for-artists-upcoming-audit.md",
@@ -247,7 +249,8 @@
   {
     "target": "Workflows/stemlab-project-runtime.md",
     "source": "workflows/stemlab-project-runtime.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.89/workflows/stemlab-project-runtime.md"
   },
   {
     "target": "Workflows/stemlab-radio-edit-workflow.md",
@@ -292,7 +295,8 @@
   {
     "target": "Workflows/wordpress-epk-rest-api.md",
     "source": "workflows/wordpress-epk-rest-api.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/wordpress-epk-rest-api.md"
   },
   {
     "target": "Workflows/wordpress-inline-script-safety.md",
@@ -342,12 +346,14 @@
   {
     "target": "skill-source/dance-animations-and-effects/SKILL.md",
     "source": "skills/dance-animations-and-effects/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/dance-animations-and-effects/SKILL.md"
   },
   {
     "target": ".agents/skills/dance-animations-and-effects/SKILL.md",
     "source": "skills/dance-animations-and-effects/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/dance-animations-and-effects/SKILL.md"
   },
   {
     "target": "skill-source/epk-effect-test-harness/SKILL.md",
@@ -412,12 +418,14 @@
   {
     "target": "skill-source/render-bpm-cue-videos/SKILL.md",
     "source": "skills/render-bpm-cue-videos/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/render-bpm-cue-videos/SKILL.md"
   },
   {
     "target": ".agents/skills/render-bpm-cue-videos/SKILL.md",
     "source": "skills/render-bpm-cue-videos/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/render-bpm-cue-videos/SKILL.md"
   },
   {
     "target": "skill-source/research-keyword-database/SKILL.md",
@@ -462,12 +470,14 @@
   {
     "target": "skill-source/use-and-improve-stemlab/SKILL.md",
     "source": "skills/use-and-improve-stemlab/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/use-and-improve-stemlab/SKILL.md"
   },
   {
     "target": ".agents/skills/use-and-improve-stemlab/SKILL.md",
     "source": "skills/use-and-improve-stemlab/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/use-and-improve-stemlab/SKILL.md"
   },
   {
     "target": "skill-source/suno-stem-extraction/SKILL.md",
@@ -482,12 +492,14 @@
   {
     "target": "skill-source/wordpress-epk-publisher/SKILL.md",
     "source": "skills/wordpress-epk-publisher/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/wordpress-epk-publisher/SKILL.md"
   },
   {
     "target": ".agents/skills/wordpress-epk-publisher/SKILL.md",
     "source": "skills/wordpress-epk-publisher/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/wordpress-epk-publisher/SKILL.md"
   },
   {
     "target": "skill-source/discussion-engagement-review/SKILL.md",
@@ -602,7 +614,8 @@
   {
     "target": "Workflows/body-fragment-sprites.md",
     "source": "workflows/body-fragment-sprites.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.89/workflows/body-fragment-sprites.md"
   },
   {
     "target": "Workflows/media/rigged-sprites.png",

@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Stop'
-$rasterPython = Join-Path $PSScriptRoot 'rastermoves/0.3.0/.venv/Scripts/python.exe'
+$rasterPython = Join-Path $PSScriptRoot 'rastermoves/0.5.0/.venv/Scripts/python.exe'
 $rasterModels = Join-Path $PSScriptRoot 'rastermoves/models'
 if (-not (Test-Path -LiteralPath $rasterPython)) { throw 'RasterMoves runtime is missing.' }
 $rasterSettings = @{ RASTERMOVES_CACHE = $rasterModels; HF_HOME = (Join-Path $rasterModels 'huggingface'); TORCH_HOME = (Join-Path $rasterModels 'torch') }

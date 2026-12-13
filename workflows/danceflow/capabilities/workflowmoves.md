@@ -1,5 +1,7 @@
 # WorkflowMoves 0.1.49: bounded discovery and native schedule recovery
 
+For new work use [v0.1.90](https://github.com/kieransimkin/WorkflowMoves/releases/tag/v0.1.90). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+
 The [bounded discovery workflow](../../skill-workflow-discovery.md) and scanner inventory only named skill/workflow/chat-evidence roots, enforce hard depth/file/byte budgets, never follow links and checkpoint at root boundaries. The released dependency snapshot includes complete Apache-2.0 system-skill trees with deterministic hashes; proprietary or unlicensed skills retain explicit copy blockers. Three used project workflows identified by the bounded audit are now packaged with guarded fresh-workspace routes and explanatory media.
 
 The [direct scheduling workflow](../../direct-social-scheduling.md) now has a focused skill and recovery contract for interrupted tabs, framework-controlled input persistence, media-processing completion, fresh native queue readback and verified tab cleanup. These additions preserve separate preparation, upload, schedule, publication and public-playback evidence states and grant no account/publication authority.

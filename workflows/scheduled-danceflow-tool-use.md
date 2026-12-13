@@ -1,5 +1,9 @@
 # Full DanceFlow tool use in scheduled jobs
 
+Check the [18 current releases](danceflow/capabilities/index.md) before selecting a runtime.
+
+[Current launcher versions and verification](danceflow-runtime-versions.md)
+
 Use this contract when auditing or running scheduled music, media, EPK, research and tool-maintenance jobs. Read the job's current prompt and project instructions first. Existing dates, stop/no-op rules, read-only limits, approvals, privacy and cost boundaries remain authoritative. A prompt update is configuration evidence; it is not proof a job ran or an integration worked.
 
 ## Potbot and Unity source previews

@@ -1,5 +1,7 @@
 # PrismMoves: capability and package reference
 
+For new work use [v0.3.0](https://github.com/kieransimkin/PrismMoves/releases/tag/v0.3.0). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+
 Audited 23 October 2026: **v0.2.0**, exact source [`b9cb0ade27b844674012fe289fcd949ce113ea8e`](https://github.com/kieransimkin/PrismMoves/tree/b9cb0ade27b844674012fe289fcd949ce113ea8e). This is a dated source/documentation audit, not installed-runtime or end-to-end acceptance. [Check current releases before use](../workflows/release-preflight.md).
 
 ## Current README feature routes
