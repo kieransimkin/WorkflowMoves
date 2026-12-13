@@ -94,6 +94,8 @@ Preserve the artist's final resolution/frame-rate/spatial/temporal quality contr
 
 ## Inspect encoded behaviour
 
+Resolve the global lyric line transition for each occurrence. Check the ordinary change, shortest interval, return from a gap, final clear and every exception against the board. Include changes inside continuous shots. Compare the encoded onset, first readable frame, settled hold and exclusive clear at delivery and phone sizes. A change visible only in the player fails this check.
+
 Use actual decoded frames from the exact final file, not composition previews. Include frame zero, the final frames, every lyric/cue state, adjacent boundary frames, prop entry/exit boundaries and the important authored trajectory points. Batch checkpoint extraction with the maintained renderer where supported. Keep frame number, output seconds, source seconds and signed lyric quantisation error distinct.
 
 Inspect at native size and phone size. Check title/artist identity, canonical words and punctuation, contrast, safe areas, faces, sprite alpha edges and the ending. A contact sheet supports sampled visual review, not continuous-motion or attended-listening approval. Inspect real destination overlays and the exact native upload preview before scheduling; an offline text rectangle alone does not prove platform fit.

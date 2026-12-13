@@ -78,6 +78,19 @@ Choose motion choreography and transitions during storyboarding by default. Spec
 
 Check all N−1 adjacent pairs, opening, ending and any loop seam. Label absent tracks inapplicable. Link repeated rules to each affected pair. Carry the selected choreography and join IDs into the timed board.
 
+## Global lyric line transition
+
+| Decision | Board-wide choice |
+| --- | --- |
+| Treatment ID and intent | {name the line change, or mark inapplicable for an unlettered film} |
+| Lettering | {outgoing and incoming effect, direction, distance, easing, overlap or clear, frame counts and fps} |
+| Cue mapping | {approved onset and exclusive clear, first readable frame, settled hold, last readable frame, short-line fallback} |
+| Card | {first entry, consecutive-line hold, gap threshold, exit, return and final clear} |
+| Overrides | {line occurrence IDs, local values and reason, or none} |
+| Preview | {timecodes for ordinary, tight, gap and exceptional joins, 60 fps clip, phone-size result} |
+
+Resolve every lyric occurrence against this choice, including repeated text, changes within a panel and any loop seam. Record the inherited ID or override in the cue list. Carry the same settings into the player and final render.
+
 ## Transition ledger
 
 | Boundary type | Affected source cues / output frames | Outgoing, effect, incoming and layer order | Lead, duration and settled/clear state | Playable proof / phone-size check |

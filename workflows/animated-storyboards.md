@@ -23,12 +23,15 @@ For broader motion references, compare the native
 ## Start from the complete effect inventory
 
 Check the official release, actual runtime and matching tagged contracts. The
-reviewed baseline is [FrameRudiments 1.0.0](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.0.0).
+reviewed baseline is [FrameRudiments 1.3.0](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.3.0).
 Use the [feature-selection guide](framerudiments-rendering-features.md) to explore
 **every applicable available family**, including unfamiliar effects. Save the
 native `effect-controls` catalogue identity once per runtime; query its sections
 as needed. Renderer IDs alone omit graph, material, temporal and full-frame
-effects, and the catalogue does not prove optional engines work on this host.
+effects. Review optional engine and standalone adapter contracts separately.
+Consider Circular Reveal, Ripple Wipe and matte/geometry transitions in the
+shot ledger. When using a standalone batch, map its cases to project frames
+and check the result in the playable animatic.
 
 Default to an animated treatment with complementary effects wherever they help
 the scene: subject/camera motion, material or lighting response, a secondary
@@ -81,6 +84,18 @@ feedback history, time sampling, mask ownership and loop closure. A global
 opacity pulse is not a replacement for a specified subject action.
 
 ## Define the transitions
+
+### Choose the global lyric line transition
+
+Choose a **global lyric line transition** during storyboarding. Name one treatment for every line change, including changes within a shot. Record the outgoing and incoming lettering, duration, easing, travel, card behaviour across gaps and first and last readable frames. Each lyric cue inherits this choice unless its occurrence ID names an explicit override and reason. Keep scene and movement transitions independent. Verify the resolved treatment in both the moving board and the render.
+
+At 60 fps, for example, lift and fade the old line during its last seven frames. Raise the next line into place over ten frames starting at its own onset. Keep the card still for gaps under 0.20 seconds and fade it with the lettering across longer gaps. These values illustrate a choice. Select the motion for the song. A deliberate cut needs an explicit choice. Keep each transition inside its approved line interval. Shorten the motion if it would consume the readable hold. Never shift a lyric to accommodate an effect.
+
+![Six stages of a line change, a gap and the return](media/global-line-demo.png)
+
+[Play the 60 fps lettering demonstration](media/global-line-demo.mp4). This silent 252-frame synthetic test shows “First line”, “Second line” and “Return after a gap”. The line changes at frame 72, the card clears at 144 and returns at 174. The neutral test plate only demonstrates timing. Use the approved campaign artwork in production.
+
+Recheck the inherited settings after a global change or retiming. Include the first entrance, tightest change, instrumental gap, last exit and any loop wrap. Confirm that direct seeking and continuous playback agree.
 
 ### Choreograph each panel
 
