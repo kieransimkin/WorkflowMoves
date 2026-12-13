@@ -1,5 +1,11 @@
 # Storyboard lyric videos and Shorts
 
+## Use the cover typography for song title cards
+
+If the video displays a song title card, attach the approved release cover as the source image for an ImageGen edit and set `transparent_background: true`. Ask ImageGen to isolate the song title lettering while preserving the exact glyph shapes, spelling, case, spacing, line breaks, proportions, colour and visible lettering effects from the cover. Remove surrounding artwork and unrelated cover text. Save the result as a PNG with usable alpha and use it as a separate title layer in the storyboard, animatic and production composition.
+
+Register the cover reference, ImageGen edit prompt and extracted PNG with their hashes, and link every title-card occurrence to that asset. Compare the extraction side by side with the cover and check its edges over light and dark backgrounds. Verify the placed title during its readable hold at delivery and phone size. Reject retyped lettering, lookalike fonts, altered glyphs, background residue and baked-in transparency patterns. If the approved cover lacks usable title lettering or the extraction fails review, keep the title asset pending. If the video has no song title card, mark this step inapplicable. Keep sung lyrics in their separate editable layer.
+
 ## Name every transition before rendering
 
 Give every boundary a transition type, including changes inside a shot. Cover the opening and closing titles, credits, scene, camera, movement, direction reversals, props, overlays, lyric text, card, gaps, effect tails and loop seam. Record the outgoing and incoming IDs, layer, source cue, first and last output frames, type, duration and end state. A continuous move or steady hold is a valid named choice. A shared treatment must resolve to a type for every occurrence.

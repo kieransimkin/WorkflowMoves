@@ -5,7 +5,8 @@
     "mode": "copy",
     "previous_sources": [
       "previous/0.1.79/skills/storyboard-lyric-videos/SKILL.md"
-    ]
+    ],
+    "previous_source": "previous/0.1.90/skills/storyboard-lyric-videos/SKILL.md"
   },
   {
     "target": ".agents/skills/storyboard-lyric-videos/SKILL.md",
@@ -13,7 +14,8 @@
     "mode": "copy",
     "previous_sources": [
       "previous/0.1.79/skills/storyboard-lyric-videos/SKILL.md"
-    ]
+    ],
+    "previous_source": "previous/0.1.90/skills/storyboard-lyric-videos/SKILL.md"
   },
   {
     "target": "Workflows/lyric-video-storyboarding.md",
@@ -22,6 +24,7 @@
     "previous_sources": [
       "previous/0.1.79/workflows/lyric-video-storyboarding.md",
       "previous/0.1.81/workflows/lyric-video-storyboarding.md"
-    ]
+    ],
+    "previous_source": "previous/0.1.90/workflows/lyric-video-storyboarding.md"
   }
 ]

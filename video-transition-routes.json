@@ -11,7 +11,8 @@
       "previous/0.1.88/workflows/animated-storyboards.md",
       "previous/0.1.88/local-adopted/Workflows/animated-storyboards.md",
       "previous/0.1.89/workflows/animated-storyboards.md"
-    ]
+    ],
+    "previous_source": "previous/0.1.90/workflows/animated-storyboards.md"
   },
   {
     "target": "skill-source/storyboard-lyric-videos/SKILL.md",
@@ -30,7 +31,8 @@
       "previous/0.1.86/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.87/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.88/skills/storyboard-lyric-videos/SKILL.md"
-    ]
+    ],
+    "previous_source": "previous/0.1.90/skills/storyboard-lyric-videos/SKILL.md"
   },
   {
     "target": "skill-source/storyboard-lyric-videos/assets/storyboard-template.md",
@@ -48,7 +50,8 @@
       "previous/0.1.86/skills/storyboard-lyric-videos/assets/storyboard-template.md",
       "previous/0.1.87/skills/storyboard-lyric-videos/assets/storyboard-template.md",
       "previous/0.1.88/skills/storyboard-lyric-videos/assets/storyboard-template.md"
-    ]
+    ],
+    "previous_source": "previous/0.1.90/skills/storyboard-lyric-videos/assets/storyboard-template.md"
   },
   {
     "target": ".agents/skills/storyboard-lyric-videos/SKILL.md",
@@ -67,7 +70,8 @@
       "previous/0.1.86/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.87/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.88/skills/storyboard-lyric-videos/SKILL.md"
-    ]
+    ],
+    "previous_source": "previous/0.1.90/skills/storyboard-lyric-videos/SKILL.md"
   },
   {
     "target": ".agents/skills/storyboard-lyric-videos/assets/storyboard-template.md",
@@ -85,7 +89,8 @@
       "previous/0.1.86/skills/storyboard-lyric-videos/assets/storyboard-template.md",
       "previous/0.1.87/skills/storyboard-lyric-videos/assets/storyboard-template.md",
       "previous/0.1.88/skills/storyboard-lyric-videos/assets/storyboard-template.md"
-    ]
+    ],
+    "previous_source": "previous/0.1.90/skills/storyboard-lyric-videos/assets/storyboard-template.md"
   },
   {
     "target": "Workflows/rendered-video-verification.md",
@@ -120,7 +125,8 @@
       "previous/0.1.86/workflows/lyric-video-storyboarding.md",
       "previous/0.1.87/workflows/lyric-video-storyboarding.md",
       "previous/0.1.88/workflows/lyric-video-storyboarding.md"
-    ]
+    ],
+    "previous_source": "previous/0.1.90/workflows/lyric-video-storyboarding.md"
   },
   {
     "target": "Workflows/media/global-line-demo.png",

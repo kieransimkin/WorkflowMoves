@@ -165,6 +165,7 @@ Ending: {resolved ending, deliberate hold, or source-bound repeat/seam needing l
 Use [the per-asset prompt template](asset-prompt-template.md) for every generated asset/variant; copy it into the campaign pack with a stable name before filling it out.
 Generation coverage: {required asset IDs; all prompt packs ready; GPT baselines generated/reviewed; exact missing items and owner}.
 Asset sourcing evidence: {original item/file URLs, saved licence/attribution, references and cover-crop parent/coordinates/hash}.
+Song title card: {inapplicable if absent, or occurrence IDs, approved cover file/hash, ImageGen edit prompt/hash, transparent title PNG ID/hash, cover comparison and alpha checks, and readable hold in the animatic at delivery and phone size. Record a precise dependency if the title asset is pending}.
 3D production evidence: {actual mesh/skeleton/skin/material/clip import and pose checks or named dependency; concept images alone are insufficient}.
 
 ## Visual review and production handoff
