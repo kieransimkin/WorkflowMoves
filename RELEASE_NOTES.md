@@ -1,3 +1,7 @@
+# WorkflowMoves v0.1.86
+
+Default to full-width cuts when changing direction. Use dedicated drawings for animated reversals. The updated 60 fps demonstration preserves the walking cadence through both cuts.
+
 # WorkflowMoves v0.1.85
 
 Animate a profile walking both ways with one sprite set. The rig skill covers timed turns and the pose probe reports signed width and rejects unsupported directional tracks.
