@@ -1,5 +1,16 @@
 # Verify an exact rendered music video
 
+## Name every transition before rendering
+
+Give every boundary a transition type, including changes inside a shot. Cover the opening and closing titles, credits, scene, camera, movement, direction reversals, props, overlays, lyric text, card, gaps, effect tails and loop seam. Record the outgoing and incoming IDs, layer, source cue, first and last output frames, type, duration and end state. A continuous move or steady hold is a valid named choice. A shared treatment must resolve to a type for every occurrence.
+
+No hard cuts unless specifically designed in the storyboard. For each hard cut mark the exact occurrence as deliberate, give its frame and creative reason, and identify the layers that change instantly. A generic cut preset, a missing type, a short gap or a zero-duration fallback never grants permission. If a handoff is unspecified or a transition cannot fit, revise the board before rendering. Preserve lyric onsets and clears by fitting fades within the permitted intervals.
+
+The full-width cut rule for profile reversals applies only to rendered sprite skeleton characters. Design each such cut explicitly at a named contact frame to avoid a collapsed silhouette. Use dedicated turn art or another planned treatment when appropriate. Other subjects have no default reversal cut.
+
+Review consecutive frames on both sides and play the join at delivery speed. Check the opening and closing frames too. Reject unexpected pops, instant swaps, clipped tails and unplanned cuts. Recheck after timing, edit or renderer changes.
+
+
 Use this after a native FrameRudiments render or when a render appears to have stopped. Keep the original project, audio, timing, fonts, assets, runtime and interrupted attempts unchanged. This guide diagnoses and verifies existing work; it does not authorise new generation, a restart, reduced quality or publication.
 
 ![Separate render, verification, human review and publication](media/rendered-video-verification.svg)

@@ -1,3 +1,7 @@
+# WorkflowMoves v0.1.89
+
+Name every transition, including title fades, reversals and changes within a shot. Require an explicit frame and creative reason for each hard cut. Check the joins in playback.
+
 # WorkflowMoves v0.1.88
 
 Choose a single lyric line transition for the storyboard, record exceptions by occurrence and verify the same behaviour during playback and delivery. A silent 60 fps example shows a line change and the return after a gap.
