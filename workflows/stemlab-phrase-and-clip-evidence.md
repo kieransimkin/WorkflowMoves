@@ -1,5 +1,7 @@
 # StemLab phrase auditions and source-clock recovery
 
+Use [StemLab 1.18.1](https://github.com/kieransimkin/stemlab/releases/tag/v1.18.1) for new analysis. Check the native dependency in the selected environment separately from standalone DanceRudiments 0.4.11. Older versioned examples describe the original measurements. See [current runtime checks](danceflow-runtime-versions.md).
+
 Use the verified `Tools/StemLab.ps1` launcher. The 15 October 2026 baseline is released StemLab 1.5.0. Both routes reuse local evidence without separation, learned-model inference or downloads. Preserve strict loop reports, source audio, prior exports and all listening/publication gates.
 
 ## Phrase-complete audition candidates

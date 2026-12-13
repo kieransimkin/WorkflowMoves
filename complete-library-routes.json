@@ -773,7 +773,8 @@
   {
     "source": "workflows/SHORT-FORM-VIDEO-WORKFLOW.md",
     "target": "Workflows/SHORT-FORM-VIDEO-WORKFLOW.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.89/workflows/SHORT-FORM-VIDEO-WORKFLOW.md"
   },
   {
     "source": "workflows/VERIFIED-COVERAGE-EPK-ARCHIVE.md",
@@ -812,7 +813,8 @@
   {
     "source": "workflows/body-fragment-sprites.md",
     "target": "Workflows/body-fragment-sprites.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.89/workflows/body-fragment-sprites.md"
   },
   {
     "source": "workflows/browser-extension-github-distribution.md",
@@ -1568,7 +1570,8 @@
   {
     "source": "workflows/stemlab-audio-motion-recordings.md",
     "target": "Workflows/stemlab-audio-motion-recordings.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.89/workflows/stemlab-audio-motion-recordings.md"
   },
   {
     "source": "workflows/stemlab-beat-offsets-and-epk-sync.md",
@@ -1578,7 +1581,8 @@
   {
     "source": "workflows/stemlab-fourier-frequency-bands.md",
     "target": "Workflows/stemlab-fourier-frequency-bands.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.89/workflows/stemlab-fourier-frequency-bands.md"
   },
   {
     "source": "workflows/stemlab-future-release-timing.md",
@@ -1608,12 +1612,14 @@
   {
     "source": "workflows/stemlab-phrase-and-clip-evidence.md",
     "target": "Workflows/stemlab-phrase-and-clip-evidence.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.89/workflows/stemlab-phrase-and-clip-evidence.md"
   },
   {
     "source": "workflows/stemlab-project-runtime.md",
     "target": "Workflows/stemlab-project-runtime.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.89/workflows/stemlab-project-runtime.md"
   },
   {
     "source": "workflows/stemlab-radio-edit-workflow.md",
@@ -1628,7 +1634,8 @@
   {
     "source": "workflows/stemlab-rudiment-motion-selection.md",
     "target": "Workflows/stemlab-rudiment-motion-selection.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.89/workflows/stemlab-rudiment-motion-selection.md"
   },
   {
     "source": "workflows/subpixel-motion.md",

@@ -62,7 +62,8 @@
   {
     "target": "Workflows/body-fragment-sprites.md",
     "source": "workflows/body-fragment-sprites.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.89/workflows/body-fragment-sprites.md"
   },
   {
     "target": "Workflows/media/rigged-sprites.png",

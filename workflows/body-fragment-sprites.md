@@ -1,5 +1,7 @@
 # From character art to an animated cutout rig
 
+Use FrameRudiments 1.5.2 for new renders. Give every boundary a transition type and storyboard each hard cut with its exact frame and creative reason. A full-width reversal cut applies only to a rendered sprite skeleton when explicitly designed. See [current runtime checks](danceflow-runtime-versions.md).
+
 Use `$generate-body-fragment-sprites` for the drawings and registration. Start at **Animate** with `$animate-sprite-rig` when the supplied rig is ready. Keep private references and intermediate artwork in the release folder.
 
 ![Actual FrameRudiments test frame of a segmented figure](media/rigged-sprites.png)
@@ -88,7 +90,7 @@ A layer JSON object goes inside a project's `layers` array. For an array of sequ
 
 **Profile march and turnaround.** Use FrameRudiments 1.4.0+ and check the imported layer has `facing_scale`. Set `source_facing` to `left` or `right` as drawn. Set initial `facing` to the travel direction. A mismatch mirrors the entire rig around the animated root, including attached props. Preserve part order and the original joint cycle. Keep readable lettering separate.
 
-Default to a full-width cut on a planted step. For a rightward start, key world `x` from 0 to 380 over 0–1.6 seconds and back to 0 at 3.2 seconds. Use absolute source seconds. Keep the forward gait continuous. Omit `duration` and switch at frames 96 and 192 at 60 fps. For a 192-frame loop the second cut lands on frame zero of the next pass.
+In this example, storyboard a full-width cut on a planted step to preserve the silhouette. For a rightward start, key world `x` from 0 to 380 over 0–1.6 seconds and back to 0 at 3.2 seconds. Use absolute source seconds. Keep the forward gait continuous. Omit `duration` and switch at frames 96 and 192 at 60 fps. For a 192-frame loop the second cut lands on frame zero of the next pass.
 
 ```json
 {"facing_keys":[{"time":1.6,"facing":"left"},{"time":3.2,"facing":"right"}]}

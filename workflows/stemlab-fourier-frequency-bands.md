@@ -1,6 +1,8 @@
 # Fourier frequency buckets as DanceRudiments dimensions
 
-Use released StemLab 1.6.0 through `Z:\My Songs\Tools\StemLab.ps1`, with native DanceRudiments 0.3.0 or a later compatible verified release. One input master or stem is measured in N frequency buckets; exactly N ascending-frequency dimensions (`band_000` onward) are exported. A 32-bucket analysis produces 32 dimensions. No instrument separation or model download runs.
+Use [StemLab 1.18.1](https://github.com/kieransimkin/stemlab/releases/tag/v1.18.1) for new analysis. Check the native dependency in the selected environment separately from standalone DanceRudiments 0.4.11. Older versioned examples describe the original measurements. See [current runtime checks](danceflow-runtime-versions.md).
+
+Use released StemLab 1.18.1 through `Z:\My Songs\Tools\StemLab.ps1`, with native DanceRudiments 0.3.0 or a later compatible verified release. One input master or stem is measured in N frequency buckets; exactly N ascending-frequency dimensions (`band_000` onward) are exported. A 32-bucket analysis produces 32 dimensions. No instrument separation or model download runs.
 
 ```powershell
 & 'Z:\My Songs\Tools\StemLab.ps1' record-rudiment '<master-or-stem.wav>' --bpm 145 --frequency-bands 32 --fft-size 2048 --normalize global --output '<new-output-folder>'

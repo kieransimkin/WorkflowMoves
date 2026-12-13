@@ -1,12 +1,14 @@
 # StemLab selection of DanceRudiments for motion
 
+Use [StemLab 1.18.1](https://github.com/kieransimkin/stemlab/releases/tag/v1.18.1) for new analysis. Check the native dependency in the selected environment separately from standalone DanceRudiments 0.4.11. Older versioned examples describe the original measurements. See [current runtime checks](danceflow-runtime-versions.md).
+
 Use StemLab to find matching DanceRudiments before selecting new or materially revised BPM-matched animation and visual effects for videos, Shorts, visualisers, Canvas derivatives, EPKs and audio-timed shared site effects. Preserve approved choreography as the baseline; a higher score alone does not justify replacement. Metadata-only EPK edits require no new motion analysis.
 
 ## Runtime and source authority
 
-Invoke `Z:\My Songs\Tools\StemLab.ps1`. It selects the verified StemLab 1.5.0 wheel and official native DanceRudiments 0.3.0 wheel in `Tools/stemlab-runtime-1.5.0/.venv`. The dirty historical `Tools/stemlab` checkout is preserved. The new Python 3.11 environment shares retained analysis dependencies using `project_analysis_dependencies.pth`, while owning its StemLab/native packages separately. Record imported paths, versions, interpreter, catalogue identity and source commit; never trust a bare PATH command.
+Invoke `./Tools/StemLab.ps1`. Record imported paths, versions, interpreter, catalogue identity and source commit; never trust a bare PATH command.
 
-Source: [StemLab v1.4.0](https://github.com/kieransimkin/stemlab/releases/tag/v1.5.0), commit `9225b7494e361a653e60d71be95e8339c46a4c9e`. Method: [official rudiments documentation](https://github.com/kieransimkin/stemlab/blob/v1.5.0/docs/rudiments.md). The matcher calls independent DanceRudiments C++ `catalogue()` and `sample(name, integer_pip)` APIs. Do not copy the catalogue or movement functions into a renderer.
+Historical source: [StemLab v1.5.0](https://github.com/kieransimkin/stemlab/releases/tag/v1.5.0), commit `9225b7494e361a653e60d71be95e8339c46a4c9e`. Method: [official rudiments documentation](https://github.com/kieransimkin/stemlab/blob/v1.5.0/docs/rudiments.md). The matcher calls independent DanceRudiments C++ `catalogue()` and `sample(name, integer_pip)` APIs. Do not copy the catalogue or movement functions into a renderer.
 
 Resolve canonical master/stems and SHA-256 values, programme duration, accepted BPM, beat-grid evidence, cues, lyrics, intended excerpt and visual guide. Reused analysis must identify the same programme. Save new reports in dated release-local directories; retain older evidence.
 
@@ -76,7 +78,7 @@ EPKs require play/pause, forward/backward seek, rate change, end/replay, motion 
 
 ## Potential problems
 
-- **Old CLI has no `rudiments`:** historical editable StemLab reports 1.2.0. Use the explicit launcher and require imported source in the installed 1.5.0 wheel. Do not reset the old checkout or point PYTHONPATH at it. The earlier 11 October baseline was 1.4.0/native 0.2.4. The 15 October baseline is the checksum-verified 1.5.0/native 0.3.0 environment; record current verification separately. The catalogue still has 1,731 entries, so count alone cannot establish the new recording API.
+- **Old CLI has no `rudiments`:** historical editable StemLab reports 1.2.0. Use the explicit launcher and require imported source in the installed 1.18.1 wheel. Do not reset the old checkout or point PYTHONPATH at it. The earlier 11 October baseline was 1.4.0/native 0.2.4. The 15 October baseline is the checksum-verified 1.5.0/native 0.3.0 environment; record current verification separately. The catalogue still has 1,731 entries, so count alone cannot establish the new recording API.
 - **uv/pytest returns WinError 5:** consult `stemlab-restricted-temporary-directory-recovery.md` and tool-runtime guidance. On 11 October the sandbox denied cache/environment writes and pytest's fresh temporary directory; narrowly approved execution of the unchanged commands succeeded. Use a fresh empty test path, preserve failed evidence and do not alter system permissions.
 - **Window/phase misses the target section:** retain source window/grid/descriptor. Choose covering evidence or analyse a separately identified excerpt with its original source offset. A local maximum proves neither whole-song fit nor verified downbeats.
 
