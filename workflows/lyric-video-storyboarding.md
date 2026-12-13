@@ -1,5 +1,7 @@
 # Storyboard lyric videos and Shorts
 
+Choose motion choreography and transitions during storyboarding by default. Specify each panel's timed movement and the handoff to the next panel, including changes within a continuous shot. Link every adjacent pair by ID. Cover scene, movement, lyrics, card exit and return, camera, props and effect tails where applicable. Record intentional holds and cuts. Recheck the join whenever timing or panel order changes. See [the choreography and transition checklist](animated-storyboards.md#define-the-transitions).
+
 Use the maintained [storyboarding skill](https://github.com/kieransimkin/WorkflowMoves/blob/main/skills/storyboard-lyric-videos/SKILL.md), installed as `storyboard-lyric-videos`, before choosing scenes for a lyric video or music Short. It compares lyric-led narrative, a single visual/effect hook and justified alternatives using the actual campaign, audio, visual and audience evidence.
 
 ![A lyric-led journey and a single changing window offer different visual treatments](media/storyboard-treatment-comparison.svg)

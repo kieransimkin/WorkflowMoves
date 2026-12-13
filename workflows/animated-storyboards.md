@@ -82,6 +82,20 @@ opacity pulse is not a replacement for a specified subject action.
 
 ## Define the transitions
 
+### Choreograph each panel
+
+Choose motion choreography and transitions during storyboarding by default. Specify each panel's timed movement and the handoff to the next panel, including changes within a continuous shot. Link every adjacent pair by ID. Cover scene, movement, lyrics, card exit and return, camera, props and effect tails where applicable. Record intentional holds and cuts. Recheck the join whenever timing or panel order changes.
+
+For each moving subject name the rig or motion source, starting position and pose, facing, counts or seconds, path and scale, lead and support contacts, body and limb actions, prop behaviour and finish. Identify the anticipation, the precise contact or peak on the source clock, recovery and final pose. State what the camera does independently. For a held panel say what stays fixed, for how long and why. For an abstract visual use its active controls, range and phase. Use measured beat positions when available. Keep lyric starts and clears on their own authorised clock.
+
+### Connect each adjacent pair
+
+For N panels verify N−1 distinct ordered joins. Include instrumental panels, repeated occurrences, the first entrance, final exit and a last-to-first join for a loop. A shared rule may cover many joins if each pair still names that rule. Give each track a choice, cue, duration in seconds or frames, layer order and settled state. Carry or deliberately reset momentum, support foot, gaze, prop ownership, camera motion and particle history. Say when trails stop emitting and when the last particles clear. Use a full-width cut for ordinary profile reversals unless dedicated turn art or another explicit treatment is selected.
+
+For example, over eight measured counts step right, cross behind, step right and touch, then repeat left. End with the right boot planted. On the next contact cut to the profile and start the arm pull from that stance. Keep the camera locked and the card steady. Swap the line at its own cue. Let the previous prop's embers decay behind the lettering over 24 frames at 60 fps.
+
+[Watch an actual full-width profile reversal at 60 fps](https://github.com/kieransimkin/FrameRudiments/blob/a04e5b3130db24d5d3e8580f3b0e3c5cad8151e7/docs/media/profile-turn.mp4). The synthetic bird changes direction while the walking cadence continues.
+
 Define each scene boundary and each applicable lyric boundary in the storyboard.
 Group repeated boundaries that use the same rule and record any exceptions.
 Mark unused types inapplicable. An intentional cut, hold or text-free interval

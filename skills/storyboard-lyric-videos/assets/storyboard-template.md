@@ -64,6 +64,20 @@ Exploration operators: {relevant choices from creative-direction-and-ideas; purp
 Typography/material specification: {campaign type and native effects, title/artist hierarchy, short/long line cases, palette/contrast; reference comparison}.
 State progression through the full song: {what each recurrence changes; section/character worlds, quiet space, instrumental/coda role and ending}.
 
+## Panel choreography and joins
+
+Choose motion choreography and transitions during storyboarding by default. Specify each panel's timed movement and the handoff to the next panel, including changes within a continuous shot. Link every adjacent pair by ID. Cover scene, movement, lyrics, card exit and return, camera, props and effect tails where applicable. Record intentional holds and cuts. Recheck the join whenever timing or panel order changes.
+
+| Panel ID / subject / motion binding | Entry pose, facing and stage mark | Source counts or seconds, lead-in and action sequence | Contact or peak frame, planted support, limbs and props | Recovery, exit pose, position and camera |
+| --- | --- | --- | --- | --- |
+| {panel and actor} | {start} | {timed steps or motivated hold} | {target and cue} | {finish and handoff} |
+
+| From → to panel IDs | Cue / frames / duration | Scene and camera | Movement, facing and phase | Lyric change / clear | Card exit / return | Other layers, props, masks and tails | Settled state and proof |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| {ordered pair} | {per-track timings} | {cut, hold or effect} | {entry from previous exit} | {authoritative event} | {boundary policy} | {order and decay} | {frame and clip} |
+
+Check all N−1 adjacent pairs, opening, ending and any loop seam. Label absent tracks inapplicable. Link repeated rules to each affected pair. Carry the selected choreography and join IDs into the timed board.
+
 ## Transition ledger
 
 | Boundary type | Affected source cues / output frames | Outgoing, effect, incoming and layer order | Lead, duration and settled/clear state | Playable proof / phone-size check |
@@ -107,7 +121,7 @@ Clock/phase notes: {64-pip native mapping, accepted beat map, excerpt/repeat map
 
 ## Timed board
 
-| Shot/state ID | Source in/out and timing authority | Output in/out (seconds; frames if established) | Exact lyric or instrumental / musical trigger | Picture, action, camera/effect and transition | Attention development / payoff | Text, holds/clears and safe region | Assets, continuity and implementation |
+| Shot/state ID | Source in/out and timing authority | Output in/out (seconds; frames if established) | Exact lyric or instrumental / musical trigger | Picture, choreography ID, camera/effect and join ID | Attention development / payoff | Text, holds/clears and safe region | Assets, continuity and implementation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | {ID} | {time/sample bounds or provisional} | {time/frame bounds or provisional} | {canonical words or instrumental} | {what changes, when, layer order} | {what is learned/felt; promise paid} | {sung text versus editorial; glyph/crop checks} | {source/rights state; route; unknowns} |
 
