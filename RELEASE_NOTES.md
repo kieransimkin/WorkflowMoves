@@ -1,3 +1,7 @@
+# WorkflowMoves v0.1.91
+
+Carry approved cover lettering into the storyboard, animatic and final title layer. Check the transparent extraction against the original artwork and record the readable hold. Keep sung lyrics editable.
+
 # WorkflowMoves v0.1.90
 
 Refresh starter paths and the FrameRudiments 1.5.2 authoring guides. Preview the version guide separately to preserve project-specific launchers. Check the selected interpreter and keep frozen jobs on their original runtimes.

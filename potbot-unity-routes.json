@@ -79,7 +79,8 @@
     "mode": "copy",
     "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/index.md",
     "previous_sources": [
-      "previous/0.1.88/workflows/danceflow/capabilities/index.md"
+      "previous/0.1.88/workflows/danceflow/capabilities/index.md",
+      "previous/0.1.90/workflows/danceflow/capabilities/index.md"
     ]
   },
   {
@@ -186,7 +187,8 @@
     "mode": "copy",
     "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/workflowmoves.md",
     "previous_sources": [
-      "previous/0.1.88/workflows/danceflow/capabilities/workflowmoves.md"
+      "previous/0.1.88/workflows/danceflow/capabilities/workflowmoves.md",
+      "previous/0.1.90/workflows/danceflow/capabilities/workflowmoves.md"
     ]
   },
   {

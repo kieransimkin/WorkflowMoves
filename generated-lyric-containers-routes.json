@@ -8,7 +8,8 @@
       "previous/0.1.78/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.79/skills/storyboard-lyric-videos/SKILL.md"
-    ]
+    ],
+    "previous_source": "previous/0.1.90/skills/storyboard-lyric-videos/SKILL.md"
   },
   {
     "target": ".agents/skills/storyboard-lyric-videos/SKILL.md",
@@ -19,7 +20,8 @@
       "previous/0.1.78/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.79/skills/storyboard-lyric-videos/SKILL.md"
-    ]
+    ],
+    "previous_source": "previous/0.1.90/skills/storyboard-lyric-videos/SKILL.md"
   },
   {
     "target": "skill-source/storyboard-lyric-videos/references/asset-preparation.md",
@@ -47,7 +49,8 @@
       "previous/0.1.73/skills/storyboard-lyric-videos/assets/storyboard-template.md",
       "previous/0.1.78/skills/storyboard-lyric-videos/assets/storyboard-template.md",
       "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/assets/storyboard-template.md"
-    ]
+    ],
+    "previous_source": "previous/0.1.90/skills/storyboard-lyric-videos/assets/storyboard-template.md"
   },
   {
     "target": ".agents/skills/storyboard-lyric-videos/assets/storyboard-template.md",
@@ -57,7 +60,8 @@
       "previous/0.1.73/skills/storyboard-lyric-videos/assets/storyboard-template.md",
       "previous/0.1.78/skills/storyboard-lyric-videos/assets/storyboard-template.md",
       "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/assets/storyboard-template.md"
-    ]
+    ],
+    "previous_source": "previous/0.1.90/skills/storyboard-lyric-videos/assets/storyboard-template.md"
   },
   {
     "target": "Workflows/lyric-video-storyboarding.md",
@@ -69,7 +73,8 @@
       "previous/0.1.78/local-adopted/workflows/lyric-video-storyboarding.md",
       "previous/0.1.79/workflows/lyric-video-storyboarding.md",
       "previous/0.1.81/workflows/lyric-video-storyboarding.md"
-    ]
+    ],
+    "previous_source": "previous/0.1.90/workflows/lyric-video-storyboarding.md"
   },
   {
     "target": "Workflows/generated-lyric-containers.md",

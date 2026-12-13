@@ -19,6 +19,8 @@ timed board for the entire selected programme, including deliberate holds. A
 full-song animatic is useful when requested or when the whole progression needs
 review; a bounded proof need not render the full song.
 
+If a song title card appears, use the [ImageGen extraction of the exact cover lettering](lyric-video-storyboarding.md#use-the-cover-typography-for-song-title-cards) as the title layer in the animatic. Inspect the placed title during its readable hold and carry the same approved transparent asset into production.
+
 ![Actual FrameRudiments 1.0 Type Choreography frame: steady lettering surrounded by moving musical accents](media/framerudiments-1-0-type-choreography.png)
 
 [Play the actual 60 fps native example](media/framerudiments-1-0-type-choreography.mp4).

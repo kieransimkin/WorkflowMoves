@@ -136,6 +136,12 @@ Then invoke GPT's built-in image generation separately for every required genera
 
 For 3D work, source or create the real compatible mesh, materials and, when needed, skeleton, skin weights and animation clips through a verified route. A GPT character turnaround is a concept baseline, not a rigged character model. Retain both the concept and the separate production dependency until the actual files import and the required poses/animation work in the intended consumer. Do not assume that an OBJ, a marketplace thumbnail or a synthetic render contains a rig.
 
+### Extract song title lettering from the approved cover
+
+If the video displays a song title card, register the lettering as a required asset and attach the approved release cover as the source image for an ImageGen edit with `transparent_background: true`. Isolate only the title lettering. Preserve exact glyph shapes, spelling, case, spacing, line breaks, proportions, colour and visible lettering effects. Save the extracted PNG with usable alpha and retain the cover, prompt and output hashes. Use this PNG as a separate title layer in the board, animatic and production composition.
+
+Compare the PNG side by side with the cover and composite it over light and dark backgrounds to check for residue, opaque backdrops and clipped effects. Reject retyped or approximate lettering. Check the placed title during its readable hold at delivery and phone size. If the source lettering is unavailable or the extraction differs from the cover, keep the asset pending. Mark this step inapplicable for videos without a song title card. Keep sung lyrics in their separate native editable font layer.
+
 ## 6. Make the plan visually reviewable
 
 Create a small contact sheet with the opening, meaningful development and payoff for each serious contender, then build the selected board's panels from the prepared assets and individual GPT baselines. Early sketches can compare concepts, but do not satisfy the selected board's asset-generation requirement. Provide source captions, reference/asset IDs and useful alt text. A generated concept is an illustration, never proof of a rendered effect, rights clearance or audience response.
