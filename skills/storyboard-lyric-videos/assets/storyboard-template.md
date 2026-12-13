@@ -1,5 +1,20 @@
 # Storyboard: {artist} / {release} / {format}
 
+## Name every transition before rendering
+
+Give every boundary a transition type, including changes inside a shot. Cover the opening and closing titles, credits, scene, camera, movement, direction reversals, props, overlays, lyric text, card, gaps, effect tails and loop seam. Record the outgoing and incoming IDs, layer, source cue, first and last output frames, type, duration and end state. A continuous move or steady hold is a valid named choice. A shared treatment must resolve to a type for every occurrence.
+
+No hard cuts unless specifically designed in the storyboard. For each hard cut mark the exact occurrence as deliberate, give its frame and creative reason, and identify the layers that change instantly. A generic cut preset, a missing type, a short gap or a zero-duration fallback never grants permission. If a handoff is unspecified or a transition cannot fit, revise the board before rendering. Preserve lyric onsets and clears by fitting fades within the permitted intervals.
+
+The full-width cut rule for profile reversals applies only to rendered sprite skeleton characters. Design each such cut explicitly at a named contact frame to avoid a collapsed silhouette. Use dedicated turn art or another planned treatment when appropriate. Other subjects have no default reversal cut.
+
+Review consecutive frames on both sides and play the join at delivery speed. Check the opening and closing frames too. Reject unexpected pops, instant swaps, clipped tails and unplanned cuts. Recheck after timing, edit or renderer changes.
+
+| Outgoing → incoming | Layer | Source cue | Output frames | Transition type | Duration | End state | Deliberate hard cut and reason if applicable | Playback check |
+|---|---|---|---|---|---|---|---|---|
+| Opening → verse | Title | Before vocal | 720–809 | Ease out | 90 frames | Transparent | None | Check frames 719–810 and play through |
+
+
 Run/date: {ID}; state: {proposed, previewed or accepted}; owner: {owner}.
 Skill revision/hash: {identity}. Accepted creative decisions: {source or none}.
 Destination surfaces: {platform, format, aspect/dimensions, crops and overlay evidence}.
@@ -74,7 +89,7 @@ Choose motion choreography and transitions during storyboarding by default. Spec
 
 | From → to panel IDs | Cue / frames / duration | Scene and camera | Movement, facing and phase | Lyric change / clear | Card exit / return | Other layers, props, masks and tails | Settled state and proof |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| {ordered pair} | {per-track timings} | {cut, hold or effect} | {entry from previous exit} | {authoritative event} | {boundary policy} | {order and decay} | {frame and clip} |
+| {ordered pair} | {per-track timings} | {transition type, duration and end state} | {entry from previous exit} | {authoritative event} | {boundary policy} | {order and decay} | {frame and clip} |
 
 Check all N−1 adjacent pairs, opening, ending and any loop seam. Label absent tracks inapplicable. Link repeated rules to each affected pair. Carry the selected choreography and join IDs into the timed board.
 

@@ -1136,7 +1136,10 @@
     "target": "Workflows/animated-storyboards.md",
     "source": "workflows/animated-storyboards.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.88/workflows/animated-storyboards.md"
+    "previous_source": "previous/0.1.88/workflows/animated-storyboards.md",
+    "previous_sources": [
+      "previous/0.1.89/workflows/animated-storyboards.md"
+    ]
   },
   {
     "target": "Workflows/media/framerudiments-1-0-type-choreography.mp4",

@@ -1,8 +1,12 @@
-# WorkflowMoves v0.1.89
+# WorkflowMoves v0.1.90
 
 Refresh starter paths and the FrameRudiments 1.5.2 authoring guides. Preview the version guide separately to preserve project-specific launchers. Check the selected interpreter and keep frozen jobs on their original runtimes.
 
 The release index covers all 18 tools. The complete library installer includes both skill locations, workflows, media and lyric review helpers. Review line visibility and Tero exports, check Facebook Page endpoints and recover partial analytics or blocked REST reads.
+
+# WorkflowMoves v0.1.89
+
+Name every transition, including title fades, reversals and changes within a shot. Require an explicit frame and creative reason for each hard cut. Check the joins in playback.
 
 # WorkflowMoves v0.1.88
 

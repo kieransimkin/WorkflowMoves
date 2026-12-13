@@ -143,7 +143,8 @@
     "source": "workflows/animated-storyboards.md",
     "mode": "copy",
     "previous_sources": [
-      "previous/0.1.82/workflows/animated-storyboards.md"
+      "previous/0.1.82/workflows/animated-storyboards.md",
+      "previous/0.1.89/workflows/animated-storyboards.md"
     ],
     "previous_source": "previous/0.1.88/workflows/animated-storyboards.md"
   },

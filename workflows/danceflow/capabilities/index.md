@@ -20,7 +20,7 @@
 | **[MediaSlide](mediaslide.md)** | [v1.1.28](https://github.com/kieransimkin/react-mediaslide/releases/tag/v1.1.28) |
 | **[EPK Social Metadata](epk-social-metadata.md)** | [v1.2.6](https://github.com/kieransimkin/kieran-epk-social-metadata/releases/tag/v1.2.6) |
 | **[DanceVault](dancevault.md)** | [v1.0.7](https://github.com/kieransimkin/DanceVault/releases/tag/v1.0.7) |
-| **[WorkflowMoves](workflowmoves.md)** | [v0.1.89](https://github.com/kieransimkin/WorkflowMoves/releases/tag/v0.1.89) |
+| **[WorkflowMoves](workflowmoves.md)** | [v0.1.90](https://github.com/kieransimkin/WorkflowMoves/releases/tag/v0.1.90) |
 | **[Potbot](potbot.md)** | [v0.5.0.dev34](https://github.com/Synsphere/Potbot/releases/tag/v0.5.0.dev34) |
 | **[DanceFlow for Unity](danceflow-unity.md)** | [v0.5.0-preview.3](https://github.com/kieransimkin/DanceFlow.Unity/releases/tag/v0.5.0-preview.3) |
 | **[DanceFlow toolkit](toolkit.md)** | [v0.1.22](https://github.com/kieransimkin/DanceFlow/releases/tag/v0.1.22) |
