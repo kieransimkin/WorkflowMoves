@@ -29,6 +29,9 @@ def probe(path, actor, times, canvas):
     if len(layers) != 1:
         raise ValueError("Choose one existing rigged-sprite layer ID")
     rig = RiggedSpriteLayer(project, layers[0])
+    scale = getattr(rig, "facing_scale", None)
+    if scale is None and {"source_facing", "facing", "facing_keys"}.intersection(layers[0]):
+        raise ValueError("Profile turns require FrameRudiments 1.4.0 or later")
 
     def frame(t):
         if not math.isfinite(t) or not rig.start <= t < rig.end:
@@ -37,7 +40,8 @@ def probe(path, actor, times, canvas):
         box = rig.draw(image, SimpleNamespace(source_seconds=t))
         if not box or not image.getbbox():
             raise ValueError(f"Actor invisible at {t}")
-        return dict(seconds=t, joints=rig.pose(t), bounds=box,
+        return dict(seconds=t, facing_scale=scale(t) if scale else 1.0,
+                    joints=rig.pose(t), bounds=box,
                     rgba_sha256=hashlib.sha256(image.tobytes()).hexdigest())
 
     if len(set(times)) < 2:

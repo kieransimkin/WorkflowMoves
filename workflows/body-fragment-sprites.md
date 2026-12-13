@@ -82,9 +82,21 @@ A layer JSON object goes inside a project's `layers` array. For an array of sequ
 - Use a stepped `variant_keys` event for a bite, blink or costume replacement. Return to `base` explicitly. Key all affected slots on the same frame. Keep head, hands and shoes unchanged unless the design calls for a replacement.
 - Document each scene transition, lyric change and card exit or mark it inapplicable. Use one clock for all layers. Start with a safe rest pose and the major contacts. Add follow-through after the contact pass.
 
-### Three motion recipes
+### Four motion recipes
 
 **Profile walk.** Mark contact, compression, passing, lift and the opposite landing. Move the hips over the support foot. During stance keep the sole fixed in world space, subtracting camera motion when measuring. For an in-place treadmill walk, compensate for the moving ground. Bend the swing knee and clear the toes. Counter-swing the arms. A 48-frame cycle at 60 fps lasts 0.8 s. Render frames 0–47 and compare the mathematical pose at frame 48 to frame 0 after subtracting travel. Verify velocity across the seam. Preserve a terminal key for interpolation without exporting a duplicate endpoint.
+
+**Profile march and turnaround.** Use FrameRudiments 1.4.0+ and check the imported layer has `facing_scale`. Set `source_facing` to `left` or `right` as drawn. Set initial `facing` to the travel direction. A mismatch mirrors the entire rig around the animated root, including attached props. Preserve part order and the original joint cycle. Keep readable lettering separate.
+
+For a rightward start, key world `x` from 0 to 380 over 0–1.6 seconds, hold until 1.8, return to 0 by 3.4 and hold through 3.6. Pause the gait in a gathered stance during each hold. Use these absolute source seconds for two 12-frame turns at 60 fps.
+
+```json
+{"facing_keys":[{"time":1.6,"facing":"left","duration":0.2},{"time":3.4,"facing":"right","duration":0.2}]}
+```
+
+The profile narrows to 15% width, flips halfway and opens again. Zero duration cuts immediately. Keep turns ordered and disjoint. For a drawn front view, switch to a registered front layer at the pivot. Probe either side and the midpoint, check signed width, projected ankles and grips, and inspect the encoded loop seam. During stance match world speed to the supporting foot's local travel.
+
+[Watch the silent 60 fps bird march and turn twice](https://github.com/kieransimkin/FrameRudiments/blob/3a389e5d856d2908cbeeb65fe618f76722b3a60c/docs/media/profile-turn.mp4) · [Editable tracks](https://github.com/kieransimkin/FrameRudiments/blob/3a389e5d856d2908cbeeb65fe618f76722b3a60c/docs/rigged-sprites.md)
 
 **Grapevine.** Step sideways, cross the trailing foot behind, step sideways and tap. Repeat in the opposite direction. Map the steps to the chosen beat observations. Use saved DanceRudiments movement where applicable. The passing leg must actually disappear behind the supporting one. When depth changes, use consecutive layers with unique IDs, identical boundary poses and reordered leg parts. End the first layer exclusively at the next layer's start. Review one frame before, at and after each switch for a jump, missing limb or double silhouette.
 

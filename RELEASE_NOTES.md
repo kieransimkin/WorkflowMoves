@@ -1,3 +1,7 @@
+# WorkflowMoves v0.1.85
+
+Animate a profile walking both ways with one sprite set. The rig skill covers timed turns and the pose probe reports signed width and rejects unsupported directional tracks.
+
 # WorkflowMoves v0.1.84
 
 Add two standalone cutout character skills, a registration checker, a native pose and reverse-seek probe, and a 60 fps demonstration. The optional portable library includes 23 skills and 65 workflows for media production, campaign evidence, publishing and recovery. Existing installations retain their project-specific instructions. See docs/portable-library.md for the guarded installation sequence.
