@@ -147,6 +147,8 @@ what appeared. One still supports a claim about that moment alone.
 
 ### Check captions, prop bounds and effect regions
 
+Check each panel against its movement plan and each ordered pair against its transition choices. Verify entry pose, contact or accent frame, direction, exit pose, continuity, camera, prop ownership and effect tails. Include the loop seam when applicable. Inspect consecutive encoded frames before, during and after each distinct handoff at 60 fps, plus exceptions and the tightest gaps. Record missed cues or visual discontinuities against the panel IDs.
+
 Compare the finished video with the [transition ledger](animated-storyboards.md#define-the-transitions). Check the scene handoff, lyric swap, lyric card clear and card return, including a closely spaced cue and an instrumental or ending when applicable. Check real readability and layer order, such as glyphs remaining clear through a scene effect and the card becoming fully absent when planned.
 
 For a centred caption panel, compare the panel centre with the painted ink,

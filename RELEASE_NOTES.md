@@ -1,3 +1,7 @@
+# WorkflowMoves v0.1.87
+
+Storyboards now specify the motion in each panel and the transition at every join. The template and verification guide cover contact timing, movement continuity, lettering, cards, camera, props and effect tails.
+
 # WorkflowMoves v0.1.86
 
 Default to full-width cuts when changing direction. Use dedicated drawings for animated reversals. The updated 60 fps demonstration preserves the walking cadence through both cuts.

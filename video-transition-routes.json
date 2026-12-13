@@ -4,7 +4,8 @@
     "source": "workflows/animated-storyboards.md",
     "mode": "copy",
     "previous_sources": [
-      "previous/0.1.82/workflows/animated-storyboards.md"
+      "previous/0.1.82/workflows/animated-storyboards.md",
+      "previous/0.1.86/workflows/animated-storyboards.md"
     ]
   },
   {
@@ -20,7 +21,8 @@
       "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.78/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.79/skills/storyboard-lyric-videos/SKILL.md",
-      "previous/0.1.82/skills/storyboard-lyric-videos/SKILL.md"
+      "previous/0.1.82/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/0.1.86/skills/storyboard-lyric-videos/SKILL.md"
     ]
   },
   {
@@ -35,7 +37,8 @@
       "previous/0.1.73/skills/storyboard-lyric-videos/assets/storyboard-template.md",
       "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/assets/storyboard-template.md",
       "previous/0.1.78/skills/storyboard-lyric-videos/assets/storyboard-template.md",
-      "previous/0.1.82/skills/storyboard-lyric-videos/assets/storyboard-template.md"
+      "previous/0.1.82/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+      "previous/0.1.86/skills/storyboard-lyric-videos/assets/storyboard-template.md"
     ]
   },
   {
@@ -51,7 +54,8 @@
       "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.78/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.79/skills/storyboard-lyric-videos/SKILL.md",
-      "previous/0.1.82/skills/storyboard-lyric-videos/SKILL.md"
+      "previous/0.1.82/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/0.1.86/skills/storyboard-lyric-videos/SKILL.md"
     ]
   },
   {
@@ -66,7 +70,8 @@
       "previous/0.1.73/skills/storyboard-lyric-videos/assets/storyboard-template.md",
       "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/assets/storyboard-template.md",
       "previous/0.1.78/skills/storyboard-lyric-videos/assets/storyboard-template.md",
-      "previous/0.1.82/skills/storyboard-lyric-videos/assets/storyboard-template.md"
+      "previous/0.1.82/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+      "previous/0.1.86/skills/storyboard-lyric-videos/assets/storyboard-template.md"
     ]
   },
   {
@@ -80,7 +85,8 @@
       "previous/0.1.64/rendered-video-verification.md",
       "previous/0.1.78/workflows/rendered-video-verification.md",
       "previous/0.1.81/workflows/rendered-video-verification.md",
-      "previous/0.1.82/workflows/rendered-video-verification.md"
+      "previous/0.1.82/workflows/rendered-video-verification.md",
+      "previous/0.1.86/workflows/rendered-video-verification.md"
     ]
   },
   {
@@ -88,6 +94,15 @@
     "source": "fragments/video-transition-preflight.md",
     "mode": "insert",
     "anchor": "## Choose rendering and visualisation features",
-    "identity": "### Preflight scene and lyric transitions"
+    "identity": "### Preflight scene and lyric transitions",
+    "previous_source": "previous/0.1.86/fragments/video-transition-preflight.md"
+  },
+  {
+    "source": "workflows/lyric-video-storyboarding.md",
+    "target": "Workflows/lyric-video-storyboarding.md",
+    "mode": "copy",
+    "previous_sources": [
+      "previous/0.1.86/workflows/lyric-video-storyboarding.md"
+    ]
   }
 ]
