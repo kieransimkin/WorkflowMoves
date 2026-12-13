@@ -1,5 +1,7 @@
 # MediaSlide: capability and package reference
 
+For new work use [v1.1.28](https://github.com/kieransimkin/react-mediaslide/releases/tag/v1.1.28). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+
 Audited 23 October 2026: **v1.1.26**, exact source [`55bab00b5a10c51c43b14fd0128fd400122fe6ff`](https://github.com/kieransimkin/react-mediaslide/tree/55bab00b5a10c51c43b14fd0128fd400122fe6ff). This is a dated source/documentation audit, not installed-runtime or end-to-end acceptance. [Check current releases before use](../workflows/release-preflight.md).
 
 ## Current README feature routes

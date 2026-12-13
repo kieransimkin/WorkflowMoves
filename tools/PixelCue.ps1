@@ -3,7 +3,7 @@ param([switch]$Server, [Parameter(ValueFromRemainingArguments = $true)][string[]
 $ErrorActionPreference = 'Stop'
 # PixelCue and PrismMoves use one verified compatible Python environment.
 # Their project-local model roots remain independent.
-$pixelPython = Join-Path $PSScriptRoot 'PrismMoves/.venv/Scripts/python.exe'
+$pixelPython = Join-Path $PSScriptRoot 'PrismMoves/.venv-0.3.0-pixelcue-0.10.0/Scripts/python.exe'
 $pixelModels = Join-Path $PSScriptRoot 'PixelCue/models'
 if (-not (Test-Path -LiteralPath $pixelPython)) { throw 'The verified PixelCue/PrismMoves runtime is missing.' }
 $pixelSettings = @{ PIXELCUE_MODELS_DIR = $pixelModels; HF_HOME = (Join-Path $pixelModels '.cache/huggingface'); TORCH_HOME = (Join-Path $pixelModels '.cache/torch') }

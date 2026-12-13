@@ -5,7 +5,7 @@ Use this with [rendering](framerudiments-rendering.md),
 [animated storyboards](animated-storyboards.md). These portable contracts retain
 useful local authoring lessons without shipping campaign masters, unpublished
 art, machine paths, private reports or production scripts. Verify the current
-release and the exact runtime; the reviewed baseline is FrameRudiments 1.0.0.
+release and the exact runtime; the reviewed baseline is FrameRudiments 1.5.2.
 
 ![Actual native compositor comparison with independent layer-cache redraw counts](https://raw.githubusercontent.com/kieransimkin/FrameRudiments/v0.4.38/docs/media/layer-cache-native.png)
 
@@ -90,17 +90,17 @@ effects recompose in the documented order. Legacy canvas text can depend on its
 backdrop; custom hooks and sequential fluid state can bypass reuse. Retain
 validation/final-frame gates and exact encode QA. Compare `--no-layer-cache` when
 needed; a hit need not improve latency on contended storage.
-[Layer-cache contract](https://github.com/kieransimkin/FrameRudiments/blob/v1.0.0/docs/layer-frame-cache.md).
+[Layer-cache contract](https://github.com/kieransimkin/FrameRudiments/blob/v1.5.2/docs/layer-frame-cache.md).
 
 ## Choose materials, notes and captured performance deliberately
 
 | Local production need | Shared native contract and evidence |
 | --- | --- |
-| Photographic fire, drawn flames, fluid, volume or a baked simulation | Choose among pinned footage, atlas sprites, deterministic 2D buoyant fluid, OpenGL volume, Blender Mantaflow and legacy stylised fire. Keep backend, source/licence, seed, parameters and cleanup distinct; use native burn/freeze and ice where appropriate. A successful render is not a combustion measurement. [Natural materials](https://github.com/kieransimkin/FrameRudiments/blob/v1.0.0/docs/natural-materials.md). |
-| Website-like fog/snow or native water/rain | Use supported material layers with an explicit reference viewport/DPR, seed/count, opacity/blend and source-clocked drive windows. Preserve an edited source's documented weather offset without adding it twice to a master excerpt. Verify shared wind, depth, refraction and lighting in the actual encode. [Weather](https://github.com/kieransimkin/FrameRudiments/blob/v1.0.0/docs/weather.md), [water/rain](https://github.com/kieransimkin/FrameRudiments/blob/v1.0.0/docs/water-and-rain.md). |
+| Photographic fire, drawn flames, fluid, volume or a baked simulation | Choose among pinned footage, atlas sprites, deterministic 2D buoyant fluid, OpenGL volume, Blender Mantaflow and legacy stylised fire. Keep backend, source/licence, seed, parameters and cleanup distinct; use native burn/freeze and ice where appropriate. A successful render is not a combustion measurement. [Natural materials](https://github.com/kieransimkin/FrameRudiments/blob/v1.5.2/docs/natural-materials.md). |
+| Website-like fog/snow or native water/rain | Use supported material layers with an explicit reference viewport/DPR, seed/count, opacity/blend and source-clocked drive windows. Preserve an edited source's documented weather offset without adding it twice to a master excerpt. Verify shared wind, depth, refraction and lighting in the actual encode. [Weather](https://github.com/kieransimkin/FrameRudiments/blob/v1.5.2/docs/weather.md), [water/rain](https://github.com/kieransimkin/FrameRudiments/blob/v1.5.2/docs/water-and-rain.md). |
 | High-resolution particles or a clean spectrum | Use native `raster_scale` for particle stamp size, rather than merely enlarging the viewport or upscaling an encode. Pin calibrated FFT/peak data; keep labels and spectrum grid independent (`style.grid: false` where supported). Native band peaks are not exact pitch or true-peak measurements. |
-| Instrument, arrangement and score views | Pin `framerudiments.note-timeline.v1` to the exact audio source/window. State the MIDI alignment offset, including zero. Sustain end differs from key release. Bind reviewed pitch/lane, part, string/fret or score/glyph maps to the note-file hash and rebind after edits. A highway is not inferred fingering or scored gameplay. New 1.0 views use the same evidence discipline. [Note suite](https://github.com/kieransimkin/FrameRudiments/blob/v1.0.0/docs/note-suite.md). |
-| Finite OSC or MIDI control performance | Pin the native take, source/clock/graph identity, numeric target bounds and expiry. Capture explicitly opens and closes its owned socket/device; ordinary file replay opens neither. Keep a qualified capture companion separate from the normal renderer and preserve the native take-count/precedence contract. [OSC](https://github.com/kieransimkin/FrameRudiments/blob/v1.0.0/docs/osc-controls-m15.md), [MIDI](https://github.com/kieransimkin/FrameRudiments/blob/v1.0.0/docs/midi-controls-m15.md), [Performance Score](https://github.com/kieransimkin/FrameRudiments/blob/v1.0.0/docs/performance-score.md). |
+| Instrument, arrangement and score views | Pin `framerudiments.note-timeline.v1` to the exact audio source/window. State the MIDI alignment offset, including zero. Sustain end differs from key release. Bind reviewed pitch/lane, part, string/fret or score/glyph maps to the note-file hash and rebind after edits. A highway is not inferred fingering or scored gameplay. New 1.0 views use the same evidence discipline. [Note suite](https://github.com/kieransimkin/FrameRudiments/blob/v1.5.2/docs/note-suite.md). |
+| Finite OSC or MIDI control performance | Pin the native take, source/clock/graph identity, numeric target bounds and expiry. Capture explicitly opens and closes its owned socket/device; ordinary file replay opens neither. Keep a qualified capture companion separate from the normal renderer and preserve the native take-count/precedence contract. [OSC](https://github.com/kieransimkin/FrameRudiments/blob/v1.5.2/docs/osc-controls-m15.md), [MIDI](https://github.com/kieransimkin/FrameRudiments/blob/v1.5.2/docs/midi-controls-m15.md), [Performance Score](https://github.com/kieransimkin/FrameRudiments/blob/v1.5.2/docs/performance-score.md). |
 
 MIDI note import/replay and native device capture are different capabilities.
 The reviewed native RtMidi route uses its qualified official binary on supported

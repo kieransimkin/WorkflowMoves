@@ -1,7 +1,9 @@
 # FrameRudiments: capability and package reference
 
-Current authoring baseline reviewed 10 December 2026: **1.0.0**, source
-[`a9c798f168db73b512a6dc9149a3cebc952be0a9`](https://github.com/kieransimkin/FrameRudiments/tree/a9c798f168db73b512a6dc9149a3cebc952be0a9).
+For new work use [v1.5.2](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.5.2). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+
+Current authoring baseline reviewed 13 December 2026: **1.5.2**, source
+[`4e53363157db0d79fe42a08823fc976027424be7`](https://github.com/kieransimkin/FrameRudiments/tree/4e53363157db0d79fe42a08823fc976027424be7).
 Use the [complete current effect-selection guide](../../framerudiments-rendering-features.md)
 and [playable storyboard workflow](../../animated-storyboards.md), then inspect
 the selected runtime's `effect-controls` sections and tagged native contracts.
@@ -14,7 +16,7 @@ Audited 23 October 2026: **v0.4.7**, exact source [`abf7217bb8199b1d091b7d109dde
 
 For new or materially revised offline work, review the complete current native
 effect inventory through `framerudiments effect-controls` as well as `renderers`,
-`sprites` and `visualisers`. The reviewed baseline is FrameRudiments 1.0.0;
+`sprites` and `visualisers`. The reviewed baseline is FrameRudiments 1.5.2;
 verify the actual runtime and current official release. Use
 `Workflows/framerudiments-rendering-features.md` to consider all applicable
 effects: artwork impacts/handoffs, Show Effects, Beat Prism, Relight the Set,

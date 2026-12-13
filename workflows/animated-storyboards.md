@@ -23,7 +23,7 @@ For broader motion references, compare the native
 ## Start from the complete effect inventory
 
 Check the official release, actual runtime and matching tagged contracts. The
-reviewed baseline is [FrameRudiments 1.3.0](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.3.0).
+reviewed baseline is [FrameRudiments 1.5.2](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.5.2).
 Use the [feature-selection guide](framerudiments-rendering-features.md) to explore
 **every applicable available family**, including unfamiliar effects. Save the
 native `effect-controls` catalogue identity once per runtime; query its sections

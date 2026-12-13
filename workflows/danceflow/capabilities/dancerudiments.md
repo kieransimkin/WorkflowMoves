@@ -1,5 +1,7 @@
 # DanceRudiments: capability and package reference
 
+For new work use [v0.4.11](https://github.com/kieransimkin/DanceRudiments/releases/tag/v0.4.11). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+
 Audited 23 October 2026: **v0.4.7**, exact source [`7964bc4e912d2aba2d0971f247c2a38c371927d6`](https://github.com/kieransimkin/DanceRudiments/tree/7964bc4e912d2aba2d0971f247c2a38c371927d6). This is a dated source/documentation audit, not installed-runtime or end-to-end acceptance. [Check current releases before use](../workflows/release-preflight.md).
 
 ## Current README feature routes

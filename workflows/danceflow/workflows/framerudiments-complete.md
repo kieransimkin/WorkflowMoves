@@ -1,12 +1,12 @@
 # Use the full FrameRudiments compositor
 
-Read the [release preflight](release-preflight.md) before every new run. The current authoring baseline is FrameRudiments **1.0.0**, reviewed 10 December 2026; the detailed historical routes below began with 0.4.0. Use the [current effect-selection guide](../../framerudiments-rendering-features.md) and [indexed released references](../capabilities/framerudiments.md) for exact option names and newly available families. Keep music analysis in StemLab, native movement in DanceRudiments, web playback in DanceMoves and timeline mechanics in React Timeline Sequence.
+Read the [release preflight](release-preflight.md) before every new run. The current authoring baseline is FrameRudiments **1.5.2**, reviewed 13 December 2026; the detailed historical routes below began with 0.4.0. Use the [current effect-selection guide](../../framerudiments-rendering-features.md) and [indexed released references](../capabilities/framerudiments.md) for exact option names and newly available families. Keep music analysis in StemLab, native movement in DanceRudiments, web playback in DanceMoves and timeline mechanics in React Timeline Sequence.
 
 ## Choose rendering and visualisation features
 
 For new or materially revised offline work, review the complete current native
 effect inventory through `framerudiments effect-controls` as well as `renderers`,
-`sprites` and `visualisers`. The reviewed baseline is FrameRudiments 1.0.0;
+`sprites` and `visualisers`. The reviewed baseline is FrameRudiments 1.5.2;
 verify the actual runtime and current official release. Use
 `Workflows/framerudiments-rendering-features.md` to consider all applicable
 effects: artwork impacts/handoffs, Show Effects, Beat Prism, Relight the Set,

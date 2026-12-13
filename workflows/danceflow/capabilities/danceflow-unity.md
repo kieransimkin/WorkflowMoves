@@ -1,5 +1,7 @@
 # DanceFlow for Unity: capability and package reference
 
+For new work use [v0.5.0-preview.3](https://github.com/kieransimkin/DanceFlow.Unity/releases/tag/v0.5.0-preview.3). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+
 Audited 23 October 2026: **source preview; no stable release**, exact source [`ba3124e0075584d94a54f8e7137fbacdd036b774`](https://github.com/kieransimkin/DanceFlow.Unity/tree/ba3124e0075584d94a54f8e7137fbacdd036b774). This is a dated source/documentation audit, not installed-runtime or end-to-end acceptance. [Check current releases before use](../workflows/release-preflight.md).
 
 UPM `com.kieransimkin.danceflow.unity` is `0.5.0-preview.1`, requires Unity 6000.0+, and has four opt-in samples. Unity Editor/GPU and real-character acceptance remain outstanding.

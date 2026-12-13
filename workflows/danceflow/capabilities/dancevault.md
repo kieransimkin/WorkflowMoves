@@ -1,5 +1,7 @@
 # DanceVault: capability and package reference
 
+For new work use [v1.0.7](https://github.com/kieransimkin/DanceVault/releases/tag/v1.0.7). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+
 Audited 23 October 2026: **v1.0.1**, exact source [`879369fd866deb60daa450052dcb710b1df38708`](https://github.com/kieransimkin/DanceVault/tree/879369fd866deb60daa450052dcb710b1df38708). This is a dated source/documentation audit, not installed-runtime or end-to-end acceptance. [Check current releases before use](../workflows/release-preflight.md).
 
 ## Current README feature routes

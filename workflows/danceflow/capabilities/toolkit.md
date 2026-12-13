@@ -1,5 +1,7 @@
 # DanceFlow toolkit 0.1.17: current integration
 
+For new work use [v0.1.22](https://github.com/kieransimkin/DanceFlow/releases/tag/v0.1.22). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+
 This package includes seventeen component identities, eight workflow guides, complete source-pinned component references, typed CLI/library adapters and native StemLab MCP composition. Potbot and Unity expose reference discovery and native-host requirements; neither has an execution adapter. The release preflight distinguishes no stable release from failed queries. Read [the current MCP guide](https://github.com/kieransimkin/DanceFlow/blob/main/docs/mcp-ecosystem.md), [capability inventory](index.md) and [joint workflow](../workflows/potbot-unity.md).
 
 The no-service `examples/ecosystem_discovery.py` verifies both preview entries without provisioning hosts. The wheel and portable toolkit ship the example and the generated handoff illustration. Actual source/package/registry identity and rendered output remain separate.

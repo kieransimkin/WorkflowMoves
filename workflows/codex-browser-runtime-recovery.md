@@ -11,3 +11,7 @@ Try a fresh inventory and a harmless read in the authorised session. Use an alte
 ## Verify and record
 
 Reconcile the destination before resuming. Record inaccessible tabs separately from verified closures. Preserve unsaved forms and stop on uncertain writes.
+
+## Recover an empty analytics page
+
+After changing a GA4 date range, reset pagination to the first page. A retained offset can put every matching row on an earlier page. Wait for the selected dates, property, filters, dimension and column headings to agree with the refreshed rows. Check contiguous row ranges against the group total after each navigation. Save incomplete results as partial and distinguish stale or missing data from measured zeroes.

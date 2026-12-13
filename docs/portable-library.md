@@ -1,5 +1,7 @@
 # Portable skills and workflows
 
+Check the [18 tool releases](../workflows/danceflow/capabilities/index.md). To preview every workflow, both skill locations and the lyric review helpers in a clean project, run `python install.py --root PROJECT --routes complete-library-routes.json --check` from the package root. Remove `--check` to install, then repeat the preview. Review local customisations separately. The [complete manifest](../complete-library-routes.json) leaves starter selection to the runtime installer.
+
 Use the [sprite workflow](../workflows/body-fragment-sprites.md) to turn reference art into registered parts and check poses with the native FrameRudiments layer.
 
 ![Actual synthetic character from the native joint and variant demonstration](../workflows/media/rigged-sprites.png)

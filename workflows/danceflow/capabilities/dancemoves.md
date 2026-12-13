@@ -1,5 +1,7 @@
 # DanceMoves: capability and package reference
 
+For new work use [v3.8.1](https://github.com/kieransimkin/DanceMoves/releases/tag/v3.8.1). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+
 Audited 23 October 2026: **v3.4.0**, exact source [`2222a11392aa424d9f2cbfcbc5e4e74e23b06cb3`](https://github.com/kieransimkin/DanceMoves/tree/2222a11392aa424d9f2cbfcbc5e4e74e23b06cb3). This is a dated source/documentation audit, not installed-runtime or end-to-end acceptance. [Check current releases before use](../workflows/release-preflight.md).
 
 ## Current README feature routes

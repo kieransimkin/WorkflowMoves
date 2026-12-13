@@ -1,5 +1,7 @@
 # ThumbMoves: capability and package reference
 
+For new work use [thumbmoves-v0.1.3](https://github.com/kieransimkin/PixelCue/releases/tag/thumbmoves-v0.1.3). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+
 Audited 23 October 2026: **thumbmoves-v0.1.2**, exact source [`53e9b393a3510d396b7da4bfd5da307cafd86a94`](https://github.com/kieransimkin/PixelCue/tree/53e9b393a3510d396b7da4bfd5da307cafd86a94). This is a dated source/documentation audit, not installed-runtime or end-to-end acceptance. [Check current releases before use](../workflows/release-preflight.md).
 
 ## Current README feature routes

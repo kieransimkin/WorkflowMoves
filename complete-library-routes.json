@@ -1,0 +1,1700 @@
+[
+  {
+    "source": "skills/animate-sprite-rig/SKILL.md",
+    "target": "skill-source/animate-sprite-rig/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/animate-sprite-rig/SKILL.md",
+    "target": ".agents/skills/animate-sprite-rig/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/animate-sprite-rig/agents/openai.yaml",
+    "target": "skill-source/animate-sprite-rig/agents/openai.yaml",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/animate-sprite-rig/agents/openai.yaml",
+    "target": ".agents/skills/animate-sprite-rig/agents/openai.yaml",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/animate-sprite-rig/scripts/probe_rig.py",
+    "target": "skill-source/animate-sprite-rig/scripts/probe_rig.py",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/animate-sprite-rig/scripts/probe_rig.py",
+    "target": ".agents/skills/animate-sprite-rig/scripts/probe_rig.py",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/apply-author-voice/SKILL.md",
+    "target": "skill-source/apply-author-voice/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/apply-author-voice/SKILL.md",
+    "target": ".agents/skills/apply-author-voice/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/assess-visual-identity/SKILL.md",
+    "target": "skill-source/assess-visual-identity/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/assess-visual-identity/SKILL.md",
+    "target": ".agents/skills/assess-visual-identity/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/assess-visual-identity/assets/visual-profile-example.png",
+    "target": "skill-source/assess-visual-identity/assets/visual-profile-example.png",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/assess-visual-identity/assets/visual-profile-example.png",
+    "target": ".agents/skills/assess-visual-identity/assets/visual-profile-example.png",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/assess-visual-identity/references/assessment-model.md",
+    "target": "skill-source/assess-visual-identity/references/assessment-model.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/assess-visual-identity/references/assessment-model.md",
+    "target": ".agents/skills/assess-visual-identity/references/assessment-model.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/automation-scheduling/SKILL.md",
+    "target": "skill-source/automation-scheduling/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/automation-scheduling/SKILL.md",
+    "target": ".agents/skills/automation-scheduling/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/daily-music-marketing-run/SKILL.md",
+    "target": "skill-source/daily-music-marketing-run/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/daily-music-marketing-run/SKILL.md",
+    "target": ".agents/skills/daily-music-marketing-run/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/dance-animations-and-effects/SKILL.md",
+    "target": "skill-source/dance-animations-and-effects/SKILL.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/dance-animations-and-effects/SKILL.md"
+  },
+  {
+    "source": "skills/dance-animations-and-effects/SKILL.md",
+    "target": ".agents/skills/dance-animations-and-effects/SKILL.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/dance-animations-and-effects/SKILL.md"
+  },
+  {
+    "source": "skills/diagnose-rendered-video-motion/SKILL.md",
+    "target": "skill-source/diagnose-rendered-video-motion/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/diagnose-rendered-video-motion/SKILL.md",
+    "target": ".agents/skills/diagnose-rendered-video-motion/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/direct-social-scheduling/SKILL.md",
+    "target": "skill-source/direct-social-scheduling/SKILL.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/direct-social-scheduling/SKILL.md"
+  },
+  {
+    "source": "skills/direct-social-scheduling/SKILL.md",
+    "target": ".agents/skills/direct-social-scheduling/SKILL.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/direct-social-scheduling/SKILL.md"
+  },
+  {
+    "source": "skills/discover-skill-workflow-usage/SKILL.md",
+    "target": "skill-source/discover-skill-workflow-usage/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/discover-skill-workflow-usage/SKILL.md",
+    "target": ".agents/skills/discover-skill-workflow-usage/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/discussion-engagement-review/SKILL.md",
+    "target": "skill-source/discussion-engagement-review/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/discussion-engagement-review/SKILL.md",
+    "target": ".agents/skills/discussion-engagement-review/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-discussion-journal/SKILL.md",
+    "target": "skill-source/epk-discussion-journal/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-discussion-journal/SKILL.md",
+    "target": ".agents/skills/epk-discussion-journal/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/SKILL.md",
+    "target": "skill-source/epk-effect-test-harness/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/SKILL.md",
+    "target": ".agents/skills/epk-effect-test-harness/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/candidate.html",
+    "target": "skill-source/epk-effect-test-harness/assets/harness-template/candidate.html",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/candidate.html",
+    "target": ".agents/skills/epk-effect-test-harness/assets/harness-template/candidate.html",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/e2e/cdp-browser.mjs",
+    "target": "skill-source/epk-effect-test-harness/assets/harness-template/e2e/cdp-browser.mjs",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/e2e/cdp-browser.mjs",
+    "target": ".agents/skills/epk-effect-test-harness/assets/harness-template/e2e/cdp-browser.mjs",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/e2e/css-property-audit.e2e.mjs",
+    "target": "skill-source/epk-effect-test-harness/assets/harness-template/e2e/css-property-audit.e2e.mjs",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/e2e/css-property-audit.e2e.mjs",
+    "target": ".agents/skills/epk-effect-test-harness/assets/harness-template/e2e/css-property-audit.e2e.mjs",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/e2e/performance-budget.e2e.mjs",
+    "target": "skill-source/epk-effect-test-harness/assets/harness-template/e2e/performance-budget.e2e.mjs",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/e2e/performance-budget.e2e.mjs",
+    "target": ".agents/skills/epk-effect-test-harness/assets/harness-template/e2e/performance-budget.e2e.mjs",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/e2e/wordpress-render.e2e.mjs",
+    "target": "skill-source/epk-effect-test-harness/assets/harness-template/e2e/wordpress-render.e2e.mjs",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/e2e/wordpress-render.e2e.mjs",
+    "target": ".agents/skills/epk-effect-test-harness/assets/harness-template/e2e/wordpress-render.e2e.mjs",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/effect-harness-results.schema.json",
+    "target": "skill-source/epk-effect-test-harness/assets/harness-template/effect-harness-results.schema.json",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/effect-harness-results.schema.json",
+    "target": ".agents/skills/epk-effect-test-harness/assets/harness-template/effect-harness-results.schema.json",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/effect-harness.manifest.json",
+    "target": "skill-source/epk-effect-test-harness/assets/harness-template/effect-harness.manifest.json",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/effect-harness.manifest.json",
+    "target": ".agents/skills/epk-effect-test-harness/assets/harness-template/effect-harness.manifest.json",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/effect-harness.schema.json",
+    "target": "skill-source/epk-effect-test-harness/assets/harness-template/effect-harness.schema.json",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/effect-harness.schema.json",
+    "target": ".agents/skills/epk-effect-test-harness/assets/harness-template/effect-harness.schema.json",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/effect-under-test-adapter.js",
+    "target": "skill-source/epk-effect-test-harness/assets/harness-template/effect-under-test-adapter.js",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/effect-under-test-adapter.js",
+    "target": ".agents/skills/epk-effect-test-harness/assets/harness-template/effect-under-test-adapter.js",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/harness-bridge.js",
+    "target": "skill-source/epk-effect-test-harness/assets/harness-template/harness-bridge.js",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/harness-bridge.js",
+    "target": ".agents/skills/epk-effect-test-harness/assets/harness-template/harness-bridge.js",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/harness-probe.js",
+    "target": "skill-source/epk-effect-test-harness/assets/harness-template/harness-probe.js",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/harness-probe.js",
+    "target": ".agents/skills/epk-effect-test-harness/assets/harness-template/harness-probe.js",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/harness-runtime.js",
+    "target": "skill-source/epk-effect-test-harness/assets/harness-template/harness-runtime.js",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/harness-runtime.js",
+    "target": ".agents/skills/epk-effect-test-harness/assets/harness-template/harness-runtime.js",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/harness.css",
+    "target": "skill-source/epk-effect-test-harness/assets/harness-template/harness.css",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/harness.css",
+    "target": ".agents/skills/epk-effect-test-harness/assets/harness-template/harness.css",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/live-lab.html",
+    "target": "skill-source/epk-effect-test-harness/assets/harness-template/live-lab.html",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/assets/harness-template/live-lab.html",
+    "target": ".agents/skills/epk-effect-test-harness/assets/harness-template/live-lab.html",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/references/harness-contract.md",
+    "target": "skill-source/epk-effect-test-harness/references/harness-contract.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/references/harness-contract.md",
+    "target": ".agents/skills/epk-effect-test-harness/references/harness-contract.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/references/test-gates.md",
+    "target": "skill-source/epk-effect-test-harness/references/test-gates.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/references/test-gates.md",
+    "target": ".agents/skills/epk-effect-test-harness/references/test-gates.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/references/workflow.md",
+    "target": "skill-source/epk-effect-test-harness/references/workflow.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/references/workflow.md",
+    "target": ".agents/skills/epk-effect-test-harness/references/workflow.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/scripts/new_effect_harness.py",
+    "target": "skill-source/epk-effect-test-harness/scripts/new_effect_harness.py",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/scripts/new_effect_harness.py",
+    "target": ".agents/skills/epk-effect-test-harness/scripts/new_effect_harness.py",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/scripts/serve_effect_harness.py",
+    "target": "skill-source/epk-effect-test-harness/scripts/serve_effect_harness.py",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/scripts/serve_effect_harness.py",
+    "target": ".agents/skills/epk-effect-test-harness/scripts/serve_effect_harness.py",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/scripts/test_workflow.py",
+    "target": "skill-source/epk-effect-test-harness/scripts/test_workflow.py",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/scripts/test_workflow.py",
+    "target": ".agents/skills/epk-effect-test-harness/scripts/test_workflow.py",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/scripts/validate_effect_harness.py",
+    "target": "skill-source/epk-effect-test-harness/scripts/validate_effect_harness.py",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/epk-effect-test-harness/scripts/validate_effect_harness.py",
+    "target": ".agents/skills/epk-effect-test-harness/scripts/validate_effect_harness.py",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/evidence-gated-music-campaign/SKILL.md",
+    "target": "skill-source/evidence-gated-music-campaign/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/evidence-gated-music-campaign/SKILL.md",
+    "target": ".agents/skills/evidence-gated-music-campaign/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/evolink-media-generation/SKILL.md",
+    "target": "skill-source/evolink-media-generation/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/evolink-media-generation/SKILL.md",
+    "target": ".agents/skills/evolink-media-generation/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/evolink-media-generation/references/api.md",
+    "target": "skill-source/evolink-media-generation/references/api.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/evolink-media-generation/references/api.md",
+    "target": ".agents/skills/evolink-media-generation/references/api.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/evolink-media-generation/scripts/evolink_media.py",
+    "target": "skill-source/evolink-media-generation/scripts/evolink_media.py",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/evolink-media-generation/scripts/evolink_media.py",
+    "target": ".agents/skills/evolink-media-generation/scripts/evolink_media.py",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/find-loopable-song-sections/SKILL.md",
+    "target": "skill-source/find-loopable-song-sections/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/find-loopable-song-sections/SKILL.md",
+    "target": ".agents/skills/find-loopable-song-sections/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/find-loopable-song-sections/references/evidence-and-scoring.md",
+    "target": "skill-source/find-loopable-song-sections/references/evidence-and-scoring.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/find-loopable-song-sections/references/evidence-and-scoring.md",
+    "target": ".agents/skills/find-loopable-song-sections/references/evidence-and-scoring.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/generate-body-fragment-sprites/SKILL.md",
+    "target": "skill-source/generate-body-fragment-sprites/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/generate-body-fragment-sprites/SKILL.md",
+    "target": ".agents/skills/generate-body-fragment-sprites/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/generate-body-fragment-sprites/agents/openai.yaml",
+    "target": "skill-source/generate-body-fragment-sprites/agents/openai.yaml",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/generate-body-fragment-sprites/agents/openai.yaml",
+    "target": ".agents/skills/generate-body-fragment-sprites/agents/openai.yaml",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/generate-body-fragment-sprites/scripts/check_parts.py",
+    "target": "skill-source/generate-body-fragment-sprites/scripts/check_parts.py",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/generate-body-fragment-sprites/scripts/check_parts.py",
+    "target": ".agents/skills/generate-body-fragment-sprites/scripts/check_parts.py",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/outreach-venue-memory-audit/SKILL.md",
+    "target": "skill-source/outreach-venue-memory-audit/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/outreach-venue-memory-audit/SKILL.md",
+    "target": ".agents/skills/outreach-venue-memory-audit/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/prismmoves/SKILL.md",
+    "target": "skill-source/prismmoves/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/prismmoves/SKILL.md",
+    "target": ".agents/skills/prismmoves/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/prismmoves/assets/visual-profile-example.png",
+    "target": "skill-source/prismmoves/assets/visual-profile-example.png",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/prismmoves/assets/visual-profile-example.png",
+    "target": ".agents/skills/prismmoves/assets/visual-profile-example.png",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/project-blog-writer/SKILL.md",
+    "target": "skill-source/project-blog-writer/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/project-blog-writer/SKILL.md",
+    "target": ".agents/skills/project-blog-writer/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/recurring-release-review/SKILL.md",
+    "target": "skill-source/recurring-release-review/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/recurring-release-review/SKILL.md",
+    "target": ".agents/skills/recurring-release-review/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/render-bpm-cue-videos/SKILL.md",
+    "target": "skill-source/render-bpm-cue-videos/SKILL.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/render-bpm-cue-videos/SKILL.md"
+  },
+  {
+    "source": "skills/render-bpm-cue-videos/SKILL.md",
+    "target": ".agents/skills/render-bpm-cue-videos/SKILL.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/render-bpm-cue-videos/SKILL.md"
+  },
+  {
+    "source": "skills/research-keyword-database/SKILL.md",
+    "target": "skill-source/research-keyword-database/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/research-keyword-database/SKILL.md",
+    "target": ".agents/skills/research-keyword-database/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/review-lyric-timing/SKILL.md",
+    "target": "skill-source/review-lyric-timing/SKILL.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/review-lyric-timing/SKILL.md"
+  },
+  {
+    "source": "skills/review-lyric-timing/SKILL.md",
+    "target": ".agents/skills/review-lyric-timing/SKILL.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/review-lyric-timing/SKILL.md"
+  },
+  {
+    "source": "skills/revise-rendered-music-video/SKILL.md",
+    "target": "skill-source/revise-rendered-music-video/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/revise-rendered-music-video/SKILL.md",
+    "target": ".agents/skills/revise-rendered-music-video/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/social-video-scheduling/SKILL.md",
+    "target": "skill-source/social-video-scheduling/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/social-video-scheduling/SKILL.md",
+    "target": ".agents/skills/social-video-scheduling/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/spotify-for-artists-daily-report/SKILL.md",
+    "target": "skill-source/spotify-for-artists-daily-report/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/spotify-for-artists-daily-report/SKILL.md",
+    "target": ".agents/skills/spotify-for-artists-daily-report/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/sprite-cycle-generation/SKILL.md",
+    "target": "skill-source/sprite-cycle-generation/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/sprite-cycle-generation/SKILL.md",
+    "target": ".agents/skills/sprite-cycle-generation/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/SKILL.md",
+    "target": "skill-source/storyboard-lyric-videos/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/SKILL.md",
+    "target": ".agents/skills/storyboard-lyric-videos/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/agents/openai.yaml",
+    "target": "skill-source/storyboard-lyric-videos/agents/openai.yaml",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/agents/openai.yaml",
+    "target": ".agents/skills/storyboard-lyric-videos/agents/openai.yaml",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/assets/asset-prompt-template.md",
+    "target": "skill-source/storyboard-lyric-videos/assets/asset-prompt-template.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/assets/asset-prompt-template.md",
+    "target": ".agents/skills/storyboard-lyric-videos/assets/asset-prompt-template.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/assets/creative-mechanisms.svg",
+    "target": "skill-source/storyboard-lyric-videos/assets/creative-mechanisms.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/assets/creative-mechanisms.svg",
+    "target": ".agents/skills/storyboard-lyric-videos/assets/creative-mechanisms.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/assets/storyboard-template.md",
+    "target": "skill-source/storyboard-lyric-videos/assets/storyboard-template.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/assets/storyboard-template.md",
+    "target": ".agents/skills/storyboard-lyric-videos/assets/storyboard-template.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/assets/tool-capability-plan.svg",
+    "target": "skill-source/storyboard-lyric-videos/assets/tool-capability-plan.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/assets/tool-capability-plan.svg",
+    "target": ".agents/skills/storyboard-lyric-videos/assets/tool-capability-plan.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/assets/treatment-comparison.svg",
+    "target": "skill-source/storyboard-lyric-videos/assets/treatment-comparison.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/assets/treatment-comparison.svg",
+    "target": ".agents/skills/storyboard-lyric-videos/assets/treatment-comparison.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/references/asset-preparation.md",
+    "target": "skill-source/storyboard-lyric-videos/references/asset-preparation.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/references/asset-preparation.md",
+    "target": ".agents/skills/storyboard-lyric-videos/references/asset-preparation.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/references/creative-direction-and-ideas.md",
+    "target": "skill-source/storyboard-lyric-videos/references/creative-direction-and-ideas.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/references/creative-direction-and-ideas.md",
+    "target": ".agents/skills/storyboard-lyric-videos/references/creative-direction-and-ideas.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/references/evidence-and-learning.md",
+    "target": "skill-source/storyboard-lyric-videos/references/evidence-and-learning.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/references/evidence-and-learning.md",
+    "target": ".agents/skills/storyboard-lyric-videos/references/evidence-and-learning.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/references/motion-cue-planning.md",
+    "target": "skill-source/storyboard-lyric-videos/references/motion-cue-planning.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/references/motion-cue-planning.md",
+    "target": ".agents/skills/storyboard-lyric-videos/references/motion-cue-planning.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/references/tool-capability-planning.md",
+    "target": "skill-source/storyboard-lyric-videos/references/tool-capability-planning.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/storyboard-lyric-videos/references/tool-capability-planning.md",
+    "target": ".agents/skills/storyboard-lyric-videos/references/tool-capability-planning.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/suno-stem-extraction/SKILL.md",
+    "target": "skill-source/suno-stem-extraction/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/suno-stem-extraction/SKILL.md",
+    "target": ".agents/skills/suno-stem-extraction/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/use-and-improve-stemlab/SKILL.md",
+    "target": "skill-source/use-and-improve-stemlab/SKILL.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/use-and-improve-stemlab/SKILL.md"
+  },
+  {
+    "source": "skills/use-and-improve-stemlab/SKILL.md",
+    "target": ".agents/skills/use-and-improve-stemlab/SKILL.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/use-and-improve-stemlab/SKILL.md"
+  },
+  {
+    "source": "skills/verify-rendered-music-video/SKILL.md",
+    "target": "skill-source/verify-rendered-music-video/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/verify-rendered-music-video/SKILL.md",
+    "target": ".agents/skills/verify-rendered-music-video/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/wordpress-epk-publisher/SKILL.md",
+    "target": "skill-source/wordpress-epk-publisher/SKILL.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/wordpress-epk-publisher/SKILL.md"
+  },
+  {
+    "source": "skills/wordpress-epk-publisher/SKILL.md",
+    "target": ".agents/skills/wordpress-epk-publisher/SKILL.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/skills/wordpress-epk-publisher/SKILL.md"
+  },
+  {
+    "source": "tools/stemlab_line_review.py",
+    "target": "Tools/stemlab_line_review.py",
+    "mode": "copy"
+  },
+  {
+    "source": "tools/tero_lrc.py",
+    "target": "Tools/tero_lrc.py",
+    "mode": "copy"
+  },
+  {
+    "source": "tools/test_tero_lrc.py",
+    "target": "Tools/test_tero_lrc.py",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/SHORT-FORM-VIDEO-WORKFLOW.md",
+    "target": "Workflows/SHORT-FORM-VIDEO-WORKFLOW.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/VERIFIED-COVERAGE-EPK-ARCHIVE.md",
+    "target": "Workflows/VERIFIED-COVERAGE-EPK-ARCHIVE.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/animated-storyboards.md",
+    "target": "Workflows/animated-storyboards.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/animated-storyboards.md"
+  },
+  {
+    "source": "workflows/audio-inventory-verification.md",
+    "target": "Workflows/audio-inventory-verification.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/automatic-publicity-publication.md",
+    "target": "Workflows/automatic-publicity-publication.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/blog-post-source-verification.md",
+    "target": "Workflows/blog-post-source-verification.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/blogworthiness-completion.md",
+    "target": "Workflows/blogworthiness-completion.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/body-fragment-sprites.md",
+    "target": "Workflows/body-fragment-sprites.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/browser-extension-github-distribution.md",
+    "target": "Workflows/browser-extension-github-distribution.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/browser-tab-hygiene.md",
+    "target": "Workflows/browser-tab-hygiene.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/campaign-browser-access.md",
+    "target": "Workflows/campaign-browser-access.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/campaign-completion-dependencies.md",
+    "target": "Workflows/campaign-completion-dependencies.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/campaign-current-reference-reconciliation.md",
+    "target": "Workflows/campaign-current-reference-reconciliation.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/campaign-media-epk-sync.md",
+    "target": "Workflows/campaign-media-epk-sync.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/campaign-metadata-refresh.md",
+    "target": "Workflows/campaign-metadata-refresh.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/campaign-patch-save-recovery.md",
+    "target": "Workflows/campaign-patch-save-recovery.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/campaign-safe-editor-recovery.md",
+    "target": "Workflows/campaign-safe-editor-recovery.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/campaign-same-date-completion.md",
+    "target": "Workflows/campaign-same-date-completion.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/campaign-traffic-improvement.md",
+    "target": "Workflows/campaign-traffic-improvement.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/canonical-song-metadata-wordpress-sync.md",
+    "target": "Workflows/canonical-song-metadata-wordpress-sync.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/codex-browser-runtime-recovery.md",
+    "target": "Workflows/codex-browser-runtime-recovery.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/codex-browser-runtime-recovery.md"
+  },
+  {
+    "source": "workflows/codex-external-browser-routing.md",
+    "target": "Workflows/codex-external-browser-routing.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/codex-resource-pressure-diagnostics.md",
+    "target": "Workflows/codex-resource-pressure-diagnostics.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/codex-storage-on-z-recovery.md",
+    "target": "Workflows/codex-storage-on-z-recovery.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/codex-windows-patch-write-recovery.md",
+    "target": "Workflows/codex-windows-patch-write-recovery.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/codex-windows-sandbox-recovery.md",
+    "target": "Workflows/codex-windows-sandbox-recovery.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/cyclic-event-keyword-planning.md",
+    "target": "Workflows/cyclic-event-keyword-planning.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/danceflow-ecosystem.md",
+    "target": "Workflows/danceflow-ecosystem.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/danceflow-runtime-versions.md",
+    "target": "Workflows/danceflow-runtime-versions.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/danceflow-tool-branding.md",
+    "target": "Workflows/danceflow-tool-branding.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/danceflow-unity.md",
+    "target": "Workflows/danceflow/capabilities/danceflow-unity.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/danceflow-unity.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/dancemoves.md",
+    "target": "Workflows/danceflow/capabilities/dancemoves.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/dancemoves.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/dancerudiments.md",
+    "target": "Workflows/danceflow/capabilities/dancerudiments.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/dancerudiments.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/dancevault.md",
+    "target": "Workflows/danceflow/capabilities/dancevault.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/dancevault.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/epk-social-metadata.md",
+    "target": "Workflows/danceflow/capabilities/epk-social-metadata.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/epk-social-metadata.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/framerudiments.md",
+    "target": "Workflows/danceflow/capabilities/framerudiments.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/framerudiments.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/index.md",
+    "target": "Workflows/danceflow/capabilities/index.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/index.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/keywordmoves.md",
+    "target": "Workflows/danceflow/capabilities/keywordmoves.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/keywordmoves.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/likenessforge.md",
+    "target": "Workflows/danceflow/capabilities/likenessforge.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/likenessforge.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/mediaslide.md",
+    "target": "Workflows/danceflow/capabilities/mediaslide.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/mediaslide.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/pixelcue.md",
+    "target": "Workflows/danceflow/capabilities/pixelcue.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/pixelcue.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/potbot.md",
+    "target": "Workflows/danceflow/capabilities/potbot.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/potbot.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/prismmoves.md",
+    "target": "Workflows/danceflow/capabilities/prismmoves.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/prismmoves.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/rastermoves.md",
+    "target": "Workflows/danceflow/capabilities/rastermoves.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/rastermoves.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/react-timeline-sequence.md",
+    "target": "Workflows/danceflow/capabilities/react-timeline-sequence.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/react-timeline-sequence.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/stemlab.md",
+    "target": "Workflows/danceflow/capabilities/stemlab.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/stemlab.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/thumbmoves.md",
+    "target": "Workflows/danceflow/capabilities/thumbmoves.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/thumbmoves.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/toolkit.md",
+    "target": "Workflows/danceflow/capabilities/toolkit.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/toolkit.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/workflowmoves.md",
+    "target": "Workflows/danceflow/capabilities/workflowmoves.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/workflowmoves.md"
+  },
+  {
+    "source": "workflows/danceflow/media/potbot-unity-handoffs.svg",
+    "target": "Workflows/danceflow/media/potbot-unity-handoffs.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/danceflow/releases.json",
+    "target": "Workflows/danceflow/releases.json",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/danceflow/workflows/framerudiments-complete.md",
+    "target": "Workflows/danceflow/workflows/framerudiments-complete.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/workflows/framerudiments-complete.md"
+  },
+  {
+    "source": "workflows/danceflow/workflows/potbot-unity.md",
+    "target": "Workflows/danceflow/workflows/potbot-unity.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/danceflow/workflows/release-preflight.md",
+    "target": "Workflows/danceflow/workflows/release-preflight.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/workflows/release-preflight.md"
+  },
+  {
+    "source": "workflows/dancemoves-audio-recording-playback.md",
+    "target": "Workflows/dancemoves-audio-recording-playback.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/dancemoves-lyric-visualisers.md",
+    "target": "Workflows/dancemoves-lyric-visualisers.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/direct-social-scheduling.md",
+    "target": "Workflows/direct-social-scheduling.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/direct-social-scheduling.md"
+  },
+  {
+    "source": "workflows/discussion-action-scope.md",
+    "target": "Workflows/discussion-action-scope.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/distrokid-plain-lyrics-coverage.md",
+    "target": "Workflows/distrokid-plain-lyrics-coverage.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/duplicate-send-gate.md",
+    "target": "Workflows/duplicate-send-gate.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/ecosystem-tool-workflows.md",
+    "target": "Workflows/ecosystem-tool-workflows.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/ecosystem-tool-workflows.md"
+  },
+  {
+    "source": "workflows/epk-canonical-sprite-assets.md",
+    "target": "Workflows/epk-canonical-sprite-assets.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/epk-dancemoves-capability-audit.md",
+    "target": "Workflows/epk-dancemoves-capability-audit.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/epk-evidence-gate.md",
+    "target": "Workflows/epk-evidence-gate.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/epk-keyword-metadata.md",
+    "target": "Workflows/epk-keyword-metadata.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/epk-mobile-motion.md",
+    "target": "Workflows/epk-mobile-motion.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/epk-pointer-regression.md",
+    "target": "Workflows/epk-pointer-regression.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/epk-responsive-layout-qa.md",
+    "target": "Workflows/epk-responsive-layout-qa.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/epk-timing-authority-audit.md",
+    "target": "Workflows/epk-timing-authority-audit.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/epk-video-metadata.md",
+    "target": "Workflows/epk-video-metadata.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/epk-video-surface-playback.md",
+    "target": "Workflows/epk-video-surface-playback.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/epk-video-surface.md",
+    "target": "Workflows/epk-video-surface.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/framerudiments-preset-profiling.md",
+    "target": "Workflows/framerudiments-preset-profiling.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/framerudiments-production-handoffs.md",
+    "target": "Workflows/framerudiments-production-handoffs.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/framerudiments-production-handoffs.md"
+  },
+  {
+    "source": "workflows/framerudiments-rendering-features.md",
+    "target": "Workflows/framerudiments-rendering-features.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/framerudiments-rendering-features.md"
+  },
+  {
+    "source": "workflows/framerudiments-rendering.md",
+    "target": "Workflows/framerudiments-rendering.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/framerudiments-rendering.md"
+  },
+  {
+    "source": "workflows/generated-lyric-containers.md",
+    "target": "Workflows/generated-lyric-containers.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/github-cli-auth-and-network-recovery.md",
+    "target": "Workflows/github-cli-auth-and-network-recovery.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/google-search-console-monitor.md",
+    "target": "Workflows/google-search-console-monitor.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/hashtag-discovery-and-use.md",
+    "target": "Workflows/hashtag-discovery-and-use.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/interactive-epk-infographics.md",
+    "target": "Workflows/interactive-epk-infographics.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/keyword-demand-priorities.md",
+    "target": "Workflows/keyword-demand-priorities.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/keyword-evidence-job-maintenance.md",
+    "target": "Workflows/keyword-evidence-job-maintenance.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/keywordmoves-evidence-research.md",
+    "target": "Workflows/keywordmoves-evidence-research.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/likenessforge-image-preparation.md",
+    "target": "Workflows/likenessforge-image-preparation.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/local-epk-playback-preview-verification.md",
+    "target": "Workflows/local-epk-playback-preview-verification.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/lyric-timing-manifest.md",
+    "target": "Workflows/lyric-timing-manifest.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/lyric-timing-review.md",
+    "target": "Workflows/lyric-timing-review.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/lyric-timing-review.md"
+  },
+  {
+    "source": "workflows/lyric-video-storyboarding.md",
+    "target": "Workflows/lyric-video-storyboarding.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/blogworthiness-flow.svg",
+    "target": "Workflows/media/blogworthiness-flow.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/campaign-safe-editor-recovery.svg",
+    "target": "Workflows/media/campaign-safe-editor-recovery.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/cyclic-event-keyword-planning.svg",
+    "target": "Workflows/media/cyclic-event-keyword-planning.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/ending-frame-comparison.png",
+    "target": "Workflows/media/ending-frame-comparison.png",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/ending-frame-demo.mp4",
+    "target": "Workflows/media/ending-frame-demo.mp4",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/ending-frame-evidence.json",
+    "target": "Workflows/media/ending-frame-evidence.json",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/epk-timing-authority.svg",
+    "target": "Workflows/media/epk-timing-authority.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/epk-video-surface.svg",
+    "target": "Workflows/media/epk-video-surface.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/framerudiments-1-0-type-choreography.json",
+    "target": "Workflows/media/framerudiments-1-0-type-choreography.json",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/framerudiments-1-0-type-choreography.mp4",
+    "target": "Workflows/media/framerudiments-1-0-type-choreography.mp4",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/framerudiments-1-0-type-choreography.png",
+    "target": "Workflows/media/framerudiments-1-0-type-choreography.png",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/global-line-demo.mp4",
+    "target": "Workflows/media/global-line-demo.mp4",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/global-line-demo.png",
+    "target": "Workflows/media/global-line-demo.png",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/likenessforge-model-storage.svg",
+    "target": "Workflows/media/likenessforge-model-storage.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/lyric-container-layers.svg",
+    "target": "Workflows/media/lyric-container-layers.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/potbot-unity-handoffs.svg",
+    "target": "Workflows/media/potbot-unity-handoffs.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/prismmoves-visual-profile-example.png",
+    "target": "Workflows/media/prismmoves-visual-profile-example.png",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/recurring-campaign-queue.svg",
+    "target": "Workflows/media/recurring-campaign-queue.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/render-motion-comparison.json",
+    "target": "Workflows/media/render-motion-comparison.json",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/render-motion-comparison.mp4",
+    "target": "Workflows/media/render-motion-comparison.mp4",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/render-motion-comparison.png",
+    "target": "Workflows/media/render-motion-comparison.png",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/rendered-video-verification.svg",
+    "target": "Workflows/media/rendered-video-verification.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/rig-recording-rhythm-and-loops.svg",
+    "target": "Workflows/media/rig-recording-rhythm-and-loops.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/rigged-sprites.mp4",
+    "target": "Workflows/media/rigged-sprites.mp4",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/rigged-sprites.png",
+    "target": "Workflows/media/rigged-sprites.png",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/shorts-learning-loop.svg",
+    "target": "Workflows/media/shorts-learning-loop.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/shorts-tiktok-reels-planning-overlay.svg",
+    "target": "Workflows/media/shorts-tiktok-reels-planning-overlay.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/skill-workflow-discovery.svg",
+    "target": "Workflows/media/skill-workflow-discovery.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/stemlab-lyric-fusion.svg",
+    "target": "Workflows/media/stemlab-lyric-fusion.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/stemlab-model-comparison.svg",
+    "target": "Workflows/media/stemlab-model-comparison.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/storyboard-treatment-comparison.svg",
+    "target": "Workflows/media/storyboard-treatment-comparison.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/subpixel-meteor.mp4",
+    "target": "Workflows/media/subpixel-meteor.mp4",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/subpixel-meteor.png",
+    "target": "Workflows/media/subpixel-meteor.png",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/subpixel-rain-qualification.json",
+    "target": "Workflows/media/subpixel-rain-qualification.json",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/tool-learning-contract.svg",
+    "target": "Workflows/media/tool-learning-contract.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/video-4k60-pipeline.svg",
+    "target": "Workflows/media/video-4k60-pipeline.svg",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/video-revision-comparison.png",
+    "target": "Workflows/media/video-revision-comparison.png",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/media/video-revision-demo.mp4",
+    "target": "Workflows/media/video-revision-demo.mp4",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/music-platform-monitoring-command-recovery.md",
+    "target": "Workflows/music-platform-monitoring-command-recovery.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/offline-native-dancerudiments-sprites.md",
+    "target": "Workflows/offline-native-dancerudiments-sprites.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/outreach-email-reply-audit.md",
+    "target": "Workflows/outreach-email-reply-audit.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/outreach-research-and-pitch-coverage.md",
+    "target": "Workflows/outreach-research-and-pitch-coverage.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/platform-media-layout.md",
+    "target": "Workflows/platform-media-layout.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/platform-media-safe-regions.md",
+    "target": "Workflows/platform-media-safe-regions.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/potbot-unity-integration.md",
+    "target": "Workflows/potbot-unity-integration.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/pre-release-outreach-pitchbook.md",
+    "target": "Workflows/pre-release-outreach-pitchbook.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/prepare-video-4k60.md",
+    "target": "Workflows/prepare-video-4k60.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/prismmoves-visual-analysis.md",
+    "target": "Workflows/prismmoves-visual-analysis.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/project-wide-overdue-action-reconciliation.md",
+    "target": "Workflows/project-wide-overdue-action-reconciliation.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/protest-shorts-rendering-and-qa.md",
+    "target": "Workflows/protest-shorts-rendering-and-qa.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/recurring-campaign-queue.md",
+    "target": "Workflows/recurring-campaign-queue.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/release-marketing-plan-source-reconciliation.md",
+    "target": "Workflows/release-marketing-plan-source-reconciliation.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/release-video-social-scheduling.md",
+    "target": "Workflows/release-video-social-scheduling.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/render-motion-diagnosis.md",
+    "target": "Workflows/render-motion-diagnosis.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/rendered-video-revision.md",
+    "target": "Workflows/rendered-video-revision.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/rendered-video-verification.md",
+    "target": "Workflows/rendered-video-verification.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/rig-recording-rhythm-and-loops.md",
+    "target": "Workflows/rig-recording-rhythm-and-loops.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/scheduled-danceflow-tool-use.md",
+    "target": "Workflows/scheduled-danceflow-tool-use.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/scheduled-danceflow-tool-use.md"
+  },
+  {
+    "source": "workflows/shared-site-template-effects.md",
+    "target": "Workflows/shared-site-template-effects.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/shorts-performance-learning.md",
+    "target": "Workflows/shorts-performance-learning.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/skill-workflow-discovery.md",
+    "target": "Workflows/skill-workflow-discovery.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/spotify-for-artists-upcoming-audit.md",
+    "target": "Workflows/spotify-for-artists-upcoming-audit.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/spotify-upcoming-canvas.md",
+    "target": "Workflows/spotify-upcoming-canvas.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/stemlab-audio-motion-recordings.md",
+    "target": "Workflows/stemlab-audio-motion-recordings.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/stemlab-beat-offsets-and-epk-sync.md",
+    "target": "Workflows/stemlab-beat-offsets-and-epk-sync.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/stemlab-fourier-frequency-bands.md",
+    "target": "Workflows/stemlab-fourier-frequency-bands.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/stemlab-future-release-timing.md",
+    "target": "Workflows/stemlab-future-release-timing.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/stemlab-loop-audition-packaging.md",
+    "target": "Workflows/stemlab-loop-audition-packaging.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/stemlab-lyric-fusion.md",
+    "target": "Workflows/stemlab-lyric-fusion.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/stemlab-lyric-timing-audition.md",
+    "target": "Workflows/stemlab-lyric-timing-audition.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/stemlab-optional-model-comparison.md",
+    "target": "Workflows/stemlab-optional-model-comparison.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/stemlab-phrase-and-clip-evidence.md",
+    "target": "Workflows/stemlab-phrase-and-clip-evidence.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/stemlab-project-runtime.md",
+    "target": "Workflows/stemlab-project-runtime.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/stemlab-radio-edit-workflow.md",
+    "target": "Workflows/stemlab-radio-edit-workflow.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/stemlab-restricted-temporary-directory-recovery.md",
+    "target": "Workflows/stemlab-restricted-temporary-directory-recovery.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/stemlab-rudiment-motion-selection.md",
+    "target": "Workflows/stemlab-rudiment-motion-selection.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/subpixel-motion.md",
+    "target": "Workflows/subpixel-motion.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/tiktok-studio-native-analysis.md",
+    "target": "Workflows/tiktok-studio-native-analysis.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/tool-development-lessons.md",
+    "target": "Workflows/tool-development-lessons.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/verified-song-publicity.md",
+    "target": "Workflows/verified-song-publicity.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/weekly-release-and-epk-sync.md",
+    "target": "Workflows/weekly-release-and-epk-sync.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/wordpress-blog-readback-and-pagination.md",
+    "target": "Workflows/wordpress-blog-readback-and-pagination.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/wordpress-blog-rest-api.md",
+    "target": "Workflows/wordpress-blog-rest-api.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/wordpress-epk-copy-staging.md",
+    "target": "Workflows/wordpress-epk-copy-staging.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/wordpress-epk-mp3-downloads.md",
+    "target": "Workflows/wordpress-epk-mp3-downloads.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/wordpress-epk-repeated-svg-gutters.md",
+    "target": "Workflows/wordpress-epk-repeated-svg-gutters.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/wordpress-epk-rest-api.md",
+    "target": "Workflows/wordpress-epk-rest-api.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/wordpress-epk-rest-api.md"
+  },
+  {
+    "source": "workflows/wordpress-epk-rest-publishing.md",
+    "target": "Workflows/wordpress-epk-rest-publishing.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/wordpress-inline-script-safety.md",
+    "target": "Workflows/wordpress-inline-script-safety.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/wordpress-project-page-workflow.md",
+    "target": "Workflows/wordpress-project-page-workflow.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/youtube-listening-route-completion.md",
+    "target": "Workflows/youtube-listening-route-completion.md",
+    "mode": "copy"
+  }
+]

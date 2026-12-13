@@ -23,31 +23,44 @@
   {
     "source": "workflows/danceflow/capabilities/danceflow-unity.md",
     "target": "Workflows/DanceFlow/capabilities/danceflow-unity.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/danceflow-unity.md"
   },
   {
     "source": "workflows/danceflow/capabilities/dancemoves.md",
     "target": "Workflows/DanceFlow/capabilities/dancemoves.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/dancemoves.md"
+    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/dancemoves.md",
+    "previous_sources": [
+      "previous/0.1.88/workflows/danceflow/capabilities/dancemoves.md"
+    ]
   },
   {
     "source": "workflows/danceflow/capabilities/dancerudiments.md",
     "target": "Workflows/DanceFlow/capabilities/dancerudiments.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/dancerudiments.md"
+    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/dancerudiments.md",
+    "previous_sources": [
+      "previous/0.1.88/workflows/danceflow/capabilities/dancerudiments.md"
+    ]
   },
   {
     "source": "workflows/danceflow/capabilities/dancevault.md",
     "target": "Workflows/DanceFlow/capabilities/dancevault.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/dancevault.md"
+    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/dancevault.md",
+    "previous_sources": [
+      "previous/0.1.88/workflows/danceflow/capabilities/dancevault.md"
+    ]
   },
   {
     "source": "workflows/danceflow/capabilities/epk-social-metadata.md",
     "target": "Workflows/DanceFlow/capabilities/epk-social-metadata.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/epk-social-metadata.md"
+    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/epk-social-metadata.md",
+    "previous_sources": [
+      "previous/0.1.88/workflows/danceflow/capabilities/epk-social-metadata.md"
+    ]
   },
   {
     "source": "workflows/danceflow/capabilities/framerudiments.md",
@@ -56,49 +69,69 @@
     "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/framerudiments.md",
     "previous_sources": [
       "previous/0.1.64/framerudiments-capabilities.md",
-      "previous/0.1.78/workflows/danceflow/capabilities/framerudiments.md"
+      "previous/0.1.78/workflows/danceflow/capabilities/framerudiments.md",
+      "previous/0.1.88/workflows/danceflow/capabilities/framerudiments.md"
     ]
   },
   {
     "source": "workflows/danceflow/capabilities/index.md",
     "target": "Workflows/DanceFlow/capabilities/index.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/index.md"
+    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/index.md",
+    "previous_sources": [
+      "previous/0.1.88/workflows/danceflow/capabilities/index.md"
+    ]
   },
   {
     "source": "workflows/danceflow/capabilities/keywordmoves.md",
     "target": "Workflows/DanceFlow/capabilities/keywordmoves.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/keywordmoves.md"
+    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/keywordmoves.md",
+    "previous_sources": [
+      "previous/0.1.88/workflows/danceflow/capabilities/keywordmoves.md"
+    ]
   },
   {
     "source": "workflows/danceflow/capabilities/likenessforge.md",
     "target": "Workflows/DanceFlow/capabilities/likenessforge.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/likenessforge.md"
+    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/likenessforge.md",
+    "previous_sources": [
+      "previous/0.1.88/workflows/danceflow/capabilities/likenessforge.md"
+    ]
   },
   {
     "source": "workflows/danceflow/capabilities/mediaslide.md",
     "target": "Workflows/DanceFlow/capabilities/mediaslide.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/mediaslide.md"
+    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/mediaslide.md",
+    "previous_sources": [
+      "previous/0.1.88/workflows/danceflow/capabilities/mediaslide.md"
+    ]
   },
   {
     "source": "workflows/danceflow/capabilities/pixelcue.md",
     "target": "Workflows/DanceFlow/capabilities/pixelcue.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/pixelcue.md"
+    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/pixelcue.md",
+    "previous_sources": [
+      "previous/0.1.88/workflows/danceflow/capabilities/pixelcue.md"
+    ]
   },
   {
     "source": "workflows/danceflow/capabilities/potbot.md",
     "target": "Workflows/DanceFlow/capabilities/potbot.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/potbot.md"
   },
   {
     "source": "workflows/danceflow/capabilities/prismmoves.md",
     "target": "Workflows/DanceFlow/capabilities/prismmoves.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/prismmoves.md"
+    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/prismmoves.md",
+    "previous_sources": [
+      "previous/0.1.88/workflows/danceflow/capabilities/prismmoves.md"
+    ]
   },
   {
     "source": "workflows/danceflow/capabilities/rastermoves.md",
@@ -106,14 +139,18 @@
     "mode": "copy",
     "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/rastermoves.md",
     "previous_sources": [
-      "previous/0.1.81/workflows/danceflow/capabilities/rastermoves.md"
+      "previous/0.1.81/workflows/danceflow/capabilities/rastermoves.md",
+      "previous/0.1.88/workflows/danceflow/capabilities/rastermoves.md"
     ]
   },
   {
     "source": "workflows/danceflow/capabilities/react-timeline-sequence.md",
     "target": "Workflows/DanceFlow/capabilities/react-timeline-sequence.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/react-timeline-sequence.md"
+    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/react-timeline-sequence.md",
+    "previous_sources": [
+      "previous/0.1.88/workflows/danceflow/capabilities/react-timeline-sequence.md"
+    ]
   },
   {
     "source": "workflows/danceflow/capabilities/stemlab.md",
@@ -121,26 +158,36 @@
     "mode": "copy",
     "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/stemlab.md",
     "previous_sources": [
-      "previous/0.1.65/stemlab-capability.md"
+      "previous/0.1.65/stemlab-capability.md",
+      "previous/0.1.88/workflows/danceflow/capabilities/stemlab.md"
     ]
   },
   {
     "source": "workflows/danceflow/capabilities/thumbmoves.md",
     "target": "Workflows/DanceFlow/capabilities/thumbmoves.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/thumbmoves.md"
+    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/thumbmoves.md",
+    "previous_sources": [
+      "previous/0.1.88/workflows/danceflow/capabilities/thumbmoves.md"
+    ]
   },
   {
     "source": "workflows/danceflow/capabilities/toolkit.md",
     "target": "Workflows/DanceFlow/capabilities/toolkit.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/toolkit.md"
+    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/toolkit.md",
+    "previous_sources": [
+      "previous/0.1.88/workflows/danceflow/capabilities/toolkit.md"
+    ]
   },
   {
     "source": "workflows/danceflow/capabilities/workflowmoves.md",
     "target": "Workflows/DanceFlow/capabilities/workflowmoves.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/workflowmoves.md"
+    "previous_source": "previous/0.1.39/workflows/danceflow/capabilities/workflowmoves.md",
+    "previous_sources": [
+      "previous/0.1.88/workflows/danceflow/capabilities/workflowmoves.md"
+    ]
   },
   {
     "source": "workflows/danceflow/workflows/potbot-unity.md",
@@ -151,7 +198,10 @@
     "source": "workflows/danceflow/workflows/release-preflight.md",
     "target": "Workflows/DanceFlow/workflows/release-preflight.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.39/workflows/danceflow/workflows/release-preflight.md"
+    "previous_source": "previous/0.1.39/workflows/danceflow/workflows/release-preflight.md",
+    "previous_sources": [
+      "previous/0.1.88/workflows/danceflow/workflows/release-preflight.md"
+    ]
   },
   {
     "source": "workflows/danceflow/media/potbot-unity-handoffs.svg",

@@ -1,5 +1,7 @@
 # Potbot: capability and package reference
 
+For new work use [v0.5.0.dev34](https://github.com/Synsphere/Potbot/releases/tag/v0.5.0.dev34). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+
 Audited 23 October 2026: **source preview; no stable release**, exact source [`e2f7b2e423ceb7360df76b18b076de09bf39936a`](https://github.com/kieransimkin/potbot/tree/e2f7b2e423ceb7360df76b18b076de09bf39936a). This is a dated source/documentation audit, not installed-runtime or end-to-end acceptance. [Check current releases before use](../workflows/release-preflight.md).
 
 Potbot DanceFlow MCP consumption is planned; native PostgreSQL/Linux worker qualification is separate.

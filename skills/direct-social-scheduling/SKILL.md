@@ -23,3 +23,7 @@ Check the existing authorised Meta app through its supported credential store or
 8. Close every completed job-created or released borrowed tab through supported controls and confirm with a fresh inventory. Preserve unsaved or active work with a named owner and next action.
 
 Use the supported browser/connector for the workspace. This skill grants no account access, publication approval, rights clearance, spending or immediate-post authority.
+
+## Choose the Facebook Page endpoint
+
+Use the authorised Meta app and Page API by default for every Page post. Confirm the Page identity and CREATE_CONTENT permission, intended audience, approved payload and publication time. Use Page Feed for a text or link post and the matching format endpoint for media. For video, use a Page-scoped resumable upload, verify the ready unpublished video, then schedule that same ID. Read back the stored ID, Page, status and scheduled time independently. Reconcile partial uploads and pending attempts before any retry or authorised fallback.

@@ -30,7 +30,7 @@ canonical lyrics, and saved word evidence from the master or full-length
 stems verified against its clock.
 
 The My Songs launcher uses its existing Python 3.11 analysis environment and
-the verified versioned wheel under `Tools/stemlab/models/runtimes/stemlab-1.14.2`.
+the verified versioned wheel under `Tools/stemlab/models/runtimes/stemlab-1.18.1`.
 Install the matching official distribution and confirm the imported version
 before applying the launcher update. On other installations, use the
 verified `stemlab` executable in the chosen environment.
@@ -195,3 +195,17 @@ requests a clearly marked draft.
 - **The prepared clip has an unexpected first line.** Resolve the excerpt's
   start sample and active line on the source clock. Check the last event
   before the cut, including a clear, and inspect the encoded first frame.
+
+## Export line-only LRC for Tero Subtitler
+
+Use Python with StemLab 1.18.1 and soundfile. Keep the full-precision combined line and word LRC and the source-frame JSON separately. Run the following from the project root with a new output path.
+
+~~~sh
+python Tools/tero_lrc.py combined.lrc --master master.wav --output review.lrc
+~~~
+
+Tero needs exactly [mm:ss.cc] on every cue, including blank clears. Read back the export against the same recording and compare wording, order, cue count, gaps, final clear and rounding error. Round-trip the combined file through StemEdit separately and check both word and line edges.
+
+## Compare line visibility and word timing
+
+Use StemLab 1.18.1. Compare the unshifted display with a 100 ms lead and a gap-limited alternative. Run `python Tools/stemlab_line_review.py baseline.json --output limited.json` on the unshifted lyric-display report. Keep acoustic edges unchanged. Audition overlaps, missing releases, pickups and differences above 250 ms. Before highlighting words, run `stemlab lyric-word-check word-timings.json --output word-quality-review.json --frame-rate 60` and review missing or suspect words. Keep artist decisions separate from proposals. For Tero Subtitler export a separate line-only file with Tools/tero_lrc.py and check every [mm:ss.cc] cue against the master.

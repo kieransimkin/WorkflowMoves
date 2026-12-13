@@ -1,5 +1,7 @@
 # Render with FrameRudiments
 
+[Current launcher versions and verification](danceflow-runtime-versions.md)
+
 Use [FrameRudiments](https://github.com/kieransimkin/FrameRudiments) for reusable
 offline Shorts and lyric-visualiser rendering. Keep analysis in StemLab,
 movement/recording playback in DanceRudiments and live web/WordPress motion in
@@ -94,7 +96,7 @@ record source upscaling separately from native output composition.
 
 For new or materially revised offline work, review the complete current native
 effect inventory through `framerudiments effect-controls` as well as `renderers`,
-`sprites` and `visualisers`. The reviewed baseline is FrameRudiments 1.0.0;
+`sprites` and `visualisers`. The reviewed baseline is FrameRudiments 1.5.2;
 verify the actual runtime and current official release. Use
 `Workflows/framerudiments-rendering-features.md` to consider all applicable
 effects: artwork impacts/handoffs, Show Effects, Beat Prism, Relight the Set,

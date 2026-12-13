@@ -24,3 +24,7 @@ or the installed `Workflows/lyric-timing-review.md`.
    timing feeds a video. Keep technical checks and attended listening in
    the handoff. Use the existing accepted timing directly when it is already
    established for this recording.
+
+## Compare line visibility and word timing
+
+Use StemLab 1.18.1. Compare the unshifted display with a 100 ms lead and a gap-limited alternative. Run `python Tools/stemlab_line_review.py baseline.json --output limited.json` on the unshifted lyric-display report. Keep acoustic edges unchanged. Audition overlaps, missing releases, pickups and differences above 250 ms. Before highlighting words, run `stemlab lyric-word-check word-timings.json --output word-quality-review.json --frame-rate 60` and review missing or suspect words. Keep artist decisions separate from proposals. For Tero Subtitler export a separate line-only file with Tools/tero_lrc.py and check every [mm:ss.cc] cue against the master.
