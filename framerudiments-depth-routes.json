@@ -1,0 +1,7 @@
+[
+  {
+    "source": "workflows/framerudiments-depth-workflow.md",
+    "target": "Workflows/framerudiments-depth-workflow.md",
+    "mode": "copy"
+  }
+]

@@ -1,3 +1,7 @@
+# WorkflowMoves v0.1.92
+
+Use FrameRudiments 1.6.4 for new jobs. The new depth workflow covers native source tiles, branch-aware strength ramps, the default and curved 75% plateau, verified MP4 promotion and VibeFlow desktop replay. Install the additive guide with `framerudiments-depth-routes.json`.
+
 # WorkflowMoves v0.1.91
 
 Carry approved cover lettering into the storyboard, animatic and final title layer. Check the transparent extraction against the original artwork and record the readable hold. Keep sung lyrics editable.

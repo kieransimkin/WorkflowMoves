@@ -8,7 +8,7 @@
 | --- | --- |
 | **[StemLab](stemlab.md)** | [v1.18.1](https://github.com/kieransimkin/stemlab/releases/tag/v1.18.1) |
 | **[DanceRudiments](dancerudiments.md)** | [v0.4.11](https://github.com/kieransimkin/DanceRudiments/releases/tag/v0.4.11) |
-| **[FrameRudiments](framerudiments.md)** | [v1.5.2](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.5.2) |
+| **[FrameRudiments](framerudiments.md)** | [v1.6.4](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.6.4) |
 | **[DanceMoves](dancemoves.md)** | [v3.8.1](https://github.com/kieransimkin/DanceMoves/releases/tag/v3.8.1) |
 | **[KeywordMoves](keywordmoves.md)** | [v0.6.4](https://github.com/kieransimkin/keywordmoves/releases/tag/v0.6.4) |
 | **[RasterMoves](rastermoves.md)** | [v0.5.0](https://github.com/kieransimkin/RasterMoves/releases/tag/v0.5.0) |

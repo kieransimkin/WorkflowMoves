@@ -61,6 +61,8 @@ ledger and source-timed action phases. The [feature guide](workflows/framerudime
 covers the complete current effect catalogue, including impacts, show effects,
 visual performance, trusted ISF, sonic/MIDI views, sprites and particle chains.
 [Watch the actual native 60 fps title example](workflows/media/framerudiments-1-0-type-choreography.mp4).
+For new depth work, see the [FrameRudiments 1.6.4 depth and zoom workflow](workflows/framerudiments-depth-workflow.md). Install the guide with `framerudiments-depth-routes.json` after a successful `--check`.
+
 Preview `framerudiments-1-0-routes.json` with `--check`, apply the same reviewed
 manifest, then require a repeat preview to be current. Local text, frozen jobs,
 source clocks, readable lyrics and optional-engine qualifications remain guarded.
