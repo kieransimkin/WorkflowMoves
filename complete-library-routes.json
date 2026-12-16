@@ -1,5 +1,10 @@
 [
   {
+    "source": "workflows/framerudiments-depth-workflow.md",
+    "target": "Workflows/framerudiments-depth-workflow.md",
+    "mode": "copy"
+  },
+  {
     "source": "skills/animate-sprite-rig/SKILL.md",
     "target": "skill-source/animate-sprite-rig/SKILL.md",
     "mode": "copy"

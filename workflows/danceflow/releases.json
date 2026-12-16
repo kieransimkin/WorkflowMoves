@@ -14,8 +14,8 @@
   "framerudiments": {
     "name": "FrameRudiments",
     "repository": "https://github.com/kieransimkin/FrameRudiments",
-    "tag": "v1.5.2",
-    "commit": "4e53363157db0d79fe42a08823fc976027424be7"
+    "tag": "v1.6.4",
+    "commit": "685cef047d0495334b0fa23c5bb6d21266c8a771"
   },
   "dancemoves": {
     "name": "DanceMoves",

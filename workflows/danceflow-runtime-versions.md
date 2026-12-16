@@ -4,7 +4,7 @@ Use the official release and check what the selected interpreter imports. The ta
 
 | Entry point | Release | What to verify |
 | --- | --- | --- |
-| FrameRudiments.ps1 | [1.5.2](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.5.2) | Run `--version`, then `renderers`, `sprites`, `visualisers` and `effect-controls --output controls.json`. This build reports 223 renderers, 75 graph entries and 12 materials. |
+| FrameRudiments.ps1 | [1.6.4](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.6.4) | Verify the imported package, catalogue and [depth workflow](framerudiments-depth-workflow.md). |
 | StemLab.ps1 and the analysis wizard | [1.18.1](https://github.com/kieransimkin/stemlab/releases/tag/v1.18.1) | Check `danceflow-stemlab` with Python package metadata and run `wizard --help`. Preserve qualified optional workers, project model paths and manual timing decisions. |
 | RasterMoves.ps1 and the desktop starter | [0.5.0](https://github.com/kieransimkin/RasterMoves/releases/tag/v0.5.0) | Run `--version` and import `rastermoves.gui` with the same environment. |
 | PixelCue.ps1 and PrismMoves.ps1 | [PixelCue 0.10.0](https://github.com/kieransimkin/PixelCue/releases/tag/v0.10.0), PrismMoves 0.3.0 and ThumbMoves 0.1.3 | Read package metadata in the shared environment. PixelCue opens the desktop application even with `--help`. Keep model directories separate. |

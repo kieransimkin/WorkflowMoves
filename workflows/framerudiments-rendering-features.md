@@ -21,6 +21,8 @@ smaller inspection. Check the runtime actually selected before relying on the
 command. The dated 0.4.55 audit covers 223 visualisers and 72 graph entries;
 future runs should use their installed registry rather than freeze those counts.
 
+For source tiles, branch-aware strength ramps and verified desktop replay, see the [FrameRudiments depth and zoom workflow](framerudiments-depth-workflow.md).
+
 Read the [native control guide](https://github.com/kieransimkin/FrameRudiments/blob/v1.5.2/docs/effect-controls-catalogue.md)
 for existing/added numeric and validated-choice routes: ice, shatter/tear,
 bounded temporal parameters, renderer appearance, and actual Butterchurn/projectM
