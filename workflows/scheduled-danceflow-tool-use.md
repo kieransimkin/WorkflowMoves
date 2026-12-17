@@ -26,8 +26,9 @@ Shared instructions and prompt fragments make this policy available; their exist
 
 ## Choose rendering and visualisation features
 
-For new or materially revised offline renders, use
-`Workflows/framerudiments-rendering-features.md`. Match the intended image to
+For new or materially revised offline renders, use the project launcher with
+FrameRudiments 1.10.0. Check the imported version in each worker and keep frozen
+jobs on their recorded runtimes. See `Workflows/framerudiments-rendering-features.md`. Match the intended image to
 the installed native renderer, source signal, effect stage and backend.
 Consider procedural or recorded motion, calibrated spectra, sprite and 3D
 views, rich lyrics, graph transitions and warps, or sequential preset feedback

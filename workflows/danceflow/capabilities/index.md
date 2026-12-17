@@ -1,6 +1,8 @@
 # Complete DanceFlow capability references
 
-## Releases for new work, 13 December 2026
+## Releases for new work
+
+FrameRudiments was updated on 17 December 2026. Other entries retain their earlier release checks.
 
 [Machine-readable versions](../releases.json) · [Check for updates](../workflows/release-preflight.md). Keep approved jobs on their recorded versions. Potbot is a development build and Unity is a preview.
 
@@ -8,7 +10,7 @@
 | --- | --- |
 | **[StemLab](stemlab.md)** | [v1.18.1](https://github.com/kieransimkin/stemlab/releases/tag/v1.18.1) |
 | **[DanceRudiments](dancerudiments.md)** | [v0.4.11](https://github.com/kieransimkin/DanceRudiments/releases/tag/v0.4.11) |
-| **[FrameRudiments](framerudiments.md)** | [v1.6.4](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.6.4) |
+| **[FrameRudiments](framerudiments.md)** | [v1.10.0](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.10.0) |
 | **[DanceMoves](dancemoves.md)** | [v3.8.1](https://github.com/kieransimkin/DanceMoves/releases/tag/v3.8.1) |
 | **[KeywordMoves](keywordmoves.md)** | [v0.6.4](https://github.com/kieransimkin/keywordmoves/releases/tag/v0.6.4) |
 | **[RasterMoves](rastermoves.md)** | [v0.5.0](https://github.com/kieransimkin/RasterMoves/releases/tag/v0.5.0) |

@@ -7,13 +7,19 @@ offline Shorts and lyric-visualiser rendering. Keep analysis in StemLab,
 movement/recording playback in DanceRudiments and live web/WordPress motion in
 DanceMoves. Preserve a historical generator when reproducing an approved film.
 
+Start new renders with the project launcher and FrameRudiments 1.10.0.
+[Verify the interpreter](danceflow-runtime-versions.md#check-the-new-renderer)
+for direct Python and GPU jobs as well. Keep frozen and active jobs unchanged.
+
 1. Identify and hash the exact authorised programme, canonical timing, artwork
    and font. Retain privacy, source rights, BPM/phase status, source sample rate
    and start-inclusive/end-exclusive bounds. Never infer canonicity from presence.
 2. Reuse saved StemLab evidence. `stemlab.loops.v1` accepted-loop IDs can supply
    exact bounds; exploratory phrase candidates remain separate artist-reviewed
    explicit sample intervals. Pin any beat report, match report or N-D recording.
-   Choose the exact source/match/window/projection; no automatic creative approval.
+   For beat-driven edits, [bind a StemLab timeline](framerudiments-rendering-features.md#time-an-editable-transition-to-the-song)
+   to the exact source audio. Choose the source, match, window and projection
+   explicitly and keep creative approval separate.
 3. Build `framerudiments.project.v1` with release-specific appearance. Use native
    named/table/composite/matched routes or recording files; keep original source
    offsets and recording capture limits. One beat is 64 native pips or 16 ticks.
@@ -96,8 +102,7 @@ record source upscaling separately from native output composition.
 
 For new or materially revised offline work, review the complete current native
 effect inventory through `framerudiments effect-controls` as well as `renderers`,
-`sprites` and `visualisers`. The reviewed baseline is FrameRudiments 1.5.2;
-verify the actual runtime and current official release. Use
+`sprites` and `visualisers`. Use
 `Workflows/framerudiments-rendering-features.md` to consider all applicable
 effects: artwork impacts/handoffs, Show Effects, Beat Prism, Relight the Set,
 Type Choreography, Performance Score, trusted ISF generators/filters/transitions,

@@ -2,7 +2,8 @@
   {
     "source": "workflows/framerudiments-depth-workflow.md",
     "target": "Workflows/framerudiments-depth-workflow.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.92/workflows/framerudiments-depth-workflow.md"
   },
   {
     "source": "skills/animate-sprite-rig/SKILL.md",
@@ -938,7 +939,8 @@
   {
     "source": "workflows/danceflow-runtime-versions.md",
     "target": "Workflows/danceflow-runtime-versions.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.92/workflows/danceflow-runtime-versions.md"
   },
   {
     "source": "workflows/danceflow-tool-branding.md",
@@ -979,7 +981,10 @@
     "source": "workflows/danceflow/capabilities/framerudiments.md",
     "target": "Workflows/danceflow/capabilities/framerudiments.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/framerudiments.md"
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/framerudiments.md",
+    "previous_sources": [
+      "previous/0.1.92/workflows/danceflow/capabilities/framerudiments.md"
+    ]
   },
   {
     "source": "workflows/danceflow/capabilities/index.md",
@@ -987,7 +992,8 @@
     "mode": "copy",
     "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/index.md",
     "previous_sources": [
-      "previous/0.1.90/workflows/danceflow/capabilities/index.md"
+      "previous/0.1.90/workflows/danceflow/capabilities/index.md",
+      "previous/0.1.92/workflows/danceflow/capabilities/index.md"
     ]
   },
   {
@@ -1074,7 +1080,10 @@
     "source": "workflows/danceflow/releases.json",
     "target": "Workflows/danceflow/releases.json",
     "mode": "copy",
-    "previous_source": "previous/0.1.90/workflows/danceflow/releases.json"
+    "previous_source": "previous/0.1.90/workflows/danceflow/releases.json",
+    "previous_sources": [
+      "previous/0.1.92/workflows/danceflow/releases.json"
+    ]
   },
   {
     "source": "workflows/danceflow/workflows/framerudiments-complete.md",
@@ -1200,13 +1209,19 @@
     "source": "workflows/framerudiments-rendering-features.md",
     "target": "Workflows/framerudiments-rendering-features.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.88/workflows/framerudiments-rendering-features.md"
+    "previous_source": "previous/0.1.88/workflows/framerudiments-rendering-features.md",
+    "previous_sources": [
+      "previous/0.1.92/workflows/framerudiments-rendering-features.md"
+    ]
   },
   {
     "source": "workflows/framerudiments-rendering.md",
     "target": "Workflows/framerudiments-rendering.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.88/workflows/framerudiments-rendering.md"
+    "previous_source": "previous/0.1.88/workflows/framerudiments-rendering.md",
+    "previous_sources": [
+      "previous/0.1.92/workflows/framerudiments-rendering.md"
+    ]
   },
   {
     "source": "workflows/generated-lyric-containers.md",
@@ -1568,7 +1583,10 @@
     "source": "workflows/scheduled-danceflow-tool-use.md",
     "target": "Workflows/scheduled-danceflow-tool-use.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.88/workflows/scheduled-danceflow-tool-use.md"
+    "previous_source": "previous/0.1.88/workflows/scheduled-danceflow-tool-use.md",
+    "previous_sources": [
+      "previous/0.1.92/workflows/scheduled-danceflow-tool-use.md"
+    ]
   },
   {
     "source": "workflows/shared-site-template-effects.md",

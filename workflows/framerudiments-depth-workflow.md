@@ -1,12 +1,13 @@
-# FrameRudiments 1.6.4 depth and zoom workflow
+# FrameRudiments 1.10.0 depth and zoom workflow
 
-Use the published [FrameRudiments 1.6.4](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.6.4) or a verified later release for new work. Check `framerudiments --version` and the imported module location in the actual renderer or custom job environment. Keep frozen jobs on their recorded versions and settings.
+Use the published [FrameRudiments 1.10.0](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.10.0) for new work. Check `framerudiments --version` and the imported module location in the actual renderer or custom job environment. Keep frozen jobs on their recorded versions and settings.
 
 ## Choose a renderer and plan generation
 
+- To change detail without a camera move, use [AI detail (no zoom)](https://github.com/kieransimkin/FrameRudiments/blob/v1.10.0/docs/ai-redetail.md). This graph node restores the input size, framing and alpha. Compare fine texture through a pan, a hold and a cut. Add captions after the effect.
 - For a fixed move across an existing high-resolution image, use the source pyramid and sample its native tiles. View the [60 fps source-tiles comparison and still](https://kieransimkin.co.uk/2026/12/15/framerudiments-deep-zoom-source-tiles/) to see the difference between source sampling and magnification of a rendered preview.
 - When the shot needs new model-generated detail, use a registered RasterMoves stack or depth tree. Plan reusable parent images, branch points, protected scenery and camera travel together. Record model and refiner identifiers, hashes, prompts, depth seeds, atlas/world bounds and the cache location before running inference. Use the owning project's existing verified local models in offline mode for preflight. Package upgrades leave model trees and shared file links in place.
-- For deterministic imagery, select a released [procedural field or fractal](https://github.com/kieransimkin/FrameRudiments/blob/v1.6.4/docs/procedural-imagery.md) or [space flythrough](https://github.com/kieransimkin/FrameRudiments/blob/v1.6.4/docs/space-flythrough.md). Inventory the current controls and check source references before assigning a renderer.
+- For deterministic imagery, select a released [procedural field or fractal](https://github.com/kieransimkin/FrameRudiments/blob/v1.10.0/docs/procedural-imagery.md) or [space flythrough](https://github.com/kieransimkin/FrameRudiments/blob/v1.10.0/docs/space-flythrough.md). Inventory the current controls and check source references before assigning a renderer.
 
 ## Resolve the two strength ramps
 
@@ -21,13 +22,13 @@ end_zoom = plateau_target(parent_zoom=64, extra_levels=4)  # 131072×
 
 At a shared 64× parent the new branch starts at 128×, reaches peak structure at 8192× and has four further doublings through 131072×. Each doubling needs a distinct generated image. A model keyframe that changes a prompt or any other model setting restarts the ramp on the first new child. Shared parents and earlier depths retain their original settings. Seeking, reversing or repeating an identical setting leaves the ramp intact. For custom generation, resolve strengths with `DepthLineage.settings(depth)`, verify `lineage.key(depth)` before reusing a cache entry and retain seeds tied to physical depth. Record actual per-depth settings before generation.
 
-For an existing job with implicit pre-1.6.4 defaults, use the pinned version or set the previous explicit schedule before generating new images. See the [tagged migration and rendering reference](https://github.com/kieransimkin/FrameRudiments/blob/v1.6.4/docs/rastermoves-zoom.md#plan-a-plateau).
+For an existing job with implicit pre-1.6.4 defaults, use the pinned version or set the previous explicit schedule before generating new images. See the [tagged migration and rendering reference](https://github.com/kieransimkin/FrameRudiments/blob/v1.10.0/docs/rastermoves-zoom.md#plan-a-plateau).
 
 ## Check export and desktop delivery
 
 Review the committed branch boundaries and both directions of a reversal at the delivered cadence. Verify the tile feather through depth crossings, exact source clock, decoded frame count and the staged MP4 before promoting it. Save the output digest and native depth evidence.
 
-For a monitored zoom, check the bitmap subscription from the actual generation process and the asset subscription from the encoder. On a signed-in desktop, opt in to local replay if those subscriptions are unavailable. Queue only verified PNGs and the promoted MP4, then compare the archived image pixels or movie hash and retain the delivery receipt. Keep an isolated or headless render in place. See the [tagged asset IPC and desktop replay guide](https://github.com/kieransimkin/FrameRudiments/blob/v1.6.4/docs/asset-ipc.md#recover-a-missed-zoom).
+For a monitored zoom, check the bitmap subscription from the actual generation process and the asset subscription from the encoder. On a signed-in desktop, opt in to local replay if those subscriptions are unavailable. Queue only verified PNGs and the promoted MP4, then compare the archived image pixels or movie hash and retain the delivery receipt. Keep an isolated or headless render in place. See the [tagged asset IPC and desktop replay guide](https://github.com/kieransimkin/FrameRudiments/blob/v1.10.0/docs/asset-ipc.md#recover-a-missed-zoom).
 
 ## Potential problems
 
