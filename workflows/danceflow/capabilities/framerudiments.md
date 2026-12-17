@@ -1,8 +1,10 @@
 # FrameRudiments: capability and package reference
 
-For new work use [v1.6.4](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.6.4). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+For new work use [v1.10.0](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.10.0). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
 
-Current authoring baseline reviewed 13 December 2026: **1.5.2**, source
+Use the [editable effects and beat transitions](../../framerudiments-rendering-features.md#time-an-editable-transition-to-the-song) and [AI detail without zooming](https://github.com/kieransimkin/FrameRudiments/blob/v1.10.0/docs/ai-redetail.md) with the [1.10.0 source](https://github.com/kieransimkin/FrameRudiments/tree/ce7965f1cf8c90ef102cd7edd333ab14cb69d836). Keep approved jobs on their recorded runtimes.
+
+The 13 December 2026 authoring review used **1.5.2**, source
 [`4e53363157db0d79fe42a08823fc976027424be7`](https://github.com/kieransimkin/FrameRudiments/tree/4e53363157db0d79fe42a08823fc976027424be7).
 Use the [complete current effect-selection guide](../../framerudiments-rendering-features.md)
 and [playable storyboard workflow](../../animated-storyboards.md), then inspect

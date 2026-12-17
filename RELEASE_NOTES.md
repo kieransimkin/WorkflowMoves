@@ -1,3 +1,9 @@
+# WorkflowMoves v0.1.93
+
+Start new renders with FrameRudiments 1.10.0. Time editable transitions to a StemLab beat timeline, combine keyframes with motion or recorded peaks and compare motion-tracked AI detail through a cut.
+
+Preview `framerudiments-1-10-routes.json` with `--check`. Stage the runtime separately, preserve local launcher settings and keep frozen jobs on their original versions.
+
 # WorkflowMoves v0.1.92
 
 Use FrameRudiments 1.6.4 for new jobs. The new depth workflow covers native source tiles, branch-aware strength ramps, the default and curved 75% plateau, verified MP4 promotion and VibeFlow desktop replay. Install the additive guide with `framerudiments-depth-routes.json`.

@@ -2,6 +2,7 @@
   {
     "source": "workflows/danceflow-runtime-versions.md",
     "target": "Workflows/danceflow-runtime-versions.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/0.1.92/workflows/danceflow-runtime-versions.md"
   }
 ]

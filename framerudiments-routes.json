@@ -11,7 +11,8 @@
       "previous/0.1.64/framerudiments-rendering.md",
       "previous/0.1.78/workflows/framerudiments-rendering.md",
       "previous/0.1.81/workflows/framerudiments-rendering.md",
-      "previous/0.1.82/workflows/framerudiments-rendering.md"
+      "previous/0.1.82/workflows/framerudiments-rendering.md",
+      "previous/0.1.92/workflows/framerudiments-rendering.md"
     ],
     "previous_source": "previous/0.1.88/workflows/framerudiments-rendering.md"
   },
@@ -125,7 +126,8 @@
     "mode": "copy",
     "previous_source": "previous/0.1.28/tools/FrameRudiments.ps1",
     "previous_sources": [
-      "previous/0.1.88/tools/FrameRudiments.ps1"
+      "previous/0.1.88/tools/FrameRudiments.ps1",
+      "previous/0.1.92/tools/FrameRudiments.ps1"
     ]
   }
 ]

@@ -53,6 +53,14 @@ synthetic chart in the guide. Preview `stemlab-lyric-fusion-routes.json` with
 This installs guidance only; it does not download models, adopt timings or restart
 workers. Artist listening approval remains separate.
 
+## Start a new FrameRudiments render
+
+Use the project launcher with [FrameRudiments 1.10.0](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.10.0). Stage the package separately and [check the interpreter](workflows/danceflow-runtime-versions.md#check-the-new-renderer). Keep active and frozen jobs on their original runtimes.
+
+Preview `python install.py --root PROJECT --routes framerudiments-1-10-routes.json --check`. Review the starter and eight guides or metadata files, run the command without `--check` and repeat the preview. Merge customised files manually to preserve local cache, worker and model settings.
+
+[Time an editable transition to a StemLab beat map](workflows/framerudiments-rendering-features.md#time-an-editable-transition-to-the-song) or [watch the silent 60 fps effects study](https://raw.githubusercontent.com/kieransimkin/FrameRudiments/v1.10.0/docs/media/optical-library.mp4). The final two seconds show four different transitions.
+
 ## Animated storyboards and the FrameRudiments 1.0 palette
 
 The [animated-storyboard workflow](workflows/animated-storyboards.md) makes
@@ -61,7 +69,7 @@ ledger and source-timed action phases. The [feature guide](workflows/framerudime
 covers the complete current effect catalogue, including impacts, show effects,
 visual performance, trusted ISF, sonic/MIDI views, sprites and particle chains.
 [Watch the actual native 60 fps title example](workflows/media/framerudiments-1-0-type-choreography.mp4).
-For new depth work, see the [FrameRudiments 1.6.4 depth and zoom workflow](workflows/framerudiments-depth-workflow.md). Install the guide with `framerudiments-depth-routes.json` after a successful `--check`.
+For new depth work, see the [FrameRudiments 1.10.0 depth and zoom workflow](workflows/framerudiments-depth-workflow.md). Install the guide with `framerudiments-depth-routes.json` after a successful `--check`.
 
 Preview `framerudiments-1-0-routes.json` with `--check`, apply the same reviewed
 manifest, then require a repeat preview to be current. Local text, frozen jobs,
