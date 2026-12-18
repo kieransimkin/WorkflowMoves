@@ -1,0 +1,38 @@
+[
+  {
+    "source": "tools/FrameRudiments.ps1",
+    "target": "Tools/FrameRudiments.ps1",
+    "mode": "copy",
+    "previous_source": "previous/0.1.93/tools/FrameRudiments.ps1"
+  },
+  {
+    "source": "tools/RasterMoves.ps1",
+    "target": "Tools/RasterMoves.ps1",
+    "mode": "copy",
+    "previous_source": "previous/0.1.93/tools/RasterMoves.ps1"
+  },
+  {
+    "source": "workflows/danceflow-runtime-versions.md",
+    "target": "Workflows/danceflow-runtime-versions.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.93/workflows/danceflow-runtime-versions.md"
+  },
+  {
+    "source": "workflows/danceflow/releases.json",
+    "target": "Workflows/danceflow/releases.json",
+    "mode": "copy",
+    "previous_source": "previous/0.1.93/workflows/danceflow/releases.json"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/index.md",
+    "target": "Workflows/danceflow/capabilities/index.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.93/workflows/danceflow/capabilities/index.md"
+  },
+  {
+    "source": "workflows/danceflow/capabilities/rastermoves.md",
+    "target": "Workflows/danceflow/capabilities/rastermoves.md",
+    "mode": "copy",
+    "previous_source": "previous/0.1.93/workflows/danceflow/capabilities/rastermoves.md"
+  }
+]

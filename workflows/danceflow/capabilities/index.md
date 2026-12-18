@@ -13,7 +13,7 @@ FrameRudiments was updated on 17 December 2026. Other entries retain their earli
 | **[FrameRudiments](framerudiments.md)** | [v1.10.0](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.10.0) |
 | **[DanceMoves](dancemoves.md)** | [v3.8.1](https://github.com/kieransimkin/DanceMoves/releases/tag/v3.8.1) |
 | **[KeywordMoves](keywordmoves.md)** | [v0.6.4](https://github.com/kieransimkin/keywordmoves/releases/tag/v0.6.4) |
-| **[RasterMoves](rastermoves.md)** | [v0.5.0](https://github.com/kieransimkin/RasterMoves/releases/tag/v0.5.0) |
+| **[RasterMoves](rastermoves.md)** | [v0.8.0](https://github.com/kieransimkin/RasterMoves/releases/tag/v0.8.0) |
 | **[LikenessForge](likenessforge.md)** | [v0.4.6](https://github.com/kieransimkin/LikenessForge/releases/tag/v0.4.6) |
 | **[PixelCue](pixelcue.md)** | [v0.10.0](https://github.com/kieransimkin/PixelCue/releases/tag/v0.10.0) |
 | **[PrismMoves](prismmoves.md)** | [v0.3.0](https://github.com/kieransimkin/PrismMoves/releases/tag/v0.3.0) |

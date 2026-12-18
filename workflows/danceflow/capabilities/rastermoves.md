@@ -1,6 +1,6 @@
 # RasterMoves: capability and package reference
 
-For new work use [v0.5.0](https://github.com/kieransimkin/RasterMoves/releases/tag/v0.5.0). See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
+For new work use [v0.8.0](https://github.com/kieransimkin/RasterMoves/releases/tag/v0.8.0). The [runtime guide](../../danceflow-runtime-versions.md#rastermoves-080-with-framerudiments) covers the native command and the Python wheel used by FrameRudiments. See [all release versions](index.md) and verify the installed runtime. Older audits below retain their original source references.
 
 Audited 23 October 2026: **v0.3.4**, exact source [`db26fbf1211f04da5f2d4f6e0eb78387597f6149`](https://github.com/kieransimkin/RasterMoves/tree/db26fbf1211f04da5f2d4f6e0eb78387597f6149). This is a dated source/documentation audit, not installed-runtime or end-to-end acceptance. [Check current releases before use](../workflows/release-preflight.md).
 

@@ -1,3 +1,7 @@
+# WorkflowMoves v0.1.94
+
+Use the RasterMoves 0.8.0 Python wheel for new FrameRudiments jobs and the installed Windows CUDA console for standalone RasterMoves commands. Preview the focused rastermoves-0-8-routes.json before applying launcher changes. Keep existing job environments and model caches in place.
+
 # WorkflowMoves v0.1.93
 
 Start new renders with FrameRudiments 1.10.0. Time editable transitions to a StemLab beat timeline, combine keyframes with motion or recorded peaks and compare motion-tracked AI detail through a cut.

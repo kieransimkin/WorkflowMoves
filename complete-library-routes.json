@@ -940,7 +940,8 @@
     "source": "workflows/danceflow-runtime-versions.md",
     "target": "Workflows/danceflow-runtime-versions.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.92/workflows/danceflow-runtime-versions.md"
+    "previous_source": "previous/0.1.92/workflows/danceflow-runtime-versions.md",
+    "previous_sources": ["previous/0.1.93/workflows/danceflow-runtime-versions.md"]
   },
   {
     "source": "workflows/danceflow-tool-branding.md",
@@ -992,6 +993,7 @@
     "mode": "copy",
     "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/index.md",
     "previous_sources": [
+      "previous/0.1.93/workflows/danceflow/capabilities/index.md",
       "previous/0.1.90/workflows/danceflow/capabilities/index.md",
       "previous/0.1.92/workflows/danceflow/capabilities/index.md"
     ]
@@ -1036,7 +1038,8 @@
     "source": "workflows/danceflow/capabilities/rastermoves.md",
     "target": "Workflows/danceflow/capabilities/rastermoves.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/rastermoves.md"
+    "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/rastermoves.md",
+    "previous_sources": ["previous/0.1.93/workflows/danceflow/capabilities/rastermoves.md"]
   },
   {
     "source": "workflows/danceflow/capabilities/react-timeline-sequence.md",
@@ -1082,6 +1085,7 @@
     "mode": "copy",
     "previous_source": "previous/0.1.90/workflows/danceflow/releases.json",
     "previous_sources": [
+      "previous/0.1.93/workflows/danceflow/releases.json",
       "previous/0.1.92/workflows/danceflow/releases.json"
     ]
   },
