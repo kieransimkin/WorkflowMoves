@@ -16,5 +16,16 @@ if (Test-Path -LiteralPath $frameEffectConfig) {
         }
     }
 }
-& $frameRuntime -X utf8 -m framerudiments @args
-exit $LASTEXITCODE
+$frameRasterPackage = Join-Path $PSScriptRoot 'rastermoves/0.8.0/python'
+if (-not (Test-Path -LiteralPath (Join-Path $frameRasterPackage 'rastermoves-0.8.0.dist-info/METADATA') -PathType Leaf)) {
+    throw 'The RasterMoves 0.8.0 Python wheel is missing. See Workflows/danceflow-runtime-versions.md.'
+}
+$framePreviousPath = $env:PYTHONPATH
+try {
+    $env:PYTHONPATH = (@($frameRasterPackage, $framePreviousPath) | Where-Object { $_ }) -join [IO.Path]::PathSeparator
+    & $frameRuntime -P -X utf8 -m framerudiments @args
+    $frameStatus = $LASTEXITCODE
+} finally {
+    $env:PYTHONPATH = $framePreviousPath
+}
+exit $frameStatus

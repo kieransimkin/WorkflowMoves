@@ -30,6 +30,21 @@ class RuntimeRoutes(unittest.TestCase):
                 install.install(root, ROOT, manifest=manifest)
             self.assertEqual(dest.read_bytes(), b"custom worker")
 
+    def test_scoped_rastermoves_upgrade_accepts_previous_release(self):
+        manifest = "rastermoves-0-8-routes.json"
+        rows = json.loads((ROOT / manifest).read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for row in rows:
+                dest = root / row["target"]
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                dest.write_bytes((ROOT / row["previous_source"]).read_bytes())
+            preview = install.install(root, ROOT, check=True, manifest=manifest)
+            self.assertTrue(all(row["status"] == "pending" for row in preview))
+            install.install(root, ROOT, manifest=manifest)
+            self.assertTrue(all(row["status"] == "current" for row in
+                                install.install(root, ROOT, check=True, manifest=manifest)))
+
     def test_insert_upgrades_the_previous_release_once(self):
         row = next(r for r in json.loads((ROOT / "framerudiments-feature-routes.json").read_text())
                    if r["mode"] == "insert")
