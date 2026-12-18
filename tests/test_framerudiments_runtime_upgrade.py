@@ -14,6 +14,38 @@ class FrameRuntimeUpgrade(unittest.TestCase):
     def setUp(self):
         self.rows = json.loads((ROOT / MANIFEST).read_text(encoding="utf-8"))
 
+    def test_integrated_zoom_guide_preserves_prior_edits_and_launcher(self):
+        manifest = "framerudiments-depth-routes.json"
+        [guide] = json.loads((ROOT / manifest).read_text(encoding="utf-8"))
+        for other in (MANIFEST, "complete-library-routes.json"):
+            routes = json.loads((ROOT / other).read_text(encoding="utf-8"))
+            self.assertIn(guide, routes)
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            target = root / guide["target"]
+            target.parent.mkdir(parents=True)
+            launcher = root / "Tools/FrameRudiments.ps1"
+            launcher.parent.mkdir()
+            launcher.write_bytes(b"# project renderer")
+            for version in ("0.1.92", "0.1.94"):
+                prior = (ROOT / "previous" / version / guide["source"]).read_bytes()
+                target.write_bytes(prior)
+                [preview] = install.install(root, ROOT, check=True, manifest=manifest)
+                self.assertEqual(preview["status"], "pending")
+                self.assertEqual(target.read_bytes(), prior)
+                install.install(root, ROOT, manifest=manifest)
+                self.assertEqual(target.read_bytes(), (ROOT / guide["source"]).read_bytes())
+                [repeat] = install.install(root, ROOT, check=True, manifest=manifest)
+                self.assertEqual(repeat["status"], "current")
+
+            local = prior + b"\nCustom pan and crop settings\n"
+            target.write_bytes(local)
+            with self.assertRaisesRegex(ValueError, "destination differs"):
+                install.install(root, ROOT, manifest=manifest)
+            self.assertEqual(target.read_bytes(), local)
+            self.assertEqual(launcher.read_bytes(), b"# project renderer")
+
     def test_scoped_route_uses_one_version_and_matches_other_installers(self):
         release = json.loads((ROOT / "workflows/danceflow/releases.json").read_text(
             encoding="utf-8"))["framerudiments"]

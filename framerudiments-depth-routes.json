@@ -3,6 +3,9 @@
     "source": "workflows/framerudiments-depth-workflow.md",
     "target": "Workflows/framerudiments-depth-workflow.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.92/workflows/framerudiments-depth-workflow.md"
+    "previous_source": "previous/0.1.92/workflows/framerudiments-depth-workflow.md",
+    "previous_sources": [
+      "previous/0.1.94/workflows/framerudiments-depth-workflow.md"
+    ]
   }
 ]

@@ -1,3 +1,9 @@
+# WorkflowMoves v0.1.95
+
+Use integrated zoom throughout new, compatible 2× AI zooms. The [depth guide](https://github.com/kieransimkin/WorkflowMoves/blob/v0.1.95/workflows/framerudiments-depth-workflow.md) shows how to keep the same blend on the return, switch prompts while wide and select an area-based reveal explicitly. [Watch the 60 fps demonstration](https://raw.githubusercontent.com/kieransimkin/FrameRudiments/v1.14.0/docs/media/integrated-zoom.mp4).
+
+Preview `framerudiments-depth-routes.json` with `--check`. The guide can upgrade unchanged copies from 0.1.92 through 0.1.94. Launcher pins and frozen jobs stay in place.
+
 # WorkflowMoves v0.1.94
 
 Use the RasterMoves 0.8.0 Python wheel for new FrameRudiments jobs and the installed Windows CUDA console for standalone RasterMoves commands. Preview the focused rastermoves-0-8-routes.json before applying launcher changes. Keep existing job environments and model caches in place.
