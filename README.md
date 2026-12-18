@@ -71,11 +71,16 @@ ledger and source-timed action phases. The [feature guide](workflows/framerudime
 covers the complete current effect catalogue, including impacts, show effects,
 visual performance, trusted ISF, sonic/MIDI views, sprites and particle chains.
 [Watch the actual native 60 fps title example](workflows/media/framerudiments-1-0-type-choreography.mp4).
-For new depth work, see the [FrameRudiments 1.10.0 depth and zoom workflow](workflows/framerudiments-depth-workflow.md). Install the guide with `framerudiments-depth-routes.json` after a successful `--check`.
 
 Preview `framerudiments-1-0-routes.json` with `--check`, apply the same reviewed
 manifest, then require a repeat preview to be current. Local text, frozen jobs,
 source clocks, readable lyrics and optional-engine qualifications remain guarded.
+
+## Multi-level AI zoom
+
+Use [integrated zoom](workflows/framerudiments-depth-workflow.md#blend-every-depth-on-the-way-in-and-out) by default for compatible 2× stacks. [Watch the 60 fps comparison](https://raw.githubusercontent.com/kieransimkin/FrameRudiments/v1.14.0/docs/media/integrated-zoom.mp4) to see how the inner petals come into focus on the way in and fade away on the return.
+
+Preview `python install.py --root PROJECT --routes framerudiments-depth-routes.json --check` to update the guide alone. Install the renderer separately and preserve frozen jobs.
 
 The [portable production handoff](workflows/framerudiments-production-handoffs.md)
 also retains previously local iteration, caching, captured-performance, storage/

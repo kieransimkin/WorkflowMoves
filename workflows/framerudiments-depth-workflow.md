@@ -1,6 +1,6 @@
-# FrameRudiments 1.10.0 depth and zoom workflow
+# FrameRudiments depth and zoom workflow
 
-Use the published [FrameRudiments 1.10.0](https://github.com/kieransimkin/FrameRudiments/releases/tag/v1.10.0) for new work. Check `framerudiments --version` and the imported module location in the actual renderer or custom job environment. Keep frozen jobs on their recorded versions and settings.
+Check `framerudiments --version` and the imported module location in the actual renderer or custom job environment. The [1.10.0 starter](danceflow-runtime-versions.md) predates integrated zoom. For a new multi-level AI zoom, verify the renderer supports the [integrated blend](#blend-every-depth-on-the-way-in-and-out) before generating images. Keep active and frozen jobs on their recorded versions and settings.
 
 ## Choose a renderer and plan generation
 
@@ -8,6 +8,32 @@ Use the published [FrameRudiments 1.10.0](https://github.com/kieransimkin/FrameR
 - For a fixed move across an existing high-resolution image, use the source pyramid and sample its native tiles. View the [60 fps source-tiles comparison and still](https://kieransimkin.co.uk/2026/12/15/framerudiments-deep-zoom-source-tiles/) to see the difference between source sampling and magnification of a rendered preview.
 - When the shot needs new model-generated detail, use a registered RasterMoves stack or depth tree. Plan reusable parent images, branch points, protected scenery and camera travel together. Record model and refiner identifiers, hashes, prompts, depth seeds, atlas/world bounds and the cache location before running inference. Use the owning project's existing verified local models in offline mode for preflight. Package upgrades leave model trees and shared file links in place.
 - For deterministic imagery, select a released [procedural field or fractal](https://github.com/kieransimkin/FrameRudiments/blob/v1.10.0/docs/procedural-imagery.md) or [space flythrough](https://github.com/kieransimkin/FrameRudiments/blob/v1.10.0/docs/space-flythrough.md). Inventory the current controls and check source references before assigning a renderer.
+
+## Blend every depth on the way in and out
+
+Use **integrated zoom by default** throughout each new multi-level AI zoom with a compatible 2× chain. Colour from the next level fades in slightly before its fine texture. The finest level reaches full weight at the peak, then follows the same smooth curve on the way out. Keep the blend active through slow sections, fast pushes, pans and reversals.
+
+![At 6.98× the amber ornament has a plain centre on the left and visible inner petals with integrated zoom on the right](https://raw.githubusercontent.com/kieransimkin/FrameRudiments/v1.14.0/docs/media/integrated-zoom.png)
+
+[Watch the silent 60 fps comparison](https://raw.githubusercontent.com/kieransimkin/FrameRudiments/v1.14.0/docs/media/integrated-zoom.mp4). Follow the small petals in the centre through three visits. Both views use the same synthetic images and camera. The right view integrates the levels.
+
+In the [FrameRudiments 1.14.0 source](https://github.com/kieransimkin/FrameRudiments/blob/v1.14.0/docs/rastermoves-zoom.md#integrate-the-levels-of-a-fast-zoom), select `AtlasCompositor.integrated_zoom` explicitly. Install the `effect_graph` and `motion_flow` extras. Prepare one stack per visit, with a 1× root and 1–40 successive doublings. Use equally sized square RGB images with one fixed, normalised anchor per stack. Generate each child from its unblended parent. Keep the display copies separate from the model inputs and cache.
+
+```python
+from framerudiments.raster_pan_atlas import AtlasCompositor, viewport
+
+def prepare_visit(images, anchor, wide_zoom):
+    atlas = AtlasCompositor.integrated_zoom(images, anchor, handoff_zoom=wide_zoom)
+
+    def draw(center, zoom, size, background):
+        return atlas.draw(viewport(center, zoom), size, zoom, background)
+
+    return draw
+```
+
+Use the camera's current world centre for `center` and keep the viewport inside the root. Choose a wide turn with `1 <= wide_zoom < 2`. At or below that zoom only the root contributes. Pan between locations while wide and switch visits at a matching camera pose with identical root pixels. When the prompt changes on each push, keep that visit's atlas through its entire return.
+
+For an intentional area-based reveal in a locked `viewport_camera`, explicitly set `rastermoves_zoom.lod_reveal` to `"coverage"`. Retain `fixed_zoom` for a recorded atlas job that used it. Stitched tiles, moving sources and variable crop geometry need their own coverage plan. Record the selected path and check the rendered result before a long run.
 
 ## Resolve the two strength ramps
 
@@ -32,6 +58,7 @@ For a monitored zoom, check the bitmap subscription from the actual generation p
 
 ## Potential problems
 
+- If a child flashes into view, compare consecutive frames on both sides of each doubling and the reversal. Hold the viewport fixed and vary only `detail_zoom` in `atlas.draw` to separate a blend change from camera motion. Compare the two visits at the wide turn for a seam.
 - A selected range can end at the peak and miss the intended plateau. Preflight both camera travel and the depth count.
 - A cache from an implicit older schedule can disagree with the current depth lineage. Compare the resolved settings and keys before reuse.
 - A running tray or endpoint file does not establish delivery. Direct and replay receipts describe different paths, and popup visibility requires an actual desktop observation.
