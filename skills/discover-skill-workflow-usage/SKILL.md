@@ -14,3 +14,7 @@ Follow the maintained [bounded discovery workflow](https://github.com/kieransimk
 5. Review each `used_missing` candidate against its cited evidence and full source. Installation is not actual use, name matching is not semantic proof, and private/project-only instructions do not belong in the public package.
 6. Package the smallest coherent public-safe skill/workflow, tests, route and useful documentation media. Preserve approval, rights, privacy and external-action gates.
 7. Record packaged, already-covered, external, held or excluded for each reviewed candidate. Assess Blogworthiness separately and keep private scan paths/results out of Git.
+
+## Installed-file audit versus usage audit
+
+Use `audit-installed-workflows` and `Workflows/installed-workflow-reconciliation.md` when the task is to reconcile installed versions, actual Codex discovery scopes or custom local improvements against the canonical WorkflowMoves repository. Do not infer active discovery or adoption from an installer receipt.

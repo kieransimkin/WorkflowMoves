@@ -24,3 +24,7 @@ Retain the source hash, analysis dimensions/matte/ICC treatment, individual mode
 Inspect the actual image alongside the report. Distinguish measured observations, model interpretations, proposals and unknowns. CLIP cosine is prompt-relative, caption/OCR/tags can hallucinate, spectral residual is signal novelty, and palette contrast cannot certify actual text contrast. No analysis establishes intent, rights, provenance, consent, audience response or aesthetic quality.
 
 One image supports an individual profile. For identity rules across a collection use assess-visual-identity: preserve supplied roles, canonical authority, dates and independent lineages; review clusters before outliers. Same-raster flags and measured distances are evidence, not proof of independent authorship or a shared identity.
+
+## Compare visualiser input response
+
+For multi-condition FrameRudiments preset profiling, use `Workflows/framerudiments-preset-profiling.md` and the input-response route in `Workflows/prismmoves-visual-analysis.md`. Preserve source-bound timing, complete temporal feedback replay, programme/silence and identical calibration controls, exact frame hashes, lineage-aware grouping and separate model-independent measurements. Catalogue membership, GPU acceptance and reuse rights are independent states.

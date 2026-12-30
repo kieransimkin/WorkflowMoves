@@ -3,7 +3,10 @@
     "source": "workflows/prismmoves-visual-analysis.md",
     "target": "Workflows/prismmoves-visual-analysis.md",
     "mode": "copy",
-    "previous_source": "previous/prismmoves-bootstrap/workflows/prismmoves-visual-analysis.md"
+    "previous_source": "previous/prismmoves-bootstrap/workflows/prismmoves-visual-analysis.md",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/workflows/prismmoves-visual-analysis.md"
+    ]
   },
   {
     "source": "workflows/media/prismmoves-visual-profile-example.png",
@@ -20,7 +23,10 @@
     "source": "skills/prismmoves/SKILL.md",
     "target": ".codex-relocated-home/skills/prismmoves/SKILL.md",
     "mode": "copy",
-    "previous_source": "previous/prismmoves-bootstrap/skills/prismmoves/SKILL.md"
+    "previous_source": "previous/prismmoves-bootstrap/skills/prismmoves/SKILL.md",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/skills/prismmoves/SKILL.md"
+    ]
   },
   {
     "source": "skills/prismmoves/assets/visual-profile-example.png",

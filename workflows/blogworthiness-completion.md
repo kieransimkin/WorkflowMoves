@@ -38,3 +38,7 @@ Use the supported automation-update tool, never direct TOML edits. Back up the c
 - **The check becomes a new stream of filler posts.** Require an independent reader-interest outcome and inspect existing posts/drafts. The rule's installation is configuration evidence only.
 
 A screenshot or video of this static decision policy would add no implementation evidence; the explanatory diagram is the useful visual. Task-specific reports should include actual relevant screenshots or demonstrations when they explain the work.
+
+## Avoid repeated cross-chat reminders
+
+The performing chat owns its completion record. An observer should not repeatedly nudge the same idle episode. Before a reminder, check for fresh activity, an existing completion record or an already-pending reminder. Record the observed activity identity and last nudge; a new activity episode may be reconsidered. Do not create a recurring standalone reminder solely to force a quiet assessment, and keep existing task purpose, scheduling and notification settings unchanged.

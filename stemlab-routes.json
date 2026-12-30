@@ -268,6 +268,9 @@
     "target": "Workflows/stemlab-fourier-frequency-bands.md",
     "source": "workflows/stemlab-fourier-frequency-bands.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.89/workflows/stemlab-fourier-frequency-bands.md"
+    "previous_source": "previous/0.1.89/workflows/stemlab-fourier-frequency-bands.md",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/workflows/stemlab-fourier-frequency-bands.md"
+    ]
   }
 ]

@@ -2,7 +2,10 @@
   {
     "target": "Workflows/audio-inventory-verification.md",
     "source": "workflows/audio-inventory-verification.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/workflows/audio-inventory-verification.md"
+    ]
   },
   {
     "target": "Workflows/automatic-publicity-publication.md",
@@ -73,7 +76,10 @@
   {
     "target": "Workflows/codex-storage-on-z-recovery.md",
     "source": "workflows/codex-storage-on-z-recovery.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/workflows/codex-storage-on-z-recovery.md"
+    ]
   },
   {
     "target": "Workflows/codex-windows-patch-write-recovery.md",
@@ -896,6 +902,21 @@
   {
     "source": "skills/author-beat-timed-effects/SKILL.md",
     "target": ".agents/skills/author-beat-timed-effects/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/installed-workflow-reconciliation.md",
+    "target": "Workflows/installed-workflow-reconciliation.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/audit-installed-workflows/SKILL.md",
+    "target": "skill-source/audit-installed-workflows/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/audit-installed-workflows/SKILL.md",
+    "target": ".agents/skills/audit-installed-workflows/SKILL.md",
     "mode": "copy"
   }
 ]

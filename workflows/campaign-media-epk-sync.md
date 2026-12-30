@@ -34,3 +34,7 @@ Kieran's 15 October instruction removes redundant "Watch on YouTube" links benea
 ## Design integration evidence
 
 The integration record must name the profile, source and candidate SHA-256 values, placement anchor, nearby reference sections, preserved player-block count and rendered screenshot paths. The helper performs bounded source transformation only. Reviewers remain responsible for art direction, visual comparison and live playback. See [the illustrated design-integration example](../examples/epk-media-design-integration.md).
+
+## Bind the displayed video geometry to the exact media
+
+Where the cover-led composer accepts video-width/height, use the dimensions of the exact verified video rather than those of the square artwork. Preserve desktop copy/player column order and mobile reading order. Observe the reveal in both directions, including actual growth/reflow, title/text/control clearance and the restored cover. An installed command or selected cover does not prove the public player is correct.

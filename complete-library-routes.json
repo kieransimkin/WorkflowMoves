@@ -143,12 +143,18 @@
   {
     "source": "skills/discover-skill-workflow-usage/SKILL.md",
     "target": "skill-source/discover-skill-workflow-usage/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/skills/discover-skill-workflow-usage/SKILL.md"
+    ]
   },
   {
     "source": "skills/discover-skill-workflow-usage/SKILL.md",
     "target": ".agents/skills/discover-skill-workflow-usage/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/skills/discover-skill-workflow-usage/SKILL.md"
+    ]
   },
   {
     "source": "skills/discussion-engagement-review/SKILL.md",
@@ -493,12 +499,18 @@
   {
     "source": "skills/prismmoves/SKILL.md",
     "target": "skill-source/prismmoves/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/skills/prismmoves/SKILL.md"
+    ]
   },
   {
     "source": "skills/prismmoves/SKILL.md",
     "target": ".agents/skills/prismmoves/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/skills/prismmoves/SKILL.md"
+    ]
   },
   {
     "source": "skills/prismmoves/assets/visual-profile-example.png",
@@ -826,7 +838,10 @@
   {
     "source": "workflows/audio-inventory-verification.md",
     "target": "Workflows/audio-inventory-verification.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/workflows/audio-inventory-verification.md"
+    ]
   },
   {
     "source": "workflows/automatic-publicity-publication.md",
@@ -841,7 +856,10 @@
   {
     "source": "workflows/blogworthiness-completion.md",
     "target": "Workflows/blogworthiness-completion.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/workflows/blogworthiness-completion.md"
+    ]
   },
   {
     "source": "workflows/body-fragment-sprites.md",
@@ -877,7 +895,10 @@
   {
     "source": "workflows/campaign-media-epk-sync.md",
     "target": "Workflows/campaign-media-epk-sync.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/workflows/campaign-media-epk-sync.md"
+    ]
   },
   {
     "source": "workflows/campaign-metadata-refresh.md",
@@ -928,7 +949,10 @@
   {
     "source": "workflows/codex-storage-on-z-recovery.md",
     "target": "Workflows/codex-storage-on-z-recovery.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/workflows/codex-storage-on-z-recovery.md"
+    ]
   },
   {
     "source": "workflows/codex-windows-patch-write-recovery.md",
@@ -1136,7 +1160,10 @@
   {
     "source": "workflows/dancemoves-lyric-visualisers.md",
     "target": "Workflows/dancemoves-lyric-visualisers.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/workflows/dancemoves-lyric-visualisers.md"
+    ]
   },
   {
     "source": "workflows/direct-social-scheduling.md",
@@ -1198,7 +1225,10 @@
   {
     "source": "workflows/epk-responsive-layout-qa.md",
     "target": "Workflows/epk-responsive-layout-qa.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/workflows/epk-responsive-layout-qa.md"
+    ]
   },
   {
     "source": "workflows/epk-timing-authority-audit.md",
@@ -1218,7 +1248,10 @@
   {
     "source": "workflows/epk-video-surface.md",
     "target": "Workflows/epk-video-surface.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/workflows/epk-video-surface.md"
+    ]
   },
   {
     "source": "workflows/framerudiments-preset-profiling.md",
@@ -1560,7 +1593,10 @@
   {
     "source": "workflows/prismmoves-visual-analysis.md",
     "target": "Workflows/prismmoves-visual-analysis.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/workflows/prismmoves-visual-analysis.md"
+    ]
   },
   {
     "source": "workflows/project-wide-overdue-action-reconciliation.md",
@@ -1630,7 +1666,10 @@
   {
     "source": "workflows/skill-workflow-discovery.md",
     "target": "Workflows/skill-workflow-discovery.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/workflows/skill-workflow-discovery.md"
+    ]
   },
   {
     "source": "workflows/spotify-for-artists-upcoming-audit.md",
@@ -1660,12 +1699,18 @@
     "source": "workflows/stemlab-fourier-frequency-bands.md",
     "target": "Workflows/stemlab-fourier-frequency-bands.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.89/workflows/stemlab-fourier-frequency-bands.md"
+    "previous_source": "previous/0.1.89/workflows/stemlab-fourier-frequency-bands.md",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/workflows/stemlab-fourier-frequency-bands.md"
+    ]
   },
   {
     "source": "workflows/stemlab-future-release-timing.md",
     "target": "Workflows/stemlab-future-release-timing.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/workflows/stemlab-future-release-timing.md"
+    ]
   },
   {
     "source": "workflows/stemlab-loop-audition-packaging.md",
@@ -1873,6 +1918,21 @@
   {
     "source": "skills/author-beat-timed-effects/SKILL.md",
     "target": ".agents/skills/author-beat-timed-effects/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/installed-workflow-reconciliation.md",
+    "target": "Workflows/installed-workflow-reconciliation.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/audit-installed-workflows/SKILL.md",
+    "target": "skill-source/audit-installed-workflows/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/audit-installed-workflows/SKILL.md",
+    "target": ".agents/skills/audit-installed-workflows/SKILL.md",
     "mode": "copy"
   }
 ]

@@ -58,3 +58,7 @@ The audit does not claim adoption by running chats. Re-run against newly identif
 - Installed system skills may change independently. Link to their supported identity and record the observed version/path privately rather than copying their contents.
 - A repository route can cover a project workflow without storing that project file at the same path. Review the target/source pair before declaring a gap.
 - Scanner output can expose private local paths, so keep real manifests/results in private evidence directories and publish only sanitised examples.
+
+## Reconcile installed files separately from observed usage
+
+When asked to audit or update actual installed workflows and skills, follow [installed workflow reconciliation](installed-workflow-reconciliation.md) and the `audit-installed-workflows` skill. A name present in a checkout, an installed file, a registered discovery scope and a running chat's loaded instruction are four separate claims. Compare exact canonical Git blobs before changing any destination; preserve unknown custom content and do not copy it into the repository merely because it is installed.

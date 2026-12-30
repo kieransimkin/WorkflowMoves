@@ -158,3 +158,7 @@ next listening decisions. Apply the mandatory blogworthiness assessment in
 the existing report after the main deliverable is verified: record PASS/FAIL,
 reason and evidence; PASS also needs an angle, duplicate check and concrete
 next action. A passing story does not authorise disclosure of private songs.
+
+## Separate acoustic onsets from reading leads
+
+Before offering a first-word lyric display candidate, compare the unshifted acoustic baseline with a 100 ms reading-lead preview and a gap-limited lead where supported. Keep the acoustic timing document unchanged, flag late outliers relative to any authoritative reference, and audition dense transitions and phrase entrances before recommending a display-only offset. Reading convenience does not qualify acoustic alignment.

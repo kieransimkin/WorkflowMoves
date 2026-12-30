@@ -64,3 +64,7 @@ saved source readback matches. The emitted runtimes are one physical line with
 no less-than or ampersand tokens. After saving, inspect the rendered script,
 parse it and repeat real picture gestures on the ordinary public URL. Source
 readback and response-substituted previews are distinct evidence states.
+
+## Public-player scope and independent intrinsic geometry
+
+Whole-picture reveal/return behaviour is a public-page acceptance requirement, including reusable players intended for public deployment. Private review galleries, audition pages and local storyboards may use standard accessible media controls; do not add a custom interaction merely to satisfy public-page QA. Measure the exact media aspect ratio independently of the poster. If they differ, apply the measured ratio to the revealed frame only, verify full media fit, restore original artwork on close and keep the return control clear of native player controls. Public candidates retain their normal playback and responsive gates.

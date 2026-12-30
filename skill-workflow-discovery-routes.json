@@ -7,7 +7,10 @@
   {
     "target": "Workflows/skill-workflow-discovery.md",
     "source": "workflows/skill-workflow-discovery.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/workflows/skill-workflow-discovery.md"
+    ]
   },
   {
     "target": "Workflows/media/skill-workflow-discovery.svg",
@@ -22,11 +25,17 @@
   {
     "target": "skill-source/discover-skill-workflow-usage/SKILL.md",
     "source": "skills/discover-skill-workflow-usage/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/skills/discover-skill-workflow-usage/SKILL.md"
+    ]
   },
   {
     "target": ".agents/skills/discover-skill-workflow-usage/SKILL.md",
     "source": "skills/discover-skill-workflow-usage/SKILL.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/6666fef-reconciliation/skills/discover-skill-workflow-usage/SKILL.md"
+    ]
   }
 ]

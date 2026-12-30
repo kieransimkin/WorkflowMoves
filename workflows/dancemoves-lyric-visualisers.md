@@ -89,3 +89,7 @@ shows how to select countdown mode.
 - **Long lyrics move nearby controls.** Check the actual campaign type at
   compact widths, including font loading. Keep the equal-row mask and let
   words wrap. Test the nearby player and following section in the same view.
+
+## Explicit gap policies
+
+If the selected served DanceMoves runtime supports `data-dance-moves-lyric-gap`, choose `countdown`, `previous`, `message` or `none` explicitly according to the approved design. The optional `data-dance-moves-lyric-gap-message` supplies a custom waiting message. Do not change the old blank-centre behaviour implicitly. Retain a distinct upcoming lyric in the lower row; in countdown mode scope `.dance-moves-lyric-scroll__gap-message` styling to the relevant page, verify contrast and preserve forced-colours handling. Check consecutive blank cues as one full pause under the actual released rule, and confirm first/last lyric, pause/resume, backward and forward seek and mobile wraps using the exact selected timing attachment. No new timing is inferred from the gap presentation.

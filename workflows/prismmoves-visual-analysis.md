@@ -36,3 +36,7 @@ The launcher uses Repositories/PrismMoves/models. Downloaded weights and model c
 ![Original synthetic input and actual PixelCue measurement figure](media/prismmoves-visual-profile-example.png)
 
 Generated figure from PixelCue 0.9.0; explanatory output, not a UI screenshot or model-accuracy evaluation.
+
+## Route multi-condition visualiser comparisons
+
+For comparative preset profiling follow [preset input-response profiles](framerudiments-preset-profiling.md). Compare source-bound programme/silence controls, identical calibration cards and more than one authorised tune where useful. Replay temporal feedback from its declared origin before capture; retain renderer identity, source/output clock, input mix, interval and frame hashes. Group related frames by lineage rather than treating near-duplicate captures as independent samples. Use measured response ranges and evidence-labelled invariants, not one invented brand/quality score. Keep readability, flash safety, musical approval and reuse rights separate. Begin with an explicit bounded batch and retain completed, failed and untested conditions.

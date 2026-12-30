@@ -477,3 +477,7 @@ Follow [the generated-output delivery contract](workflows/generated-output-notif
 ## Beat-timed transitions and effects
 
 Use the [musical timing contract](workflows/beat-timed-transitions-and-effects.md) by default for authored musical transitions, fades, blends, holds, camera boundaries and effects. Preview `python install.py --root WORKSPACE --routes beat-timed-transition-routes.json --check` before adopting the updated guides. Verify the actual native capability and source clock; preserve frozen jobs and physical clocks.
+
+## Audit actual installed workflows and consolidate local improvements
+
+Use [installed workflow reconciliation](workflows/installed-workflow-reconciliation.md) and [`audit-installed-workflows`](skills/audit-installed-workflows/SKILL.md) when comparing real project and Codex skill installations with canonical WorkflowMoves. Preview `installed-workflow-reconciliation-routes.json` before applying the reviewed subset. Exact predecessor upgrades retain customized files; installation, discovery and active-chat adoption remain separate evidence. The dedicated manifest includes the associated portable improvements to media QA, rhythm-driven effects, source-response profiling, audio verification and recovery guidance.
