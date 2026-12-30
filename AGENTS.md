@@ -21,6 +21,15 @@ Run the additive installer with `--check` first. Preserve surrounding project te
 
 Downloaded model weights and model caches belong under `models/` in the owning DanceFlow project and remain ignored by Git. No catalogue checklist expands task scope or authorises model downloads, training or publication.
 
+## Route rapid AI zooms before encoding
+
+Fast, rapid, beat-bounce and one-beat push/pull requests, or an authored leg
+of two seconds or less, must discover the `render-fast-ai-zoom` skill and
+`workflows/framerudiments-fast-ai-zoom.md` before choosing the display recipe.
+Check the actual camera cadence, the 216° shutter/exposure integration and the
+nine-frame apex focus return; integrated spatial blending alone does not
+qualify a fast move. Preserve frozen jobs, raw model depths, timing and prompts.
+
 ## Preflight temporary-directory access
 
 Before any long, costly, model-backed, media-rendering, build, test, packaging or release command that creates private or atomic temporary directories, run a disposable preflight with the exact runtime, user or sandbox, and intended output parent. The probe must create a unique directory, write and read a file, atomically rename it, then remove the file and directory.

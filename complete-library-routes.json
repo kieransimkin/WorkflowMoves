@@ -5,7 +5,8 @@
     "mode": "copy",
     "previous_source": "previous/0.1.92/workflows/framerudiments-depth-workflow.md",
     "previous_sources": [
-      "previous/0.1.94/workflows/framerudiments-depth-workflow.md"
+      "previous/0.1.94/workflows/framerudiments-depth-workflow.md",
+      "previous/0.1.95/workflows/framerudiments-depth-workflow.md"
     ]
   },
   {
@@ -944,7 +945,9 @@
     "target": "Workflows/danceflow-runtime-versions.md",
     "mode": "copy",
     "previous_source": "previous/0.1.92/workflows/danceflow-runtime-versions.md",
-    "previous_sources": ["previous/0.1.93/workflows/danceflow-runtime-versions.md"]
+    "previous_sources": [
+      "previous/0.1.93/workflows/danceflow-runtime-versions.md"
+    ]
   },
   {
     "source": "workflows/danceflow-tool-branding.md",
@@ -1042,7 +1045,9 @@
     "target": "Workflows/danceflow/capabilities/rastermoves.md",
     "mode": "copy",
     "previous_source": "previous/0.1.88/workflows/danceflow/capabilities/rastermoves.md",
-    "previous_sources": ["previous/0.1.93/workflows/danceflow/capabilities/rastermoves.md"]
+    "previous_sources": [
+      "previous/0.1.93/workflows/danceflow/capabilities/rastermoves.md"
+    ]
   },
   {
     "source": "workflows/danceflow/capabilities/react-timeline-sequence.md",
@@ -1764,6 +1769,26 @@
   {
     "source": "workflows/youtube-listening-route-completion.md",
     "target": "Workflows/youtube-listening-route-completion.md",
+    "mode": "copy"
+  },
+  {
+    "target": "Workflows/framerudiments-fast-ai-zoom.md",
+    "source": "workflows/framerudiments-fast-ai-zoom.md",
+    "mode": "copy"
+  },
+  {
+    "target": "Tools/select_fast_ai_zoom.py",
+    "source": "tools/select_fast_ai_zoom.py",
+    "mode": "copy"
+  },
+  {
+    "target": "skill-source/render-fast-ai-zoom/SKILL.md",
+    "source": "skills/render-fast-ai-zoom/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "target": ".agents/skills/render-fast-ai-zoom/SKILL.md",
+    "source": "skills/render-fast-ai-zoom/SKILL.md",
     "mode": "copy"
   }
 ]

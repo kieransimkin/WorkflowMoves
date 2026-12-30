@@ -1246,5 +1246,25 @@
     "mode": "insert",
     "anchor": "## Current README feature routes",
     "identity": "## Prepare 4K60 input video"
+  },
+  {
+    "target": "Workflows/framerudiments-fast-ai-zoom.md",
+    "source": "workflows/framerudiments-fast-ai-zoom.md",
+    "mode": "copy"
+  },
+  {
+    "target": "Tools/select_fast_ai_zoom.py",
+    "source": "tools/select_fast_ai_zoom.py",
+    "mode": "copy"
+  },
+  {
+    "target": "skill-source/render-fast-ai-zoom/SKILL.md",
+    "source": "skills/render-fast-ai-zoom/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "target": ".agents/skills/render-fast-ai-zoom/SKILL.md",
+    "source": "skills/render-fast-ai-zoom/SKILL.md",
+    "mode": "copy"
   }
 ]

@@ -35,6 +35,16 @@ Use the camera's current world centre for `center` and keep the viewport inside 
 
 For an intentional area-based reveal in a locked `viewport_camera`, explicitly set `rastermoves_zoom.lod_reveal` to `"coverage"`. Retain `fixed_zoom` for a recorded atlas job that used it. Stitched tiles, moving sources and variable crop geometry need their own coverage plan. Record the selected path and check the rendered result before a long run.
 
+## Select the rapid-motion exposure before rendering
+
+For requests such as fast zoom, rapid push/pull, beat-bounce, or a planned leg of
+two seconds or less, route to the [fast AI zoom workflow](framerudiments-fast-ai-zoom.md)
+before encoding. The integrated spatial blend is necessary but not sufficient:
+use continuous camera exposure, the approved 216° shutter and apex focus return.
+The installed selector checks the actual authored duration, cadence and depth
+and emits the selected recipe without modifying the camera, pixels or model
+generation settings. Preserve frozen jobs and explicit overrides.
+
 ## Resolve the two strength ramps
 
 The default structure steps are 5%, 15%, 25%, 37.5%, 50%, 62.5% and 75%. Detail uses 50%, 55%, 60%, 65%, 70%, 75% and 75%. Both hold at 75% for later levels. The curved structure option reaches the same peak sooner along the intermediate steps and keeps the same detail schedule. Existing fixed strengths, explicit refiner detail strength and per-level overrides take precedence.
