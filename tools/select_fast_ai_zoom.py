@@ -4,9 +4,12 @@ import argparse
 import json
 import math
 
+from fast_ai_zoom_preflight import REFERENCE, validate_proof
+
 def select(*, fps: float, push_frames: int, pull_frames: int | None,
            hold_frames: int, wide_zoom: float, peak_zoom: float,
-           intent: str = "auto", frozen: bool = False) -> dict:
+           intent: str = "auto", frozen: bool = False, proof: str | None = None,
+           fallback_reason: str | None = None) -> dict:
     if not math.isfinite(fps) or fps <= 0:
         raise ValueError("fps must be finite and positive")
     if type(push_frames) is not int or push_frames <= 0:
@@ -40,6 +43,22 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
         "workflow": "Workflows/framerudiments-fast-ai-zoom.md",
     }
     if profile == "fast_ai_zoom":
+        if fallback_reason and proof:
+            raise ValueError("explicit fallback must be reviewed separately from overscan proof")
+        if fallback_reason is not None and not fallback_reason.strip():
+            raise ValueError("explicit artist fallback requires a reason")
+        result["generation"] = REFERENCE if not fallback_reason else {
+            "recipe": "explicit_artist_legacy_registered_override",
+            "reason": fallback_reason, "requires_separate_actual_proof": True,
+        }
+        result["render_preflight"] = (
+            validate_proof(proof, result["camera"]) if proof else {
+                "ready_for_render_preflight": False,
+                "reason": "explicit artist override requires separate actual proof" if fallback_reason
+                          else "actual overscan generation/viewport proof required",
+                "render_completed": False,
+            }
+        )
         result["display"] = {
             "blend": "integrated_registered", "shutter_degrees": 216,
             "exposure_seconds": .60 / fps,
@@ -54,6 +73,8 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
         result["qa"] = ["fixed_viewport_detail_zoom_local_patch_comparison",
                         "encoded_crossings_and_reversal", "exact_sharp_apex",
                         "shared_wide_pixels", "preserve_authored_clock"]
+    elif proof or fallback_reason:
+        raise ValueError("overscan proof or fallback applies only to a new fast AI zoom")
     return result
 
 def main() -> None:
@@ -66,9 +87,11 @@ def main() -> None:
     parser.add_argument("--peak-zoom", type=float, required=True)
     parser.add_argument("--intent", choices=("auto", "fast"), default="auto")
     parser.add_argument("--frozen", action="store_true")
+    parser.add_argument("--proof", help="Actual project-local v1 overscan proof manifest")
+    parser.add_argument("--fallback-reason", help="Explicit artist override only; does not approve rendering")
     try:
         result = select(**vars(parser.parse_args()))
-    except ValueError as error:
+    except (ValueError, OSError, KeyError, TypeError, AttributeError) as error:
         parser.error(str(error))
     print(json.dumps(result, indent=2, allow_nan=False))
 

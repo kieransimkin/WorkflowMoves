@@ -1,6 +1,6 @@
 ---
 name: render-fast-ai-zoom
-description: Discover and reuse the fast AI zoom workflow for fast, rapid, twice-as-fast, beat-synchronised, bouncing, push-pull, or short continuous FrameRudiments/RasterMoves depth moves; also use when small detail patches appear or flicker during a rapid zoom. Select registered integrated blending plus continuous 216-degree exposure and gradual apex sharpness before encoding. Do not apply to frozen jobs or static image upscales.
+description: Discover and reuse the fast AI zoom workflow for fast, rapid, twice-as-fast, beat-synchronised, bouncing, push-pull, or short continuous FrameRudiments/RasterMoves depth moves; also use when small detail patches appear or flicker during a rapid zoom. Select true 2× world overscan, whole-field compatible Canny structure conditioning, registered learned baseline and separate SD Turbo detail, then full-viewport integration plus continuous 216-degree exposure and gradual apex sharpness before encoding. Do not apply to frozen jobs or static image upscales.
 ---
 
 # Render fast AI zooms
@@ -13,15 +13,25 @@ description: Discover and reuse the fast AI zoom workflow for fast, rapid, twice
    frame rate, push/pull durations in frames, wide/peak zoom, hold, and
    explicit fast intent if requested. Record the result with the preflight;
    preserve frozen jobs and explicit author overrides.
-3. Use the integrated registered 2× display stack, continuous 216-degree
-   shutter, three weighted exposure intervals with multiple camera samples
-   and a nine-frame gradual sharp apex return. Reuse the approved
-   Fighting Entropy implementation where the project has it.
-4. Before production, compare actual encoded crossing/return frames and
+3. Generate each new child from the accepted central crop of its unblended
+   parent: 2× **linear world overscan**, genuine 3072² for a nominal 1536².
+   Use whole-field SD1.5 Canny ControlNet with its compatible base and checker,
+   learned CPU SPAN and exact registered transport, then a separate SD Turbo
+   detail pass (never SD Turbo with the SD1.5 ControlNet). Record actual
+   model/runtime identities, crop, native callbacks/timesteps, tile overlap,
+   filtered detail, all-region correspondence and artist review.
+4. Re-run the selector with `--proof ACTUAL-MANIFEST.json`; it must verify
+   every positive-alpha fractional viewport is wholly covered by its actual
+   layer world bounds, exact accepted crop lineage and hashed native evidence.
+   No proof means not ready, never automatic fallback. An explicit artist
+   alternate is separately reviewed. Keep the same scale-driven registered
+   path on push/pull, three weighted exposure intervals at 216° and the
+   nine-frame gradual sharp apex return.
+5. Before production, compare actual encoded crossing/return frames and
    motion-compensated local patch detail; review the 15-depth variant for
    extremely short legs without shortening the user's authored depth.
    Keep raw parents, model settings, lyrics, master and camera clock unchanged.
-5. For UHD use verified generated detail and one 2× composite downsample,
+6. For UHD use verified generated detail and one 2× composite downsample,
    not a resized preview. Verify the final native encode and retain the
    source/runtime/configuration receipt. No download, publishing or cleanup
    is implied by this skill.

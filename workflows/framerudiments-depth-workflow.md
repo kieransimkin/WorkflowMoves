@@ -39,11 +39,14 @@ For an intentional area-based reveal in a locked `viewport_camera`, explicitly s
 
 For requests such as fast zoom, rapid push/pull, beat-bounce, or a planned leg of
 two seconds or less, route to the [fast AI zoom workflow](framerudiments-fast-ai-zoom.md)
-before encoding. The integrated spatial blend is necessary but not sufficient:
-use continuous camera exposure, the approved 216° shutter and apex focus return.
-The installed selector checks the actual authored duration, cadence and depth
-and emits the selected recipe without modifying the camera, pixels or model
-generation settings. Preserve frozen jobs and explicit overrides.
+before generation and encoding. The previous integrated spatial blend alone
+is not sufficient. Use the fast route's true world overscan, whole-field
+compatible SD1.5 Canny ControlNet, registered learned CPU SPAN and separate
+SD Turbo pass by default, with continuous 216° exposure and apex focus return.
+Run the installed selector with actual per-layer generation and camera coverage
+proof before rendering; never apply child alpha to a viewport not wholly
+covered by its generated world footprint. The selector does not modify the
+camera, pixels or models. Preserve non-fast/frozen jobs and explicit overrides.
 
 ## Resolve the two strength ramps
 

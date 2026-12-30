@@ -27,8 +27,14 @@ Fast, rapid, beat-bounce and one-beat push/pull requests, or an authored leg
 of two seconds or less, must discover the `render-fast-ai-zoom` skill and
 `workflows/framerudiments-fast-ai-zoom.md` before choosing the display recipe.
 Check the actual camera cadence, the 216° shutter/exposure integration and the
-nine-frame apex focus return; integrated spatial blending alone does not
-qualify a fast move. Preserve frozen jobs, raw model depths, timing and prompts.
+nine-frame apex focus return. For a new fast AI zoom, default to true 2×
+linear world overscan, compatible whole-field SD1.5 Canny conditioning,
+registered learned CPU SPAN baseline and a separate SD Turbo detail pass.
+Before permitting positive child alpha, validate the actual full viewport
+coverage at every continuous camera sample and accepted central-crop lineage
+with the selector's proof preflight. Preserve frozen jobs, raw model depths,
+timing and prompts; any alternate artist-approved path requires separate
+actual evidence, never automatic fallback.
 
 ## Preflight temporary-directory access
 

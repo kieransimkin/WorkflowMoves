@@ -83,11 +83,13 @@ Use [integrated zoom](workflows/framerudiments-depth-workflow.md#blend-every-dep
 Preview `python install.py --root PROJECT --routes framerudiments-depth-routes.json --check` to update the guide alone. Install the renderer separately and preserve frozen jobs.
 
 For rapid pushes, pullbacks and beat-bounce use the [fast AI zoom workflow](workflows/framerudiments-fast-ai-zoom.md)
-and discoverable `render-fast-ai-zoom` skill. It selects the integrated blend plus
-216° continuous-camera shutter, weighted exposure sub-intervals and apex sharp
-return before production, with the approved depth-budget variant for very short
-legs. Preview `fast-ai-zoom-routes.json` with `--check`; the normal and complete
-library manifests include the same four discoverability routes.
+and discoverable `render-fast-ai-zoom` skill. Default to true 2× linear world
+overscan, compatible whole-field SD1.5 Canny conditioning, registered learned
+CPU SPAN and separate SD Turbo detail, then full-viewport scale-driven
+integration plus continuous 216° exposure and gradual apex focus restoration.
+Run the read-only selector with actual proof before rendering. Preview
+`fast-ai-zoom-routes.json` with `--check`; exact prior copies upgrade and
+customized files are held for manual review. Preserve frozen jobs and clocks.
 
 The [portable production handoff](workflows/framerudiments-production-handoffs.md)
 also retains previously local iteration, caching, captured-performance, storage/
