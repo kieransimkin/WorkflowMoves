@@ -8,6 +8,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 import install
 
@@ -17,7 +18,7 @@ MANIFEST = "fast-ai-zoom-routes.json"
 class FastAIZoom(unittest.TestCase):
     def test_default_and_complete_discovery_install_real_selector(self):
         rows = json.loads((ROOT / MANIFEST).read_text(encoding="utf-8"))
-        self.assertEqual(len(rows), 5)
+        self.assertEqual(len(rows), 6)
         for name in ("routes.json", "complete-library-routes.json"):
             routes = json.loads((ROOT / name).read_text(encoding="utf-8"))
             for row in rows:
@@ -76,7 +77,7 @@ class FastAIZoom(unittest.TestCase):
             for row in previous:
                 path = project / row["target"]
                 path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_bytes((ROOT / row["previous_source"]).read_bytes())
+                path.write_bytes((ROOT / (row.get("previous_sources") or [row["previous_source"]])[-1]).read_bytes())
             before = {row["target"]: (project / row["target"]).read_bytes() for row in previous}
             self.assertEqual({r["status"] for r in install.install(project, ROOT, check=True, manifest=MANIFEST)}, {"pending"})
             self.assertEqual(before, {name:(project/name).read_bytes() for name in before})
@@ -162,7 +163,8 @@ class FastAIZoom(unittest.TestCase):
                 return subprocess.run(tool+["--proof",str(manifest)],capture_output=True,text=True)
             good=run(proof)
             self.assertEqual(good.returncode,0,good.stderr)
-            self.assertTrue(json.loads(good.stdout)["render_preflight"]["ready_for_render_preflight"])
+            self.assertFalse(json.loads(good.stdout)["render_preflight"]["ready_for_render_preflight"])
+            self.assertIn("legacy normalized",json.loads(good.stdout)["render_preflight"]["reason"])
             for change in (
                 lambda p:p["coverage"]["frames"][0]["samples"][0].update(alpha={"2":1}),
                 lambda p:p["children"][0].update(full_bounds=[0,0,.01,.01]),
@@ -182,6 +184,153 @@ class FastAIZoom(unittest.TestCase):
             self.assertEqual(alternate["generation"]["recipe"],"explicit_artist_legacy_registered_override")
             self.assertNotEqual(subprocess.run(tool+["--proof",str(manifest),"--fallback-reason","legacy"],
                                                capture_output=True).returncode,0)
+
+    def test_native_capability_gate_detects_missing_runtime_and_preserves_frozen(self):
+        tool=[sys.executable,str(ROOT/"tools/select_fast_ai_zoom.py"),"--fps","60","--push-frames","120",
+              "--peak-zoom","131072","--rastermoves-python","missing-rastermoves-interpreter",
+              "--framerudiments-python","missing-framerudiments-interpreter"]
+        result=json.loads(subprocess.check_output(tool))
+        self.assertFalse(result["native_runtime"]["available"])
+        self.assertFalse(result["render_preflight"]["ready_for_render_preflight"])
+        self.assertIn("unavailable",result["native_runtime"]["reason"])
+        self.assertEqual(result["native_commands"]["python_api"]["generation"],
+                         "rastermoves.refinement.run_overscan_layer")
+        self.assertNotEqual(subprocess.run(tool+["--require-native"],capture_output=True).returncode,0)
+        frozen=json.loads(subprocess.check_output(tool+["--frozen"]))
+        self.assertNotIn("native_runtime",frozen)
+        self.assertNotIn("native_commands",frozen)
+
+    def test_native_discovery_and_argument_vector_dry_run(self):
+        # Mock subprocess only; actual package/API integration is tested
+        # separately against the exact source by the independent verifier.
+        sys.path.insert(0,str(ROOT/"tools"))
+        try:
+            import fast_ai_zoom_native as native
+            shape={"zoom":128,"full_bounds":[.4921875,.4921875,.015625,.015625],
+                   "nominal_bounds":[.49609375,.49609375,.0078125,.0078125],
+                   "output_size":[128,128],"nominal_crop":[32,32,96,96]}
+            report={"version":"test-only","module":"test-only","module_path":"test-only",
+                    "module_sha256":"a"*64,"geometry":shape}
+            def fake(argv, **kwargs):
+                if "-c" in argv:
+                    return subprocess.CompletedProcess(argv,0,native.MARKER+json.dumps(report)+"\n","")
+                if "--help" in argv:
+                    flags="--parent-zoom --parent-bounds --turbo-root --dry-run --resume --max-new-tiles --structure-prompt --detail-prompt --detail-tile --detail-overlap --nominal-size --doublings camera_manifest"
+                    return subprocess.CompletedProcess(argv,0,flags,"")
+                if "plan" in argv: value={"schema":native.FR_PLAN,"depths":[]}
+                elif "prove" in argv: value={"schema":native.FR_COVERAGE,"geometry_only":True,"full_viewport_coverage":True}
+                else:
+                    self.assertIn("--dry-run",argv)
+                    self.assertNotIn("--resume",argv)
+                    value={"status":"geometry-only","geometry":shape}
+                return subprocess.CompletedProcess(argv,0,json.dumps(value),"")
+            with tempfile.TemporaryDirectory() as directory,patch.object(native.subprocess,"run",side_effect=fake) as call:
+                root=Path(directory)
+                compatible=native.discover("rm-python","fr-python")
+                self.assertTrue(compatible["available"])
+                self.assertTrue(compatible["geometry_compatible"])
+                self.assertFalse(compatible["model_admission_checked"])
+                requests=native.commands(compatible)
+                self.assertEqual(requests["plan"][:4],["fr-python","-B","-m",native.FR_MODULE])
+                self.assertIn("overscan-layer",requests["layer_geometry_only"])
+                self.assertIn("--dry-run",requests["layer_geometry_only"])
+                p=root/"plan.json"
+                p.write_text(json.dumps({"parent_zoom":64,"parent_bounds":shape["full_bounds"],"nominal_size":[64,64],"doublings":1}))
+                self.assertEqual(native.native_plan(compatible,p)["schema"],native.FR_PLAN)
+                p=root/"layer.json"
+                p.write_text(json.dumps({"input":"parent.png","output":"new-workspace","parent_zoom":64,
+                    "parent_bounds":shape["full_bounds"],"structure_prompt":"not executed","detail_prompt":"not executed",
+                    "turbo_root":"local","cache_dir":"local-cache"}))
+                self.assertEqual(native.native_layer_dry_run(compatible,p)["status"],"geometry-only")
+                argv=call.call_args.args[0]
+                self.assertEqual(argv[:6],["rm-python","-B","-m","rastermoves","--cache-dir","local-cache"])
+                self.assertTrue(native.native_camera_proof(compatible,root/"camera.json")["full_viewport_coverage"])
+                self.assertIn("--dry-run",requests["layer_geometry_only"])
+            incompatible=copy.deepcopy(compatible)
+            incompatible["available"]=False
+            incompatible["reason"]="geometry mismatch"
+            with self.assertRaisesRegex(ValueError,"geometry mismatch"):
+                native.require_native(incompatible)
+        finally:
+            sys.path.pop(0)
+
+    def test_native_receipt_chain_and_endpoint_inclusive_proof(self):
+        # Synthetic files and native proof stub exercise the new receipt
+        # contract without depending on optional native packages in ordinary CI.
+        sys.path.insert(0,str(ROOT/"tools"))
+        try:
+            import fast_ai_zoom_native as native
+            with tempfile.TemporaryDirectory() as d:
+                root=Path(d)
+                def put(path,value):
+                    path.parent.mkdir(parents=True,exist_ok=True)
+                    path.write_text(json.dumps(value))
+                    return path
+                def ref(path):
+                    return {"path":path.relative_to(root).as_posix(),"sha256":hashlib.sha256(path.read_bytes()).hexdigest()}
+                def digest(value):
+                    return hashlib.sha256(json.dumps(value,sort_keys=True,separators=(",",":")).encode()).hexdigest()
+                def artifact(path,n,value):
+                    def chunk(kind,raw):
+                        return struct.pack(">I",len(raw))+kind+raw+struct.pack(">I",zlib.crc32(kind+raw))
+                    path.parent.mkdir(parents=True,exist_ok=True)
+                    path.write_bytes(b"\x89PNG\r\n\x1a\n"+chunk(b"IHDR",struct.pack(">IIBBBBB",n,n,8,2,0,0,0))
+                        +chunk(b"IDAT",zlib.compress((b"\0"+bytes([value])*(n*3))*n))+chunk(b"IEND",b""))
+                    return {"file":path.name,"sha256":hashlib.sha256(path.read_bytes()).hexdigest(),"mode":"RGB","size":[n,n]}
+                root_img=root/"root.png"
+                parent=artifact(root_img,64,30)
+                bounds=[0,0,1,1]
+                g={"parent_zoom":1,"zoom":2,"parent_nominal_bounds":bounds,"full_bounds":bounds,
+                   "nominal_bounds":[.25,.25,.5,.5],"nominal_size":[64,64],"output_size":[128,128],
+                   "nominal_crop":[32,32,96,96]}
+                ws=root/"layer"
+                model={"synthetic_test_only":True}
+                parent_identity={"file_sha256":parent["sha256"]}
+                plan={"geometry":g,"parent":parent_identity,"turbo":model,"tiles":[{"index":0,"width":128,"height":128}]}
+                put(ws/"plan.json",plan)
+                structure={"artifact":artifact(ws/"structure.png",128,31),
+                           "report":{"kind":"whole-field-sd15-canny-registered-transport"}}
+                put(ws/"structure.receipt.json",structure)
+                tile={"plan_sha256":digest(plan),"artifact":artifact(ws/"tiles"/"00000.png",128,32),
+                      "report":{"kind":"sd-turbo-img2img-native","model":model,"executed_denoising_steps":1,
+                                "timesteps":[499.0],"safety_flagged":False}}
+                put(ws/"tiles"/"00000.receipt.json",tile)
+                final={"schema":native.RM_SCHEMA,"status":"accepted","geometry":g,"parent":parent_identity,
+                       "plan_sha256":digest(plan),"structure_receipt_sha256":digest(structure),"completed_tiles":1,
+                       "total_tiles":1,"tile_receipts_sha256":[digest(tile)],
+                       "full":artifact(ws/"full.png",128,33),"nominal":artifact(ws/"nominal.png",64,34),
+                       "detail_qa":{"band_energy_fraction":.99,"region_rms":[1]*16}}
+                final_path=put(ws/"final.json",final)
+                camera={"fps":60,"push_frames":1,"hold_frames":1,"pull_frames":1,"peak_zoom":2}
+                camera_path=put(root/"camera.json",{"parent_zoom":1,"parent_bounds":bounds,"nominal_size":[64,64],
+                   "doublings":1,"clock":{"first_frame":0,"apex_frame":1,"hold_end_frame":2,"last_frame":3,"fps":60}})
+                coverage={"full_viewport_coverage":True,"geometry_only":True,"coverage_sha256":"synthetic",
+                          "frames":[{}, {}, {}, {}]}
+                coverage_path=put(root/"coverage.json",coverage)
+                native_status={"available":True,"rastermoves":{"module_sha256":"rm"},"framerudiments":{"module_sha256":"fr"}}
+                runtime_path=put(root/"runtime.json",{"rastermoves_module_sha256":"rm","framerudiments_module_sha256":"fr"})
+                artist_path=put(root/"review.json",{"synthetic_test_only":True})
+                proof={"schema":native.NATIVE_PROOF_SCHEMA,"camera":camera,"nominal_size":[64,64],
+                       "root":{"zoom":1,"nominal_bounds":bounds,"accepted_crop":ref(root_img)},
+                       "children":[{"receipt":ref(final_path)}],"runtime_receipt":ref(runtime_path),
+                       "artist_reviewed":True,"artist_review_receipt":ref(artist_path),
+                       "coverage":{"camera_manifest":ref(camera_path),"receipt":ref(coverage_path)}}
+                proof_path=put(root/"proof.json",proof)
+                with patch.object(native,"native_camera_proof",return_value=coverage) as invoke:
+                    result=native.validate_native_proof(native_status,proof_path,camera)
+                    self.assertTrue(result["ready_for_render_preflight"])
+                    self.assertFalse(result["model_admission_checked"])
+                    self.assertEqual(result["frame_count"],4)
+                    invoke.assert_called_once_with(native_status,camera_path)
+                    bad=copy.deepcopy(coverage);bad["frames"].pop()
+                    with patch.object(native,"native_camera_proof",return_value=bad):
+                        with self.assertRaisesRegex(ValueError,"stale or incomplete"):
+                            native.validate_native_proof(native_status,proof_path,camera)
+                    final_path.write_text(final_path.read_text()+" ")
+                    with self.assertRaisesRegex(ValueError,"artifact hash differs"):
+                        native.validate_native_proof(native_status,proof_path,camera)
+        finally:
+            sys.path.pop(0)
 
     def test_prior_guide_upgrade_and_local_edit_protected(self):
         with tempfile.TemporaryDirectory() as directory:

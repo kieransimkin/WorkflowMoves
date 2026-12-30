@@ -87,7 +87,11 @@ and discoverable `render-fast-ai-zoom` skill. Default to true 2× linear world
 overscan, compatible whole-field SD1.5 Canny conditioning, registered learned
 CPU SPAN and separate SD Turbo detail, then full-viewport scale-driven
 integration plus continuous 216° exposure and gradual apex focus restoration.
-Run the read-only selector with actual proof before rendering. Preview
+Run the read-only selector with `--require-native` in the actual selected
+RasterMoves and FrameRudiments Python environments. It discovers the compatible
+new native APIs and exact CLI flags, optionally invokes native geometry-only
+plan/dry-run/prove, and requires actual accepted receipts and native camera
+proof before rendering; no automatic installation or fallback. Preview
 `fast-ai-zoom-routes.json` with `--check`; exact prior copies upgrade and
 customized files are held for manual review. Preserve frozen jobs and clocks.
 

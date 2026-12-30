@@ -32,7 +32,11 @@ linear world overscan, compatible whole-field SD1.5 Canny conditioning,
 registered learned CPU SPAN baseline and a separate SD Turbo detail pass.
 Before permitting positive child alpha, validate the actual full viewport
 coverage at every continuous camera sample and accepted central-crop lineage
-with the selector's proof preflight. Preserve frozen jobs, raw model depths,
+with the selector's proof preflight. Use the actual selected Python environments
+and require compatible native RasterMoves overscan-layer and FrameRudiments
+plan/prove/fast_zoom features, rather than project-specific wrappers. Version
+strings alone are insufficient; no automatic install or fallback. Preserve
+frozen jobs, raw model depths,
 timing and prompts; any alternate artist-approved path requires separate
 actual evidence, never automatic fallback.
 

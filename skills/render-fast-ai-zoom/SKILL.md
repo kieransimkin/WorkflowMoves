@@ -11,7 +11,11 @@ description: Discover and reuse the fast AI zoom workflow for fast, rapid, twice
    rebuilding a known workflow from scratch.
 2. Run the installed read-only `Tools/select_fast_ai_zoom.py` with actual
    frame rate, push/pull durations in frames, wide/peak zoom, hold, and
-   explicit fast intent if requested. Record the result with the preflight;
+   explicit fast intent if requested. Supply `--rastermoves-python` and
+   `--framerudiments-python` for the actual environments and `--require-native`.
+   Stop on missing features; do not install packages or run a legacy wrapper.
+   The selector emits actual native CLI/API contracts and can perform only
+   geometry-only native plan/dry-run/prove. Record the result with the preflight;
    preserve frozen jobs and explicit author overrides.
 3. Generate each new child from the accepted central crop of its unblended
    parent: 2× **linear world overscan**, genuine 3072² for a nominal 1536².
@@ -20,10 +24,12 @@ description: Discover and reuse the fast AI zoom workflow for fast, rapid, twice
    detail pass (never SD Turbo with the SD1.5 ControlNet). Record actual
    model/runtime identities, crop, native callbacks/timesteps, tile overlap,
    filtered detail, all-region correspondence and artist review.
-4. Re-run the selector with `--proof ACTUAL-MANIFEST.json`; it must verify
+4. Re-run the selector with `--proof ACTUAL-NATIVE-MANIFEST.json --require-native`;
+   the manifest binds immutable RasterMoves accepted final receipts and
+   FrameRudiments endpoint-inclusive native camera proof. It must verify
    every positive-alpha fractional viewport is wholly covered by its actual
    layer world bounds, exact accepted crop lineage and hashed native evidence.
-   No proof means not ready, never automatic fallback. An explicit artist
+   No proof or merely the older normalized v1 proof means not ready, never automatic fallback. An explicit artist
    alternate is separately reviewed. Keep the same scale-driven registered
    path on push/pull, three weighted exposure intervals at 216° and the
    nine-frame gradual sharp apex return.

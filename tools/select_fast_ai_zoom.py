@@ -5,11 +5,16 @@ import json
 import math
 
 from fast_ai_zoom_preflight import REFERENCE, validate_proof
+from fast_ai_zoom_native import (NATIVE_PROOF_SCHEMA, commands, discover, native_camera_proof,
+    native_layer_dry_run, native_plan, read_json, require_native, validate_native_proof)
 
 def select(*, fps: float, push_frames: int, pull_frames: int | None,
            hold_frames: int, wide_zoom: float, peak_zoom: float,
            intent: str = "auto", frozen: bool = False, proof: str | None = None,
-           fallback_reason: str | None = None) -> dict:
+           fallback_reason: str | None = None, rastermoves_python: str | None = None,
+           framerudiments_python: str | None = None, require_native_runtime: bool = False,
+           native_plan_request: str | None = None, native_layer_request: str | None = None,
+           native_camera: str | None = None) -> dict:
     if not math.isfinite(fps) or fps <= 0:
         raise ValueError("fps must be finite and positive")
     if type(push_frames) is not int or push_frames <= 0:
@@ -51,16 +56,37 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
             "recipe": "explicit_artist_legacy_registered_override",
             "reason": fallback_reason, "requires_separate_actual_proof": True,
         }
-        result["render_preflight"] = (
-            validate_proof(proof, result["camera"]) if proof else {
+        native_requests = (native_plan_request, native_layer_request, native_camera)
+        if fallback_reason and (require_native_runtime or any(native_requests)):
+            raise ValueError("explicit artist override is separate from native overscan execution")
+        if not fallback_reason:
+            native = discover(rastermoves_python, framerudiments_python)
+            result["native_runtime"] = native
+            result["native_commands"] = commands(native)
+            if require_native_runtime or any(native_requests):
+                require_native(native)
+            if native_plan_request:
+                result["native_plan"] = native_plan(native,native_plan_request)
+            if native_layer_request:
+                result["native_layer_dry_run"] = native_layer_dry_run(native,native_layer_request)
+            if native_camera:
+                result["native_camera_geometry"] = native_camera_proof(native,native_camera)
+        if proof:
+            if read_json(proof).get("schema") == NATIVE_PROOF_SCHEMA:
+                result["render_preflight"] = validate_native_proof(native,proof,result["camera"])
+            else:
+                result["render_preflight"] = validate_proof(proof,result["camera"])
+                result["render_preflight"].update(ready_for_render_preflight=False,
+                    reason="legacy normalized v1 artifact reviewed; new native path requires actual native receipts and endpoint-inclusive native proof")
+        else:
+            result["render_preflight"] = {
                 "ready_for_render_preflight": False,
                 "reason": "explicit artist override requires separate actual proof" if fallback_reason
-                          else "actual overscan generation/viewport proof required",
+                          else native["reason"] or "actual native overscan generation/viewport proof required",
                 "render_completed": False,
             }
-        )
         result["display"] = {
-            "blend": "integrated_registered", "shutter_degrees": 216,
+            "blend": "integrated_registered" if fallback_reason else "native_registered_overscan_full_viewport", "shutter_degrees": 216,
             "exposure_seconds": .60 / fps,
             "subinterval_weights": [.26, .48, .26],
             "multiple_fractional_views_per_interval_required": True,
@@ -73,7 +99,7 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
         result["qa"] = ["fixed_viewport_detail_zoom_local_patch_comparison",
                         "encoded_crossings_and_reversal", "exact_sharp_apex",
                         "shared_wide_pixels", "preserve_authored_clock"]
-    elif proof or fallback_reason:
+    elif proof or fallback_reason or require_native_runtime or native_plan_request or native_layer_request or native_camera:
         raise ValueError("overscan proof or fallback applies only to a new fast AI zoom")
     return result
 
@@ -89,6 +115,13 @@ def main() -> None:
     parser.add_argument("--frozen", action="store_true")
     parser.add_argument("--proof", help="Actual project-local v1 overscan proof manifest")
     parser.add_argument("--fallback-reason", help="Explicit artist override only; does not approve rendering")
+    parser.add_argument("--rastermoves-python", help="Actual RasterMoves Python interpreter")
+    parser.add_argument("--framerudiments-python", help="Actual FrameRudiments Python interpreter")
+    parser.add_argument("--require-native", dest="require_native_runtime", action="store_true",
+                        help="Fail if either actual compatible native API/CLI is unavailable")
+    parser.add_argument("--native-plan-request", help="Explicit parent geometry JSON; invoke native FR plan")
+    parser.add_argument("--native-layer-request", help="Explicit native RM layer JSON; invoke only geometry dry-run")
+    parser.add_argument("--native-camera", help="Actual fractional camera JSON; invoke native FR prove")
     try:
         result = select(**vars(parser.parse_args()))
     except (ValueError, OSError, KeyError, TypeError, AttributeError) as error:

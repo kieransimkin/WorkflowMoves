@@ -27,6 +27,51 @@ seconds per leg or seven octaves per second are conservative discovery rules,
 not universal scientific thresholds. The selector emits timing facts, the
 recommended recipe and depth-review flags; it does not render or change inputs.
 
+## Discover and use the native features directly
+
+Use the actual interpreter for each native project, or the selector's current
+Python if both are installed there. Do not infer capability from version
+strings alone: current source versions may predate a published package.
+
+```shell
+python Tools/select_fast_ai_zoom.py --fps 60 --push-frames 120 --pull-frames 120 --hold-frames 12 --peak-zoom 131072 --rastermoves-python RASTERMOVES_PYTHON --framerudiments-python FRAMERUDIMENTS_PYTHON --require-native
+```
+
+The read-only selector probes actual imported source identities, native
+API presence, identical model-free doubling geometry, and actual CLI help
+flags. It emits argument-vector templates with explicit placeholders, not a
+shell command to paste blindly or a permission to infer/download models.
+Missing or incompatible API/CLI stops an explicit `--require-native`
+preflight. Planning without the flag may return recommendations with
+`native_runtime.available: false` and a not-ready reason. Frozen and normal
+non-fast selections do not probe or alter native configuration.
+
+Native interfaces (use the observed exact runtime):
+
+- `RASTERMOVES_PYTHON -m rastermoves overscan-layer PARENT -o WORKSPACE
+  --parent-zoom N --parent-bounds X Y W H --structure-prompt PROMPT
+  --detail-prompt PROMPT --turbo-root LOCAL_SNAPSHOT --dry-run` reads the
+  previous accepted nominal RGB and validates geometry only. Remove dry-run
+  only under the separately authorized physical/model/resource gates; use
+  explicit `--resume` solely for the same immutable verified workspace.
+  Native API: `rastermoves.refinement.OverscanGeometry`,
+  `OverscanOptions`, `run_overscan_layer`.
+- `FRAMERUDIMENTS_PYTHON -m framerudiments.raster_overscan_zoom plan
+  --parent-zoom N --parent-bounds X Y W H --nominal-size WIDTH HEIGHT
+  --doublings COUNT` emits actual normalized geometry. `prove CAMERA.json`
+  checks the complete actual fractional camera schedule. Native API:
+  `plan_overscan_branch`, `AtlasCompositor.fast_zoom`,
+  `prepare_camera`, `render_prepared`.
+- To invoke these read-only native commands through the selector itself,
+  use `--native-plan-request PLAN.json` (keys `parent_zoom`,
+  `parent_bounds`, `nominal_size`, `doublings`), `--native-layer-request
+  LAYER.json` (keys `input`, `output`, `parent_zoom`, `parent_bounds`,
+  `structure_prompt`, `detail_prompt`, `turbo_root` and optional native
+  device/seed/tile/overlap/edge/offload/cache settings), and/or
+  `--native-camera CAMERA.json`. The layer request always invokes
+  `--dry-run` only; the output remains geometry-only and never admits a
+  host, model weights or a render.
+
 ## Default new fast recipe: overscan, structure and native detail
 
 The artist's [Fighting Entropy rapid zoom study](https://kieransimkin.co.uk/2026/12/18/framerudiments-hiding-the-square/)
@@ -120,70 +165,48 @@ frozen job or silently alter the existing general plateau settings.
   not upsample a finished preview or claim pixels generated above the native
   layer resolution. Use bounded RAM/disk/temp preflight and preserve source.
 
-## Typed pre-render proof
+## Native pre-render proof (new default)
 
-The selector still never runs inference or modifies a project. A new fast
-selection emits `generation` as the default recommendation, and
-`render_preflight.ready_for_render_preflight: false` until actual evidence
-is supplied via `--proof PATH.json`. The proof is a normalized per-shot
-receipt (schema `workflowmoves.fast-ai-zoom-overscan-proof.v1`), **not a claim
-that the historical raw renderer manifest already used this schema**.
+Supply `--proof ACTUAL-NATIVE-PROOF.json --require-native`. The selector
+does not perform inference or generate missing images. A successful native
+feature probe, receipt validation and replayed geometry proof are still
+not host admission, finished render acceptance or permission to download.
 
-- Copy the exact selector `camera` object; declare `nominal_px` (even square
-  size), `same_registered_push_pull_path: true`, `recursive_feedback: false`,
-  `unaligned_dissolve: false`, `scale_driven_full_viewport_blend: true`.
-  Include `runtime_receipt` and `camera_path_receipt` for the actual verified
-  renderer/runtime and authored continuous path.
-- Every artifact reference is `{"path":"relative/to/proof.json","sha256":"FULL_64_HEX"}`.
-  The selector read-checks bytes, rejects traversal or changed hashes, and
-  checks PNG dimensions on the actual images. Store actual receipts and accepted
-  crops in project-local bounded storage; no model download implied.
-- `root`: `zoom`, `nominal_bounds`, `accepted_crop` PNG reference.
-  `children`: consecutive `ordinal` starting1, doubled `zoom`,
-  `full_bounds` identical to previous accepted nominal world rectangle,
-  centered half `nominal_bounds`, exact `nominal_crop` pixel rectangle,
-  `output_px` equal to twice nominal side on both axes, `output` and
-  `accepted_crop` PNG refs, `parent_accepted_crop_sha256`, `central_crop_verified: true` and a
-  hashed `crop_receipt`. Prior crop/output byte identities may not repeat. A child must
-  reach the authored peak. Retain the actual crop extraction and comparison
-  in the generation/registration receipts; the selector verifies declared
-  lineage/dimensions, not a new independent pixel decode or crop computation.
-- Each child has `structure` (base/controlnet families and full SHA-256
-  identities, `whole_parent_field`, native checker ran/flagged,
-  `global_px`, configured steps, strength, seed, Canny thresholds, conditioning
-  scale, guidance, actual callback count and timestep list, `receipt` ref);
-  `learned_baseline` (family SPAN, provider CPU, precision fp32,
-  `model_sha256`, output side `output_px`, tile/overlap/padding, registered
-  transport and receipt);
-  `detail` (family sd-turbo, full model hash, provider CUDA/fp16, separate
-  pass, no ControlNet, model offload, seed, denoise, prompt embedding strength,
-  requested steps and observed timestep list,
-  tile size and nominal/actual overlap, all/completed tile counts,
-  detail band [.25,.40], receipt); and `qa` (actual accepted artist review,
-  edge recall, forward/reverse correspondence and detail-band fraction,
-  all/passed regions, actual QA receipt). Concrete field names are defined
-  by the installed `Tools/fast_ai_zoom_preflight.py` validator. Reference
-  numbers guide but do not fabricate a future receipt.
-- `coverage`: exact `frame_count = push_frames + hold_frames + pull_frames`
-  (omit pull as zero), actual hashed `receipt` and `frames` list in frame
-  index order. Every frame has `frame`, `sharp`, `samples`. An exposure
-  sample has `interval` 0/1/2, `offset_frames` within ±.3,
-  positive `weight`, real `viewport` world rectangle and `alpha` map
-  layer ordinal strings → nonnegative weights summing to 1. Require at
-  least two distinct offsets per interval and total weights .26/.48/.26.
-  Sharp apex (last push frame) and each authored hold frame must have one
-  centred sample, interval null, weight1; every other frame uses exposure.
-  No positive alpha unless the whole viewport lies within actual generated
-  world coverage. Missing geometry, samples, artifact bytes or native proof
-  fails closed. Plan coverage from the actual continuous path, not rounded
-  frame images; verify decoded production frames again afterwards.
+Use `workflowmoves.fast-ai-zoom-native-proof.v1`, with the exact selector
+`camera`, `nominal_size: [width,height]`, root `zoom` and normalized
+`nominal_bounds`, and `root.accepted_crop` reference to the actual source.
+Each artifact reference is `{"path":"relative/to/proof.json","sha256":"FULL_64_HEX"}`.
+`children` is ordered and each has `receipt` referencing the immutable
+RasterMoves `final.json` in its own exact native workspace. No reauthoring of
+native receipts is necessary. The validator checks accepted geometry,
+parent raw-file hash lineage, frozen native plan, structure/tile receipt
+hashes, completed tiles, native detail QA gate and full/crop PNG hashes and
+dimensions. Verify actual crop pixels/model evidence in the owning native
+workflow; this does not replace RasterMoves' actual quality gate or artist
+review. `artist_reviewed: true` requires a hashed
+`artist_review_receipt` of actual review; `runtime_receipt` references
+JSON with `rastermoves_module_sha256` and `framerudiments_module_sha256`
+matching the observed feature probe.
 
-A deliberate creative fallback must explicitly record the artist's reason
-with `--fallback-reason "..." `; that output remains not-ready and requires
-separate actual preflight/evidence. Never automatically downgrade when
-overscan, model compatibility or resources are unavailable. Keep authored
-frozen jobs unchanged. No isolated preflight result certifies the final
-encode or substitutes for reviewing source-bound native receipts.
+`coverage.camera_manifest` points to the native
+`framerudiments.registered-overscan-camera/1` actual pose manifest and
+`coverage.receipt` to its actual `prove` JSON. The selector binds
+parent geometry and full accepted depth count, reruns the native
+`prove` command and requires the complete result to equal the recorded
+receipt. The native clock is **endpoint-inclusive**: first frame, exact
+apex `first+push_frames`, hold end `apex+hold_frames`, last
+`hold_end+pull_frames`; a 120/12/120 cycle has 253 sampled positions
+(inclusive first and last), not 252. Actual fractional scale and lateral
+poses, continuous exposure weights and all positive-alpha viewport tests
+are owned by native FrameRudiments, not a second divergent selector rule.
+
+The older `workflowmoves.fast-ai-zoom-overscan-proof.v1` normalized
+artifact is still read-checked for historical diagnostics, but it cannot
+clear the new native render preflight; its prior frame-index convention
+is not silently converted. Do not modify frozen jobs' recipe or timing.
+A deliberate creative alternate explicitly records the artist's reason
+with `--fallback-reason` and remains not-ready pending separate actual
+evidence; never fall back automatically.
 
 ## Verify the rapid move
 
