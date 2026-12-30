@@ -41,3 +41,5 @@ description: Discover and reuse the fast AI zoom workflow for fast, rapid, twice
    not a resized preview. Verify the final native encode and retain the
    source/runtime/configuration receipt. No download, publishing or cleanup
    is implied by this skill.
+
+For a music-synchronised zoom, read `Workflows/beat-timed-transitions-and-effects.md`: author push/apex hold/pull musical boundaries, then resolve exact encoded frames before selecting/proving. Preserve physical shutter/exposure, focus return and frozen or explicitly clock-authored timings.

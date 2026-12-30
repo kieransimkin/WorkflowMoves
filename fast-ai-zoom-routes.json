@@ -5,7 +5,8 @@
     "mode": "copy",
     "previous_source": "previous/b5e0633-fast-zoom/workflows/framerudiments-fast-ai-zoom.md",
     "previous_sources": [
-      "previous/0d253bc-native-overscan/workflows/framerudiments-fast-ai-zoom.md"
+      "previous/0d253bc-native-overscan/workflows/framerudiments-fast-ai-zoom.md",
+      "previous/3d15b95-beat-timing/workflows/framerudiments-fast-ai-zoom.md"
     ]
   },
   {
@@ -23,7 +24,8 @@
     "mode": "copy",
     "previous_source": "previous/b5e0633-fast-zoom/skills/render-fast-ai-zoom/SKILL.md",
     "previous_sources": [
-      "previous/0d253bc-native-overscan/skills/render-fast-ai-zoom/SKILL.md"
+      "previous/0d253bc-native-overscan/skills/render-fast-ai-zoom/SKILL.md",
+      "previous/3d15b95-beat-timing/skills/render-fast-ai-zoom/SKILL.md"
     ]
   },
   {
@@ -32,7 +34,8 @@
     "mode": "copy",
     "previous_source": "previous/b5e0633-fast-zoom/skills/render-fast-ai-zoom/SKILL.md",
     "previous_sources": [
-      "previous/0d253bc-native-overscan/skills/render-fast-ai-zoom/SKILL.md"
+      "previous/0d253bc-native-overscan/skills/render-fast-ai-zoom/SKILL.md",
+      "previous/3d15b95-beat-timing/skills/render-fast-ai-zoom/SKILL.md"
     ]
   },
   {
@@ -43,6 +46,11 @@
   {
     "source": "tools/fast_ai_zoom_native.py",
     "target": "Tools/fast_ai_zoom_native.py",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/beat-timed-transitions-and-effects.md",
+    "target": "Workflows/beat-timed-transitions-and-effects.md",
     "mode": "copy"
   }
 ]

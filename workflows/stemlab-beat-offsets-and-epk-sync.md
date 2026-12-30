@@ -93,3 +93,5 @@ Retain actual screenshots/video beside the explanation and verification record.
 Generated illustration is omitted here because the actual interface and encoded
 examples already demonstrate the contract. Keep models, private masters, transcripts,
 rights evidence and local coordination out of public software assets.
+
+When the reviewed source grid is available, use it for planned transition and effect positions and musical spans rather than average BPM timing. Follow [musical transition and effect authoring](beat-timed-transitions-and-effects.md). Keep source, excerpt/repeat, sample and lyric clocks distinct.

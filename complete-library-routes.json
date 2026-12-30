@@ -104,13 +104,19 @@
     "source": "skills/dance-animations-and-effects/SKILL.md",
     "target": "skill-source/dance-animations-and-effects/SKILL.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.88/skills/dance-animations-and-effects/SKILL.md"
+    "previous_source": "previous/0.1.88/skills/dance-animations-and-effects/SKILL.md",
+    "previous_sources": [
+      "previous/3d15b95-beat-timing/skills/dance-animations-and-effects/SKILL.md"
+    ]
   },
   {
     "source": "skills/dance-animations-and-effects/SKILL.md",
     "target": ".agents/skills/dance-animations-and-effects/SKILL.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.88/skills/dance-animations-and-effects/SKILL.md"
+    "previous_source": "previous/0.1.88/skills/dance-animations-and-effects/SKILL.md",
+    "previous_sources": [
+      "previous/3d15b95-beat-timing/skills/dance-animations-and-effects/SKILL.md"
+    ]
   },
   {
     "source": "skills/diagnose-rendered-video-motion/SKILL.md",
@@ -604,7 +610,8 @@
     "mode": "copy",
     "previous_source": "previous/0.1.88/skills/storyboard-lyric-videos/SKILL.md",
     "previous_sources": [
-      "previous/0.1.90/skills/storyboard-lyric-videos/SKILL.md"
+      "previous/0.1.90/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/3d15b95-beat-timing/skills/storyboard-lyric-videos/SKILL.md"
     ]
   },
   {
@@ -613,7 +620,8 @@
     "mode": "copy",
     "previous_source": "previous/0.1.88/skills/storyboard-lyric-videos/SKILL.md",
     "previous_sources": [
-      "previous/0.1.90/skills/storyboard-lyric-videos/SKILL.md"
+      "previous/0.1.90/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/3d15b95-beat-timing/skills/storyboard-lyric-videos/SKILL.md"
     ]
   },
   {
@@ -811,7 +819,8 @@
     "previous_source": "previous/0.1.88/workflows/animated-storyboards.md",
     "previous_sources": [
       "previous/0.1.89/workflows/animated-storyboards.md",
-      "previous/0.1.90/workflows/animated-storyboards.md"
+      "previous/0.1.90/workflows/animated-storyboards.md",
+      "previous/3d15b95-beat-timing/workflows/animated-storyboards.md"
     ]
   },
   {
@@ -1103,7 +1112,10 @@
     "source": "workflows/danceflow/workflows/framerudiments-complete.md",
     "target": "Workflows/danceflow/workflows/framerudiments-complete.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.88/workflows/danceflow/workflows/framerudiments-complete.md"
+    "previous_source": "previous/0.1.88/workflows/danceflow/workflows/framerudiments-complete.md",
+    "previous_sources": [
+      "previous/3d15b95-beat-timing/workflows/danceflow/workflows/framerudiments-complete.md"
+    ]
   },
   {
     "source": "workflows/danceflow/workflows/potbot-unity.md",
@@ -1225,7 +1237,8 @@
     "mode": "copy",
     "previous_source": "previous/0.1.88/workflows/framerudiments-rendering-features.md",
     "previous_sources": [
-      "previous/0.1.92/workflows/framerudiments-rendering-features.md"
+      "previous/0.1.92/workflows/framerudiments-rendering-features.md",
+      "previous/3d15b95-beat-timing/workflows/framerudiments-rendering-features.md"
     ]
   },
   {
@@ -1234,7 +1247,8 @@
     "mode": "copy",
     "previous_source": "previous/0.1.88/workflows/framerudiments-rendering.md",
     "previous_sources": [
-      "previous/0.1.92/workflows/framerudiments-rendering.md"
+      "previous/0.1.92/workflows/framerudiments-rendering.md",
+      "previous/3d15b95-beat-timing/workflows/framerudiments-rendering.md"
     ]
   },
   {
@@ -1304,7 +1318,8 @@
     "mode": "copy",
     "previous_source": "previous/0.1.88/workflows/lyric-video-storyboarding.md",
     "previous_sources": [
-      "previous/0.1.90/workflows/lyric-video-storyboarding.md"
+      "previous/0.1.90/workflows/lyric-video-storyboarding.md",
+      "previous/3d15b95-beat-timing/workflows/lyric-video-storyboarding.md"
     ]
   },
   {
@@ -1636,7 +1651,10 @@
   {
     "source": "workflows/stemlab-beat-offsets-and-epk-sync.md",
     "target": "Workflows/stemlab-beat-offsets-and-epk-sync.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": [
+      "previous/3d15b95-beat-timing/workflows/stemlab-beat-offsets-and-epk-sync.md"
+    ]
   },
   {
     "source": "workflows/stemlab-fourier-frequency-bands.md",
@@ -1779,7 +1797,8 @@
     "mode": "copy",
     "previous_source": "previous/b5e0633-fast-zoom/workflows/framerudiments-fast-ai-zoom.md",
     "previous_sources": [
-      "previous/0d253bc-native-overscan/workflows/framerudiments-fast-ai-zoom.md"
+      "previous/0d253bc-native-overscan/workflows/framerudiments-fast-ai-zoom.md",
+      "previous/3d15b95-beat-timing/workflows/framerudiments-fast-ai-zoom.md"
     ]
   },
   {
@@ -1797,7 +1816,8 @@
     "mode": "copy",
     "previous_source": "previous/b5e0633-fast-zoom/skills/render-fast-ai-zoom/SKILL.md",
     "previous_sources": [
-      "previous/0d253bc-native-overscan/skills/render-fast-ai-zoom/SKILL.md"
+      "previous/0d253bc-native-overscan/skills/render-fast-ai-zoom/SKILL.md",
+      "previous/3d15b95-beat-timing/skills/render-fast-ai-zoom/SKILL.md"
     ]
   },
   {
@@ -1806,7 +1826,8 @@
     "mode": "copy",
     "previous_source": "previous/b5e0633-fast-zoom/skills/render-fast-ai-zoom/SKILL.md",
     "previous_sources": [
-      "previous/0d253bc-native-overscan/skills/render-fast-ai-zoom/SKILL.md"
+      "previous/0d253bc-native-overscan/skills/render-fast-ai-zoom/SKILL.md",
+      "previous/3d15b95-beat-timing/skills/render-fast-ai-zoom/SKILL.md"
     ]
   },
   {
@@ -1837,6 +1858,21 @@
   {
     "source": "skills/notify-generated-output/SKILL.md",
     "target": ".agents/skills/notify-generated-output/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/beat-timed-transitions-and-effects.md",
+    "target": "Workflows/beat-timed-transitions-and-effects.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/author-beat-timed-effects/SKILL.md",
+    "target": "skill-source/author-beat-timed-effects/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/author-beat-timed-effects/SKILL.md",
+    "target": ".agents/skills/author-beat-timed-effects/SKILL.md",
     "mode": "copy"
   }
 ]

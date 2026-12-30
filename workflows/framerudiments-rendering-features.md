@@ -14,6 +14,8 @@ delivery widths. [DanceMoves](https://github.com/kieransimkin/DanceMoves) ·
 
 ## Time an editable transition to the song
 
+Prefer musical timing for all newly authored song-synchronised transitions, fades, blends, holds and effect spans, not just the optical recipe below. Follow the [musical timing contract](beat-timed-transitions-and-effects.md) and check the actual installed runtime for explicit unit support. Existing numeric timing and physical clocks are unchanged.
+
 FrameRudiments 1.10.0 has [421 editable graph recipes](https://github.com/kieransimkin/FrameRudiments/blob/v1.10.0/docs/optical.md#editable-graph-library), including 71 transitions. Install the `effect_graph` extra. Use the catalogue to choose a recipe and inspect its required image inputs.
 
 ```python

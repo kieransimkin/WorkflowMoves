@@ -10,6 +10,8 @@ preflights. A guide is not a running render.
 
 ## Select before generating or encoding
 
+For a musical zoom, author push, apex hold and pull in beats or integral ticks/pips using the actual StemLab grid/phase, then resolve exact encoded boundary frames for the selector. Follow [musical timing](beat-timed-transitions-and-effects.md); retain physical shutter/exposure and focus-return intervals and continuous coverage unchanged. Do not guess tempo or override an explicit clock duration.
+
 Run the installed read-only standard-library selector against the authored
 camera timing. For example a 60 fps two-second push, 12-frame hold and
 two-second return from 1× to 131072×:

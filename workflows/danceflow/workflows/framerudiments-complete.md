@@ -109,3 +109,5 @@ Keep weights and model-specific caches in the owning project's ignored `models/`
 - **Variable tempo alters lyrics or a recording drifts.** Check source/excerpt/output/phase mapping. Only procedural motion follows corrected phase; source audio, lyrics/cues and captured native recordings retain their original clocks.
 - **Semantic captions describe rotation from a still image.** Use PixelCue temporal measurements plus PrismMoves' bounded representative-frame route. Sparse/failed evidence stays limited; model language is a hypothesis.
 - **A prototype appears only on main.** Keep it explicitly developmental. The release baseline above includes authoring/compositing guides but does not include the later controlled-audio-response prototype; verify its own subsequent release before using it as a stable route.
+
+For new authored music-synchronised transitions and effects prefer beat spans and positions on the actual source/excerpt grid. Follow the [musical timing contract](../../beat-timed-transitions-and-effects.md); retain existing numeric/frozen and physical clocks.

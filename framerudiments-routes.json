@@ -12,7 +12,8 @@
       "previous/0.1.78/workflows/framerudiments-rendering.md",
       "previous/0.1.81/workflows/framerudiments-rendering.md",
       "previous/0.1.82/workflows/framerudiments-rendering.md",
-      "previous/0.1.92/workflows/framerudiments-rendering.md"
+      "previous/0.1.92/workflows/framerudiments-rendering.md",
+      "previous/3d15b95-beat-timing/workflows/framerudiments-rendering.md"
     ],
     "previous_source": "previous/0.1.88/workflows/framerudiments-rendering.md"
   },
@@ -129,5 +130,10 @@
       "previous/0.1.88/tools/FrameRudiments.ps1",
       "previous/0.1.92/tools/FrameRudiments.ps1"
     ]
+  },
+  {
+    "source": "workflows/beat-timed-transitions-and-effects.md",
+    "target": "Workflows/beat-timed-transitions-and-effects.md",
+    "mode": "copy"
   }
 ]

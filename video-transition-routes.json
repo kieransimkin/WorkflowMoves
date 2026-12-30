@@ -10,7 +10,8 @@
       "previous/0.1.87/local-adopted/workflows/animated-storyboards.md",
       "previous/0.1.88/workflows/animated-storyboards.md",
       "previous/0.1.88/local-adopted/Workflows/animated-storyboards.md",
-      "previous/0.1.89/workflows/animated-storyboards.md"
+      "previous/0.1.89/workflows/animated-storyboards.md",
+      "previous/3d15b95-beat-timing/workflows/animated-storyboards.md"
     ],
     "previous_source": "previous/0.1.90/workflows/animated-storyboards.md"
   },
@@ -30,7 +31,8 @@
       "previous/0.1.82/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.86/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.87/skills/storyboard-lyric-videos/SKILL.md",
-      "previous/0.1.88/skills/storyboard-lyric-videos/SKILL.md"
+      "previous/0.1.88/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/3d15b95-beat-timing/skills/storyboard-lyric-videos/SKILL.md"
     ],
     "previous_source": "previous/0.1.90/skills/storyboard-lyric-videos/SKILL.md"
   },
@@ -69,7 +71,8 @@
       "previous/0.1.82/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.86/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.87/skills/storyboard-lyric-videos/SKILL.md",
-      "previous/0.1.88/skills/storyboard-lyric-videos/SKILL.md"
+      "previous/0.1.88/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/3d15b95-beat-timing/skills/storyboard-lyric-videos/SKILL.md"
     ],
     "previous_source": "previous/0.1.90/skills/storyboard-lyric-videos/SKILL.md"
   },
@@ -115,7 +118,10 @@
     "mode": "insert",
     "anchor": "## Choose rendering and visualisation features",
     "identity": "### Preflight scene and lyric transitions",
-    "previous_source": "previous/0.1.86/fragments/video-transition-preflight.md"
+    "previous_source": "previous/0.1.86/fragments/video-transition-preflight.md",
+    "previous_sources": [
+      "previous/3d15b95-beat-timing/fragments/video-transition-preflight.md"
+    ]
   },
   {
     "source": "workflows/lyric-video-storyboarding.md",
@@ -124,7 +130,8 @@
     "previous_sources": [
       "previous/0.1.86/workflows/lyric-video-storyboarding.md",
       "previous/0.1.87/workflows/lyric-video-storyboarding.md",
-      "previous/0.1.88/workflows/lyric-video-storyboarding.md"
+      "previous/0.1.88/workflows/lyric-video-storyboarding.md",
+      "previous/3d15b95-beat-timing/workflows/lyric-video-storyboarding.md"
     ],
     "previous_source": "previous/0.1.90/workflows/lyric-video-storyboarding.md"
   },
@@ -136,6 +143,11 @@
   {
     "target": "Workflows/media/global-line-demo.mp4",
     "source": "workflows/media/global-line-demo.mp4",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/beat-timed-transitions-and-effects.md",
+    "target": "Workflows/beat-timed-transitions-and-effects.md",
     "mode": "copy"
   }
 ]

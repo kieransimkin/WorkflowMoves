@@ -26,6 +26,8 @@ These are portable procedures. Supply the project's identities, original media, 
 
 ## Skills
 
+- [author-beat-timed-effects](../skills/author-beat-timed-effects/SKILL.md)
+
 - [notify-generated-output](../skills/notify-generated-output/SKILL.md)
 
 - [animate-sprite-rig](../skills/animate-sprite-rig/SKILL.md)
@@ -53,6 +55,8 @@ These are portable procedures. Supply the project's identities, original media, 
 - [wordpress-epk-publisher](../skills/wordpress-epk-publisher/SKILL.md)
 
 ## Workflows
+
+- [Author beat-timed transitions and effects](../workflows/beat-timed-transitions-and-effects.md)
 
 - [Deliver generated outputs through VibeFlow](../workflows/generated-output-notifications.md)
 

@@ -347,13 +347,19 @@
     "target": "skill-source/dance-animations-and-effects/SKILL.md",
     "source": "skills/dance-animations-and-effects/SKILL.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.88/skills/dance-animations-and-effects/SKILL.md"
+    "previous_source": "previous/0.1.88/skills/dance-animations-and-effects/SKILL.md",
+    "previous_sources": [
+      "previous/3d15b95-beat-timing/skills/dance-animations-and-effects/SKILL.md"
+    ]
   },
   {
     "target": ".agents/skills/dance-animations-and-effects/SKILL.md",
     "source": "skills/dance-animations-and-effects/SKILL.md",
     "mode": "copy",
-    "previous_source": "previous/0.1.88/skills/dance-animations-and-effects/SKILL.md"
+    "previous_source": "previous/0.1.88/skills/dance-animations-and-effects/SKILL.md",
+    "previous_sources": [
+      "previous/3d15b95-beat-timing/skills/dance-animations-and-effects/SKILL.md"
+    ]
   },
   {
     "target": "skill-source/epk-effect-test-harness/SKILL.md",
@@ -875,6 +881,21 @@
   {
     "source": "skills/notify-generated-output/SKILL.md",
     "target": ".agents/skills/notify-generated-output/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "workflows/beat-timed-transitions-and-effects.md",
+    "target": "Workflows/beat-timed-transitions-and-effects.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/author-beat-timed-effects/SKILL.md",
+    "target": "skill-source/author-beat-timed-effects/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/author-beat-timed-effects/SKILL.md",
+    "target": ".agents/skills/author-beat-timed-effects/SKILL.md",
     "mode": "copy"
   }
 ]

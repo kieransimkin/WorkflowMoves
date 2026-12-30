@@ -7,7 +7,8 @@
       "previous/0.1.73/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.78/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/SKILL.md",
-      "previous/0.1.79/skills/storyboard-lyric-videos/SKILL.md"
+      "previous/0.1.79/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/3d15b95-beat-timing/skills/storyboard-lyric-videos/SKILL.md"
     ],
     "previous_source": "previous/0.1.90/skills/storyboard-lyric-videos/SKILL.md"
   },
@@ -19,7 +20,8 @@
       "previous/0.1.73/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.78/skills/storyboard-lyric-videos/SKILL.md",
       "previous/0.1.78/local-adopted/skills/storyboard-lyric-videos/SKILL.md",
-      "previous/0.1.79/skills/storyboard-lyric-videos/SKILL.md"
+      "previous/0.1.79/skills/storyboard-lyric-videos/SKILL.md",
+      "previous/3d15b95-beat-timing/skills/storyboard-lyric-videos/SKILL.md"
     ],
     "previous_source": "previous/0.1.90/skills/storyboard-lyric-videos/SKILL.md"
   },
@@ -72,7 +74,8 @@
       "previous/0.1.78/workflows/lyric-video-storyboarding.md",
       "previous/0.1.78/local-adopted/workflows/lyric-video-storyboarding.md",
       "previous/0.1.79/workflows/lyric-video-storyboarding.md",
-      "previous/0.1.81/workflows/lyric-video-storyboarding.md"
+      "previous/0.1.81/workflows/lyric-video-storyboarding.md",
+      "previous/3d15b95-beat-timing/workflows/lyric-video-storyboarding.md"
     ],
     "previous_source": "previous/0.1.90/workflows/lyric-video-storyboarding.md"
   },
@@ -113,5 +116,10 @@
     "mode": "insert",
     "anchor": "## Choose rendering and visualisation features",
     "identity": "## Generate lyric containers and style editable words"
+  },
+  {
+    "source": "workflows/beat-timed-transitions-and-effects.md",
+    "target": "Workflows/beat-timed-transitions-and-effects.md",
+    "mode": "copy"
   }
 ]

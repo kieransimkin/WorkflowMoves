@@ -18,7 +18,8 @@ MANIFEST = "fast-ai-zoom-routes.json"
 class FastAIZoom(unittest.TestCase):
     def test_default_and_complete_discovery_install_real_selector(self):
         rows = json.loads((ROOT / MANIFEST).read_text(encoding="utf-8"))
-        self.assertEqual(len(rows), 6)
+        self.assertEqual(len(rows), 7)
+        self.assertIn("workflows/beat-timed-transitions-and-effects.md", {r["source"] for r in rows})
         for name in ("routes.json", "complete-library-routes.json"):
             routes = json.loads((ROOT / name).read_text(encoding="utf-8"))
             for row in rows:

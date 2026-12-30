@@ -2,6 +2,8 @@
 
 ## Name every transition before rendering
 
+For new music-synchronised boundaries, author the start and span in beats, integral ticks or pips against the reviewed source/excerpt clock. Use the [musical timing contract](beat-timed-transitions-and-effects.md) to resolve actual frame boundaries; preserve lyric onsets and explicitly clock-timed or frozen treatments.
+
 Give every boundary a transition type, including changes inside a shot. Cover the opening and closing titles, credits, scene, camera, movement, direction reversals, props, overlays, lyric text, card, gaps, effect tails and loop seam. Record the outgoing and incoming IDs, layer, source cue, first and last output frames, type, duration and end state. A continuous move or steady hold is a valid named choice. A shared treatment must resolve to a type for every occurrence.
 
 No hard cuts unless specifically designed in the storyboard. For each hard cut mark the exact occurrence as deliberate, give its frame and creative reason, and identify the layers that change instantly. A generic cut preset, a missing type, a short gap or a zero-duration fallback never grants permission. If a handoff is unspecified or a transition cannot fit, revise the board before rendering. Preserve lyric onsets and clears by fitting fades within the permitted intervals.

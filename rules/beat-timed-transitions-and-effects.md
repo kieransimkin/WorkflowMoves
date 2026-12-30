@@ -1,0 +1,3 @@
+## Author musical transitions and effects in beat units
+
+For new music-synchronised transitions, effects, blends, fades, holds, cues and camera boundaries, follow `Workflows/beat-timed-transitions-and-effects.md`. Prefer beats, integral 16 ticks or 64 pips per beat (not MIDI PPQ) when BPM or a reliable beat map is known; prefer the exact source-bound variable StemLab grid with an explicit source/excerpt/repeat anchor. Use one explicit unit per value, resolve actual endpoints and preserve existing authored numeric/frozen jobs, explicitly requested clock durations and physical shutter, measured and resource clocks. Do not guess BPM or phase or claim unsupported native fields; check the actual installed runtime, then verify rendered boundaries.

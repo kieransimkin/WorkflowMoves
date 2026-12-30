@@ -50,8 +50,10 @@ class FrameRuntimeUpgrade(unittest.TestCase):
         release = json.loads((ROOT / "workflows/danceflow/releases.json").read_text(
             encoding="utf-8"))["framerudiments"]
         version = release["tag"].removeprefix("v")
-        scoped = {row["source"]: row for row in self.rows}
+        scoped = {row["source"]: row for row in self.rows if row.get("previous_source")}
         self.assertEqual(len(scoped), 9)
+        additive = [row for row in self.rows if not row.get("previous_source")]
+        self.assertEqual([row["source"] for row in additive], ["workflows/beat-timed-transitions-and-effects.md"])
         for source, row in scoped.items():
             content = (ROOT / source).read_text(encoding="utf-8")
             self.assertIn(version, content, source)
@@ -71,7 +73,7 @@ class FrameRuntimeUpgrade(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             before = {root / row["target"]: (ROOT / row["previous_source"]).read_bytes()
-                      for row in self.rows}
+                      for row in self.rows if row.get("previous_source")}
             for target, data in before.items():
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_bytes(data)
@@ -86,6 +88,7 @@ class FrameRuntimeUpgrade(unittest.TestCase):
             self.assertTrue(launcher.read_bytes().endswith(b"# project-specific work cache\n"))
             launcher.write_bytes(before[launcher])
             self.assertEqual({path: path.read_bytes() for path in before}, before)
+            self.assertFalse((root / "Workflows/beat-timed-transitions-and-effects.md").exists())
 
             install.install(root, ROOT, manifest=MANIFEST)
             for row in self.rows:

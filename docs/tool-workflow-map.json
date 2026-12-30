@@ -15,7 +15,8 @@
         "workflows/stemlab-loop-audition-packaging.md",
         "workflows/stemlab-project-runtime.md",
         "workflows/stemlab-radio-edit-workflow.md",
-        "workflows/generated-output-notifications.md"
+        "workflows/generated-output-notifications.md",
+        "workflows/beat-timed-transitions-and-effects.md"
       ],
       "task": "Analyse selected audio/MIDI evidence or edit supported timing lanes",
       "inputs": [
@@ -46,7 +47,8 @@
         "workflows/stemlab-audio-motion-recordings.md",
         "workflows/potbot-unity-integration.md",
         "workflows/offline-native-dancerudiments-sprites.md",
-        "workflows/body-fragment-sprites.md"
+        "workflows/body-fragment-sprites.md",
+        "workflows/beat-timed-transitions-and-effects.md"
       ],
       "task": "Select native movement or prepare a finite, typed rig recording",
       "inputs": [
@@ -85,7 +87,8 @@
         "workflows/prepare-video-4k60.md",
         "workflows/body-fragment-sprites.md",
         "workflows/SHORT-FORM-VIDEO-WORKFLOW.md",
-        "workflows/generated-output-notifications.md"
+        "workflows/generated-output-notifications.md",
+        "workflows/beat-timed-transitions-and-effects.md"
       ],
       "task": "Author animated native storyboards and compose deterministic offline videos or bounded preset experiments",
       "inputs": [
@@ -120,7 +123,8 @@
         "workflows/epk-mobile-motion.md",
         "workflows/epk-evidence-gate.md",
         "workflows/dancemoves-audio-recording-playback.md",
-        "workflows/epk-pointer-regression.md"
+        "workflows/epk-pointer-regression.md",
+        "workflows/beat-timed-transitions-and-effects.md"
       ],
       "task": "Attach live web effects to a verified playback/input owner",
       "inputs": [
@@ -362,7 +366,8 @@
         "workflows/cyclic-event-keyword-planning.md",
         "workflows/lyric-video-storyboarding.md",
         "workflows/shorts-performance-learning.md",
-        "workflows/generated-output-notifications.md"
+        "workflows/generated-output-notifications.md",
+        "workflows/beat-timed-transitions-and-effects.md"
       ],
       "task": "Propagate reviewed shared lessons without replacing project instructions",
       "inputs": [
@@ -491,7 +496,8 @@
         "workflows/ecosystem-tool-workflows.md",
         "workflows/scheduled-danceflow-tool-use.md",
         "workflows/potbot-unity-integration.md",
-        "workflows/generated-output-notifications.md"
+        "workflows/generated-output-notifications.md",
+        "workflows/beat-timed-transitions-and-effects.md"
       ],
       "task": "Discover useful components and compose their supported contracts",
       "inputs": [
