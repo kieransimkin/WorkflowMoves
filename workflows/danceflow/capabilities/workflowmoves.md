@@ -6,6 +6,10 @@ The [bounded discovery workflow](../../skill-workflow-discovery.md) and scanner 
 
 The [direct scheduling workflow](../../direct-social-scheduling.md) now has a focused skill and recovery contract for interrupted tabs, framework-controlled input persistence, media-processing completion, fresh native queue readback and verified tab cleanup. These additions preserve separate preparation, upload, schedule, publication and public-playback evidence states and grant no account/publication authority.
 
+## Generated output notifications
+
+Discover [the generated-output delivery contract](../../generated-output-notifications.md) before every new deliverable. Use actual native producer sockets where supported and the fresh-output adapter only for non-notifying generators; check exact receiver acknowledgement separately from popup observation.
+
 ## Previous recurring-event integration
 
 # WorkflowMoves 0.1.46: recurring-event publication planning

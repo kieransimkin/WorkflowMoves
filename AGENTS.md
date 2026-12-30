@@ -40,6 +40,10 @@ frozen jobs, raw model depths,
 timing and prompts; any alternate artist-approved path requires separate
 actual evidence, never automatic fallback.
 
+## Deliver generated outputs without duplicate notifications
+
+For every new user-facing output, follow `Workflows/generated-output-notifications.md`: use the owning native producer when it supports notifications; for a non-notifying generator use the installed fresh-output adapter with explicitly declared final paths. Keep producer sockets active even when headless tray autostart is suppressed. Do not re-emit native outputs, inputs, old jobs, validation/dry runs or scratch. Verify the actual producer/receiver registry compatibility and final asset receipt; popup visibility requires desktop observation. Do not restart or start another tray merely to repair delivery.
+
 ## Preflight temporary-directory access
 
 Before any long, costly, model-backed, media-rendering, build, test, packaging or release command that creates private or atomic temporary directories, run a disposable preflight with the exact runtime, user or sandbox, and intended output parent. The probe must create a unique directory, write and read a file, atomically rename it, then remove the file and directory.

@@ -1,0 +1,3 @@
+## Deliver generated outputs without duplicate notifications
+
+For every new user-facing output, follow `Workflows/generated-output-notifications.md`: use the owning native producer when it supports notifications; for a non-notifying generator use the installed fresh-output adapter with explicitly declared final paths. Keep producer sockets active even when headless tray autostart is suppressed. Do not re-emit native outputs, inputs, old jobs, validation/dry runs or scratch. Verify the actual producer/receiver registry compatibility and final asset receipt; popup visibility requires desktop observation. Do not restart or start another tray merely to repair delivery.

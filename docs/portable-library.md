@@ -26,6 +26,8 @@ These are portable procedures. Supply the project's identities, original media, 
 
 ## Skills
 
+- [notify-generated-output](../skills/notify-generated-output/SKILL.md)
+
 - [animate-sprite-rig](../skills/animate-sprite-rig/SKILL.md)
 - [apply-author-voice](../skills/apply-author-voice/SKILL.md)
 - [automation-scheduling](../skills/automation-scheduling/SKILL.md)
@@ -51,6 +53,8 @@ These are portable procedures. Supply the project's identities, original media, 
 - [wordpress-epk-publisher](../skills/wordpress-epk-publisher/SKILL.md)
 
 ## Workflows
+
+- [Deliver generated outputs through VibeFlow](../workflows/generated-output-notifications.md)
 
 - [Animate sprites from native movement](../workflows/offline-native-dancerudiments-sprites.md)
 - [Archive public coverage](../workflows/VERIFIED-COVERAGE-EPK-ARCHIVE.md)

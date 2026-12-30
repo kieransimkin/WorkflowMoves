@@ -14,7 +14,8 @@
         "workflows/stemlab-lyric-fusion.md",
         "workflows/stemlab-loop-audition-packaging.md",
         "workflows/stemlab-project-runtime.md",
-        "workflows/stemlab-radio-edit-workflow.md"
+        "workflows/stemlab-radio-edit-workflow.md",
+        "workflows/generated-output-notifications.md"
       ],
       "task": "Analyse selected audio/MIDI evidence or edit supported timing lanes",
       "inputs": [
@@ -83,7 +84,8 @@
         "workflows/framerudiments-production-handoffs.md",
         "workflows/prepare-video-4k60.md",
         "workflows/body-fragment-sprites.md",
-        "workflows/SHORT-FORM-VIDEO-WORKFLOW.md"
+        "workflows/SHORT-FORM-VIDEO-WORKFLOW.md",
+        "workflows/generated-output-notifications.md"
       ],
       "task": "Author animated native storyboards and compose deterministic offline videos or bounded preset experiments",
       "inputs": [
@@ -173,7 +175,8 @@
       "workflows": [
         "workflows/ecosystem-tool-workflows.md",
         "workflows/prepare-video-4k60.md",
-        "workflows/body-fragment-sprites.md"
+        "workflows/body-fragment-sprites.md",
+        "workflows/generated-output-notifications.md"
       ],
       "task": "Prepare a reviewed upscale or bounded refinement comparison",
       "inputs": [
@@ -358,7 +361,8 @@
         "workflows/tool-development-lessons.md",
         "workflows/cyclic-event-keyword-planning.md",
         "workflows/lyric-video-storyboarding.md",
-        "workflows/shorts-performance-learning.md"
+        "workflows/shorts-performance-learning.md",
+        "workflows/generated-output-notifications.md"
       ],
       "task": "Propagate reviewed shared lessons without replacing project instructions",
       "inputs": [
@@ -486,7 +490,8 @@
       "workflows": [
         "workflows/ecosystem-tool-workflows.md",
         "workflows/scheduled-danceflow-tool-use.md",
-        "workflows/potbot-unity-integration.md"
+        "workflows/potbot-unity-integration.md",
+        "workflows/generated-output-notifications.md"
       ],
       "task": "Discover useful components and compose their supported contracts",
       "inputs": [

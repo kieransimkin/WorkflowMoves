@@ -1292,5 +1292,32 @@
     "source": "tools/fast_ai_zoom_native.py",
     "target": "Tools/fast_ai_zoom_native.py",
     "mode": "copy"
+  },
+  {
+    "source": "workflows/generated-output-notifications.md",
+    "target": "Workflows/generated-output-notifications.md",
+    "mode": "copy"
+  },
+  {
+    "source": "tools/notify_generated_outputs.py",
+    "target": "Tools/WorkflowMoves/notify_generated_outputs.py",
+    "mode": "copy"
+  },
+  {
+    "source": "rules/generated-output-notifications.md",
+    "target": "AGENTS.md",
+    "mode": "insert",
+    "anchor": "## Preflight temporary-directory access",
+    "identity": "## Deliver generated outputs without duplicate notifications"
+  },
+  {
+    "source": "skills/notify-generated-output/SKILL.md",
+    "target": "skill-source/notify-generated-output/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/notify-generated-output/SKILL.md",
+    "target": ".agents/skills/notify-generated-output/SKILL.md",
+    "mode": "copy"
   }
 ]

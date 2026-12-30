@@ -856,5 +856,25 @@
     "target": ".agents/skills/evolink-media-generation/references/api.md",
     "source": "skills/evolink-media-generation/references/api.md",
     "mode": "copy"
+  },
+  {
+    "source": "workflows/generated-output-notifications.md",
+    "target": "Workflows/generated-output-notifications.md",
+    "mode": "copy"
+  },
+  {
+    "source": "tools/notify_generated_outputs.py",
+    "target": "Tools/WorkflowMoves/notify_generated_outputs.py",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/notify-generated-output/SKILL.md",
+    "target": "skill-source/notify-generated-output/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/notify-generated-output/SKILL.md",
+    "target": ".agents/skills/notify-generated-output/SKILL.md",
+    "mode": "copy"
   }
 ]

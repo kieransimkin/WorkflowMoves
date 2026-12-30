@@ -469,3 +469,7 @@ Workflow and package hashes therefore do not depend on `core.autocrlf`.
 
 This repository-byte policy has no interface whose screenshot or video would add
 verification value. `git ls-files --eol`, workflow coverage and CI are the evidence.
+
+## Generated output notifications
+
+Follow [the generated-output delivery contract](workflows/generated-output-notifications.md) for all new deliverables. Use native producer IPC where supported; the installed WorkflowMoves fresh-output adapter covers non-notifying generators. Preview `python install.py --root WORKSPACE --routes generated-output-notification-routes.json --check`, review its additive changes, apply and repeat the preview. No tray startup, runtime installation or historical replay.
