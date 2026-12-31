@@ -211,12 +211,12 @@ class FastAIZoom(unittest.TestCase):
                    "nominal_bounds":[.49609375,.49609375,.0078125,.0078125],
                    "output_size":[128,128],"nominal_crop":[32,32,96,96]}
             report={"version":"test-only","module":"test-only","module_path":"test-only",
-                    "module_sha256":"a"*64,"geometry":shape}
+                    "module_sha256":"a"*64,"geometry":shape,"fast_defaults":True}
             def fake(argv, **kwargs):
                 if "-c" in argv:
                     return subprocess.CompletedProcess(argv,0,native.MARKER+json.dumps(report)+"\n","")
                 if "--help" in argv:
-                    flags="--parent-zoom --parent-bounds --turbo-root --dry-run --resume --max-new-tiles --structure-prompt --detail-prompt --detail-tile --detail-overlap --nominal-size --doublings camera_manifest"
+                    flags="--parent-zoom --parent-bounds --turbo-root --dry-run --resume --max-new-tiles --structure-prompt --detail-prompt --detail-tile --detail-overlap --nominal-size --doublings camera_manifest --output-size --supersample --bpm --push-beats --hold-pips --pull-ticks"
                     return subprocess.CompletedProcess(argv,0,flags,"")
                 if "plan" in argv: value={"schema":native.FR_PLAN,"depths":[]}
                 elif "prove" in argv: value={"schema":native.FR_COVERAGE,"geometry_only":True,"full_viewport_coverage":True}
@@ -230,6 +230,12 @@ class FastAIZoom(unittest.TestCase):
                 compatible=native.discover("rm-python","fr-python")
                 self.assertTrue(compatible["available"])
                 self.assertTrue(compatible["geometry_compatible"])
+                self.assertTrue(compatible["fast_defaults_available"])
+                self.assertIn("fast-overscan-plan", native.commands(compatible)["fast_defaults"]["raster_layout"])
+                self.assertIn("fast-plan", native.commands(compatible)["fast_defaults"]["camera_plan"])
+                self.assertFalse(native.commands(compatible)["fast_defaults"]["resource_admission_checked"])
+                old = copy.deepcopy(compatible); old["fast_defaults_available"] = False
+                self.assertIsNone(native.commands(old)["fast_defaults"])
                 self.assertFalse(compatible["model_admission_checked"])
                 requests=native.commands(compatible)
                 self.assertEqual(requests["plan"][:4],["fr-python","-B","-m",native.FR_MODULE])
@@ -339,7 +345,7 @@ class FastAIZoom(unittest.TestCase):
                     self.assertTrue(result["ready_for_render_preflight"])
                     self.assertFalse(result["model_admission_checked"])
                     self.assertEqual(result["frame_count"],4)
-                    invoke.assert_called_once_with(native_status,camera_path)
+                    invoke.assert_called_once_with(native_status,camera_path.resolve())
                     bad=copy.deepcopy(coverage);bad["frames"].pop()
                     with patch.object(native,"native_camera_proof",return_value=bad):
                         with self.assertRaisesRegex(ValueError,"stale or incomplete"):

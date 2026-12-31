@@ -19,7 +19,14 @@ description: Discover and reuse the fast AI zoom workflow for fast, rapid, twice
    Stop on missing features; do not install packages or run a legacy wrapper.
    The selector emits actual native CLI/API contracts and can perform only
    geometry-only native plan/dry-run/prove. Record the result with the preflight;
-   preserve frozen jobs and explicit author overrides.
+   preserve frozen jobs and explicit author overrides. For new unclocked
+   fast shots use `native_runtime.fast_defaults_available` and the reported
+   `native_commands.fast_defaults` when the actual installed APIs expose them:
+   real native source layout, four beats in/half-beat hold/four beats out for
+   a justified musical clock (2s/.2s/2s only when tempo is unknown), 2x whole-
+   viewport supersampling then one Lanczos downsample. Authored timing and
+   explicit output size override defaults. Missing capability or exceeded
+   generation limits are named holds, not fallback or production proof.
 3. Generate each new child from the accepted central crop of its unblended
    parent: 2× **linear world overscan**, genuine 3072² for a nominal 1536².
    Use whole-field SD1.5 Canny ControlNet with its compatible base and checker,

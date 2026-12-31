@@ -1269,6 +1269,7 @@
     "mode": "copy",
     "previous_source": "previous/b5e0633-fast-zoom/workflows/framerudiments-fast-ai-zoom.md",
     "previous_sources": [
+      "previous/39d627e-native-fast-defaults/workflows/framerudiments-fast-ai-zoom.md",
       "previous/0d253bc-native-overscan/workflows/framerudiments-fast-ai-zoom.md",
       "previous/3d15b95-beat-timing/workflows/framerudiments-fast-ai-zoom.md"
     ]
@@ -1288,6 +1289,7 @@
     "mode": "copy",
     "previous_source": "previous/b5e0633-fast-zoom/skills/render-fast-ai-zoom/SKILL.md",
     "previous_sources": [
+      "previous/39d627e-native-fast-defaults/skills/render-fast-ai-zoom/SKILL.md",
       "previous/54200eb-native-notification-preflight/skills/render-fast-ai-zoom/SKILL.md",
       "previous/0d253bc-native-overscan/skills/render-fast-ai-zoom/SKILL.md",
       "previous/3d15b95-beat-timing/skills/render-fast-ai-zoom/SKILL.md"
@@ -1299,6 +1301,7 @@
     "mode": "copy",
     "previous_source": "previous/b5e0633-fast-zoom/skills/render-fast-ai-zoom/SKILL.md",
     "previous_sources": [
+      "previous/39d627e-native-fast-defaults/skills/render-fast-ai-zoom/SKILL.md",
       "previous/54200eb-native-notification-preflight/skills/render-fast-ai-zoom/SKILL.md",
       "previous/0d253bc-native-overscan/skills/render-fast-ai-zoom/SKILL.md",
       "previous/3d15b95-beat-timing/skills/render-fast-ai-zoom/SKILL.md"
@@ -1313,7 +1316,7 @@
     "source": "tools/fast_ai_zoom_native.py",
     "target": "Tools/fast_ai_zoom_native.py",
     "mode": "copy",
-    "previous_sources": ["previous/6c63fc2-native-turbo-provenance/tools/fast_ai_zoom_native.py"]
+    "previous_sources": ["previous/39d627e-native-fast-defaults/tools/fast_ai_zoom_native.py", "previous/6c63fc2-native-turbo-provenance/tools/fast_ai_zoom_native.py"]
   },
   {
     "source": "workflows/generated-output-notifications.md",

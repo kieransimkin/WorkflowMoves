@@ -210,6 +210,44 @@ A deliberate creative alternate explicitly records the artist's reason
 with `--fallback-reason` and remains not-ready pending separate actual
 evidence; never fall back automatically.
 
+## Native fast-shot default entrypoints (when actually available)
+
+For new fast shots without authored boundaries, prefer the verified native default capability:
+`RasterMoves fast-overscan-plan` plans the real source-aspect nominal parent,
+2x linear viewport supersampling, and entire next overscan layer. The
+`FrameRudiments ... fast-plan` geometry-only route chooses four beats push,
+half a beat at the apex (32 pips, 8 ticks), and four beats pull when a justified
+BPM or verified beat grid exists. Supply the source-bound musical clock or
+explicit `--bpm`; no phase or tempo is invented. Only with unknown BPM/grid
+use the fallback 2-second push, 200 ms hold and 2-second pull (253 endpoint-
+inclusive samples at 60fps). A very slow beat can give a hold over 500 ms;
+author a shorter explicit hold if needed rather than silently truncating timing.
+The route uses eased log-depth motion with a short raised-cosine velocity ramp, no spiral,
+and registered full-viewport joins with the existing physical exposure.
+Use `OverscanCompositor.prepare_fast_camera` and `render_fast_prepared` to
+sample the actual complete viewport at twice final output size and perform
+one Lanczos downsample. The actual final dimensions are always authored;
+there is no low-resolution preview dimension baked into the production default.
+Explicit camera/clock/supersampling choices and existing saved projects keep
+their authored settings. For a variable tempo use the source-bound `MusicalTiming`
+API. Explicit musical beat/tick/pip durations or intentionally authored clock
+values override defaults. Do not re-interpret existing fixed frame durations.
+
+Use the selector's `native_runtime.fast_defaults_available` and
+`native_commands.fast_defaults` only after the actual runtime and its CLI
+features are discovered. These features were developed as source changes;
+a package version, pending PR or geometry-only proof does not establish
+installed availability, received pixels, visual approval, or production
+resource capacity. `fast-overscan-plan` reports whether its planned full
+layer stays within the existing generation pixel cap; do not silently raise
+that cap, substitute a simple resize, or claim a 4K/8K render passed. A source
+or previously accepted crop must actually satisfy native geometry before use.
+Keep verified native model/structure/detail settings and the legacy explicit
+route intact. A static projective material hierarchy or new prompt/structure
+ramp is a separate generation method and needs its own actual full-depth
+visual/motion/quality proof before becoming a default. Missing new APIs are
+reported as pending rather than quietly claiming the old path uses them.
+
 ## Verify the rapid move
 
 Review the exact encoded 60 fps crossing and return with local detail, not
