@@ -218,6 +218,147 @@ def compatibility(producer_python, tray_registry=None):
         report["status"] = "same_registry_not_delivery_proof"
     return report
 
+
+class AcceptedCheckpointObserver:
+    """Notification-only observer for a current, non-notifying native controller.
+
+    The owner supplies its schema-specific read-only verifier, returning a
+    contiguous prefix of exact accepted receipts. This utility never decides
+    approval, generates imagery, scans arbitrary paths or replays a missed
+    event. The receiver's persistent cursor, not a queued send, is authoritative.
+    """
+    def __init__(self, *, producer, kind, subject, plan, plan_sha256, maximum,
+                 verify, history_db, journal, moves, cues):
+        if producer.lower() not in NATIVE or not re.fullmatch(r"[a-f0-9]{64}", plan_sha256):
+            raise ValueError("Explicit native owner and immutable plan SHA required")
+        if type(maximum) is not int or not 1 <= maximum <= 10000:
+            raise ValueError("Invalid checkpoint count")
+        self.producer, self.kind, self.subject = producer, kind, subject
+        self.plan, self.plan_sha, self.maximum = Path(plan), plan_sha256, maximum
+        self.verify, self.history_db, self.journal = verify, Path(history_db), Path(journal)
+        self.moves, self.cues = moves, cues
+        self.update_id = hashlib.sha256((plan_sha256 + ":" + producer + ":" + kind).encode()).hexdigest()[:32]
+        self.receipts = []
+
+    def _db(self):
+        import sqlite3
+        from contextlib import closing
+        if self.history_db.is_symlink() or not self.history_db.is_file():
+            raise ValueError("Actual tray history unavailable")
+        return closing(sqlite3.connect(self.history_db.absolute().as_uri() + "?mode=ro", uri=True, timeout=2))
+
+    def cursor(self):
+        with self._db() as db:
+            return db.execute("SELECT revision,event_id,metadata FROM cue_progress WHERE producer=? AND kind=? AND update_id=?",
+                              (self.producer, self.kind, self.update_id)).fetchone()
+
+    def _verified_prefix(self):
+        if output_identity(self.plan)["sha256"] != self.plan_sha:
+            raise ValueError("Immutable checkpoint plan changed")
+        rows = list(self.verify())
+        if len(rows) > self.maximum:
+            raise ValueError("Too many accepted checkpoints")
+        hashes = []
+        for i, row in enumerate(rows, 1):
+            if row.get("accepted") is not True or row.get("ordinal") != i or row.get("plan_sha256") != self.plan_sha:
+                raise ValueError("Checkpoint verifier did not return a contiguous accepted prefix")
+            if output_identity(Path(row["receipt_path"]))["sha256"] != row["receipt_sha256"]:
+                raise ValueError("Accepted checkpoint receipt changed")
+            hashes.append(row["receipt_sha256"])
+        if hashes[:len(self.receipts)] != self.receipts:
+            raise ValueError("Previously accepted prefix changed")
+        self.receipts = hashes
+        return rows
+
+    def _preview(self, row, service):
+        if not row.get("preview_path"):
+            return "not_requested"
+        path = Path(row["preview_path"])
+        if output_identity(path)["sha256"] != row.get("preview_sha256"):
+            raise ValueError("Accepted preview changed")
+        if not service.interested.wait(3):
+            return "no_bitmap_subscriber"
+        from PIL import Image
+        with Image.open(path) as image:
+            if image.mode not in ("RGB", "RGBA") or image.width * image.height > 2_000_000:
+                raise ValueError("Preview must be an already bounded accepted image")
+            self.moves.publish_bitmap(image, "preview", producer=self.producer,
+                stream=self.update_id, frame_index=row["ordinal"], phase="checkpoint-accepted")
+        with self._db() as db:
+            stored = db.execute("SELECT id FROM frames WHERE instance_id=? AND stage='preview' AND json_extract(metadata,'$.stream')=? AND json_extract(metadata,'$.frame_index')=?",
+                                (service.instance_id, self.update_id, row["ordinal"])).fetchone()
+        return {"frame_id": stored[0]} if stored else "unconfirmed"
+
+    def run(self, *, current_job_verified, timeout=3600, poll=15, once=False):
+        """Run as one separate worker; only assert current_job_verified after owner proof.
+
+        Use the same journal for this job across invocations. If an intent lacks
+        a matching receiver acknowledgement, hold instead of retrying/replaying.
+        An interrupted owner marker requires explicit manual discovery/cleanup.
+        """
+        import time
+        if current_job_verified is not True or not 0 < timeout <= 24*3600 or poll <= 0:
+            raise ValueError("Verified current job and bounded observer duration required")
+        self.journal.mkdir(parents=True, exist_ok=True)
+        if self.journal.is_symlink():
+            raise ValueError("Unsafe observer journal")
+        lock = self.journal / (self.update_id + ".owner")
+        with lock.open("x", encoding="ascii") as marker:
+            marker.write(str(os.getpid()))
+        old = os.environ.get("VIBEFLOW_AUTOSTART")
+        os.environ["VIBEFLOW_AUTOSTART"] = "0"
+        try:
+            deadline = time.monotonic() + timeout
+            service = self.moves.ensure_service(producer=self.producer)
+            if service is None or not service.cue_interested.wait(20):
+                raise ValueError("Actual tray CUE subscriber unavailable")
+            while time.monotonic() < deadline:
+                rows = self._verified_prefix();count = len(rows)
+                cursor = self.cursor();last = cursor[0] if cursor else 0
+                if last > count:
+                    raise ValueError("Accepted prefix regressed")
+                if cursor:
+                    metadata = json.loads(cursor[2]);progress = metadata["details"]["progress"]
+                    if (metadata["details"].get("plan_sha256") != self.plan_sha or progress["value"] != last
+                            or progress["maximum"] != self.maximum or (last and metadata["details"]["receipt_sha256"] != rows[last-1]["receipt_sha256"])
+                            or metadata["details"].get("prefix_sha256") != hashlib.sha256(json.dumps(self.receipts[:last]).encode()).hexdigest()):
+                        raise ValueError("Receiver cursor differs from current accepted prefix")
+                pending = [p for p in self.journal.glob(self.update_id + "-*.intent.json") if int(p.name.split("-")[-1].split(".")[0]) > last]
+                if pending:
+                    raise ValueError("Previous send lacks verified receiver receipt; no replay")
+                if count > last:
+                    row = rows[-1]
+                    intent = self.journal / f"{self.update_id}-{count}.intent.json"
+                    receipt(intent, {"ordinal":count, "receipt_sha256":row["receipt_sha256"], "plan_sha256":self.plan_sha})
+                    details = {"plan_sha256":self.plan_sha,"receipt_sha256":row["receipt_sha256"],
+                               "prefix_sha256":hashlib.sha256(json.dumps(self.receipts).encode()).hexdigest()}
+                    event = dict(producer=self.producer, kind=self.kind, subject=self.subject,
+                        summary=f"{count}/{self.maximum} checkpoints accepted; " + ("stage complete; final deliverable may still require review" if count==self.maximum else "stage in progress"),
+                        evidence="measurement", details=details, progress=dict(update_id=self.update_id,revision=count,
+                            state="completed" if count==self.maximum else "running",value=count,maximum=self.maximum))
+                    if not self.cues.publish_cue(**event) or not self.cues.flush_cues(timeout=12):
+                        raise ValueError("CUE send unconfirmed; no replay")
+                    for _ in range(15):
+                        cursor = self.cursor()
+                        if cursor and cursor[0] == count:
+                            break
+                        time.sleep(1)
+                    if not cursor or cursor[0] != count:
+                        raise ValueError("Actual tray receipt unavailable; no replay")
+                    actual=json.loads(cursor[2]);expected={**details,"progress":event["progress"]}
+                    if actual.get("details")!=expected or actual.get("producer")!=self.producer or actual.get("kind")!=self.kind:
+                        raise ValueError("Actual tray receipt differs; no replay")
+                    receipt(self.journal / f"{self.update_id}-{count}.receipt.json", {"event_id":cursor[1],
+                        "metadata":json.loads(cursor[2]),"preview":self._preview(row,service),"popup_visibility":"not_observed"})
+                if once or count == self.maximum:
+                    return count
+                time.sleep(min(poll, max(0, deadline-time.monotonic())))
+            return len(self.receipts)
+        finally:
+            lock.unlink()
+            if old is None:os.environ.pop("VIBEFLOW_AUTOSTART",None)
+            else:os.environ["VIBEFLOW_AUTOSTART"]=old
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="action", required=True)

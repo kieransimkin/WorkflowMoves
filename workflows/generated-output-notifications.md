@@ -47,6 +47,33 @@ Verify the receiver's matching CUE ID/revision or original asset SHA-256;
 never claim visible popup without observation. No historical replay, duplicate
 assets, fabricated progress, or generation rerun to recover a missed alert.
 
+
+For a verified current non-notifying checkpointed native controller, import
+`AcceptedCheckpointObserver` from `Tools/WorkflowMoves/notify_generated_outputs.py`.
+Run one lightweight observer from the compatible native IPC interpreter, outside
+and without mutating the renderer. The owner supplies a read-only schema-aware
+`verify` callback validating exact actual terminal, visual/technical acceptance,
+artifact hashes, plan and immediate-parent lineage; it returns an ordered
+contiguous list of `{accepted: true, ordinal: N, plan_sha256, receipt_path,
+receipt_sha256}`. Optionally include `preview_path` and `preview_sha256` only for
+an actual bounded accepted image. The utility rechecks receipt/preview bytes,
+never performs acceptance itself, and can only report a current verified job.
+
+Pass explicit owning `producer`, CUE `kind`, `subject`, immutable `plan` path
+and `plan_sha256`, `maximum`, `verify`, observed `history_db`, one persistent
+job-specific `journal`, and released `moves`/`cues` modules. Call
+`run(current_job_verified=True, timeout=..., poll=...)` only after confirming
+the active job and no existing notifier for its events. Use the same journal
+and one owner for the job. It posts only the latest real contiguous accepted
+snapshot, advances monotonically with a stable ID, checks the actual receiver
+SQLite cursor and optional archived bitmap before recording receipt. It does
+not replay older depth snapshots; an unmatched send intent or interrupted
+owner marker holds for diagnosis, not retransmission. Any stage-complete
+progress remains distinct from a completed final deliverable; only an exact
+fresh accepted final file is eligible for final asset publication. Optional
+accepted intermediate frames use `preview` stage, never final, to respect
+retention. No assertion of popup visibility from database receipt alone.
+
 ## Non-native fresh output adapter
 
 Use the runtime with the released `danceflow-vibeflow` asset API, not the
