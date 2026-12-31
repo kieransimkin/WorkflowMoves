@@ -297,3 +297,17 @@ existing `AdaptiveOverscanGeometry` at dyadic child scale uses the selected
 anchor; generate next full field from exact new accepted nominal crop,
 never use old incompatible descendants. Preserve raw parent, genuine 2x,
 native safety behavior and unchanged calibrated temporal/visual review.
+
+For a panned depth chain, require FrameRudiments' **registered-target taper**
+display profile (`historic-parent-matched-registered-target-taper-v2`).
+The static broad/fine match centers on each full field's own actual nominal
+crop center, in that field's own pixel coordinates. Do not reuse a centered
+or root-world-anchor taper after target relocation. Preserve the actual
+backward residual crop, original broad/fine filter, camera and positive
+full-viewport geometry. Both in-memory and disk-backed native paths pin
+the registered field anchors in their display identity. Use a distinct
+derivative workspace for changed profile; never overwrite old evidence or
+reuse the old display assets. Explicit locked crop remains authoritative;
+a deliberate independent legacy display anchor is a separate override.
+Verify centered historical parity, actual panned crossings and artist
+visual motif review, not merely camera-coordinate coverage.
