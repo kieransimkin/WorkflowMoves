@@ -255,7 +255,7 @@ The reference case does not prove every new crop, prompt or timing is smooth.
 - Neither selection nor installation authorises a model download, external
   publication, deleting caches, changing a frozen job or claiming a render
   passed. Use the actual renderer with its own preflight and QA.
- 
+
 ## Direct common-world temporal diagnosis
 
 Use the native FrameRudiments `evaluate_clean_camera` with optional

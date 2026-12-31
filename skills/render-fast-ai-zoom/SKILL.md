@@ -46,7 +46,7 @@ description: Discover and reuse the fast AI zoom workflow for fast, rapid, twice
    is implied by this skill.
 
 For a music-synchronised zoom, read `Workflows/beat-timed-transitions-and-effects.md`: author push/apex hold/pull musical boundaries, then resolve exact encoded frames before selecting/proving. Preserve physical shutter/exposure, focus return and frozen or explicitly clock-authored timings.
- 
+
 ## Direct common-world temporal diagnosis
 
 Use the native FrameRudiments `evaluate_clean_camera` with optional
