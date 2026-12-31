@@ -65,3 +65,26 @@ camera and abrupt patch/content translation/full-switch negative controls;
 preserve original holds, frozen calibration, actual coverage, native
 provenance, separate visual review and complete push/pull proof. No automatic
 fallback, threshold change or new default.
+
+## Detail-following fast zoom targets
+
+For each real accepted unblended full field, run the native target planner
+via `Tools/select_fast_ai_zoom.py ... --target-request REQUEST.json`.
+Request fields: `input` (actual local accepted full field), `input_sha256`
+(exact file SHA-256), `nominal_size` [width,height], optional
+`authored_crop` integer pixel edges and `target_locked` true.
+For unlocked targets this calls FrameRudiments' actual
+`choose_detail_target`, using observable low-detail/coarse-edge metrics,
+not an invented semantic claim. Existing locked/authored target is preserved.
+Review the actual proposed motif. If different target approved, re-run with
+explicit crop; verify its raw field/crop hashes and physical registered extent.
+
+Use `plan_detail_following`, `prepare_detail_following_camera` and the
+existing integrated compositor. Square-quintic actual log-depth center pan
+is continuous, reverses exactly, and retains authored beat clock and hold.
+Prove actual full positive-contributor coverage at all exposure samples
+before native suffix generation; unsupported geometry holds. RasterMoves'
+existing `AdaptiveOverscanGeometry` at dyadic child scale uses the selected
+anchor; generate next full field from exact new accepted nominal crop,
+never use old incompatible descendants. Preserve raw parent, genuine 2x,
+native safety behavior and unchanged calibrated temporal/visual review.

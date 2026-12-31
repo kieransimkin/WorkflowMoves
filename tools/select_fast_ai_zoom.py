@@ -6,7 +6,7 @@ import math
 
 from fast_ai_zoom_preflight import REFERENCE, validate_proof
 from fast_ai_zoom_native import (NATIVE_PROOF_SCHEMA, commands, discover, native_camera_proof,
-    native_layer_dry_run, native_plan, read_json, require_native, validate_native_proof)
+    native_layer_dry_run, native_plan, native_target_plan, read_json, require_native, validate_native_proof)
 
 def select(*, fps: float, push_frames: int, pull_frames: int | None,
            hold_frames: int, wide_zoom: float, peak_zoom: float,
@@ -14,7 +14,7 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
            fallback_reason: str | None = None, rastermoves_python: str | None = None,
            framerudiments_python: str | None = None, require_native_runtime: bool = False,
            native_plan_request: str | None = None, native_layer_request: str | None = None,
-           native_camera: str | None = None) -> dict:
+           native_camera: str | None = None, target_request: str | None = None) -> dict:
     if not math.isfinite(fps) or fps <= 0:
         raise ValueError("fps must be finite and positive")
     if type(push_frames) is not int or push_frames <= 0:
@@ -56,7 +56,7 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
             "recipe": "explicit_artist_legacy_registered_override",
             "reason": fallback_reason, "requires_separate_actual_proof": True,
         }
-        native_requests = (native_plan_request, native_layer_request, native_camera)
+        native_requests = (native_plan_request, native_layer_request, native_camera, target_request)
         if fallback_reason and (require_native_runtime or any(native_requests)):
             raise ValueError("explicit artist override is separate from native overscan execution")
         if not fallback_reason:
@@ -71,6 +71,9 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
                 result["native_layer_dry_run"] = native_layer_dry_run(native,native_layer_request)
             if native_camera:
                 result["native_camera_geometry"] = native_camera_proof(native,native_camera)
+            result["target_policy"] = {"mode":"detail_following_unless_locked","requires_actual_review":True}
+            if target_request:
+                result["target_proposal"] = native_target_plan(native,target_request)
         if proof:
             if read_json(proof).get("schema") == NATIVE_PROOF_SCHEMA:
                 result["render_preflight"] = validate_native_proof(native,proof,result["camera"])
@@ -102,7 +105,7 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
         result["qa"] = ["fixed_viewport_detail_zoom_local_patch_comparison",
                         "encoded_crossings_and_reversal", "exact_sharp_apex",
                         "shared_wide_pixels", "preserve_authored_clock"]
-    elif proof or fallback_reason or require_native_runtime or native_plan_request or native_layer_request or native_camera:
+    elif proof or fallback_reason or require_native_runtime or native_plan_request or native_layer_request or native_camera or target_request:
         raise ValueError("overscan proof or fallback applies only to a new fast AI zoom")
     return result
 
@@ -125,6 +128,7 @@ def main() -> None:
     parser.add_argument("--native-plan-request", help="Explicit parent geometry JSON; invoke native FR plan")
     parser.add_argument("--native-layer-request", help="Explicit native RM layer JSON; invoke only geometry dry-run")
     parser.add_argument("--native-camera", help="Actual fractional camera JSON; invoke native FR prove")
+    parser.add_argument("--target-request", help="Actual accepted full field/hash/nominal geometry; read-only native target proposal")
     try:
         result = select(**vars(parser.parse_args()))
     except (ValueError, OSError, KeyError, TypeError, AttributeError) as error:

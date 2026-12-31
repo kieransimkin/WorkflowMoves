@@ -341,3 +341,36 @@ def validate_native_proof(native, proof_path, camera):
             "frame_count":last-first+1,"generated_levels":len(children),
             "native_receipts_and_artist_review_supplied":True,"model_admission_checked":False,
             "render_completed":False}
+
+
+
+def native_target_plan(native, request_path):
+    """Actual native read-only target proposal; no generation or source edits."""
+    require_native(native)
+    r = read_json(request_path)
+    required = {"input","input_sha256","nominal_size"}
+    if not required <= set(r) or set(r)-required-{"authored_crop","target_locked"}:
+        raise ValueError("Native target request has unexpected fields.")
+    if type(r.get("target_locked",False)) is not bool:
+        raise ValueError("target_locked must be boolean")
+    script = """
+import hashlib,json,sys
+from pathlib import Path
+from PIL import Image
+from framerudiments.detail_following_zoom import choose_detail_target
+r=json.loads(sys.argv[1])
+p=Path(r['input'])
+with p.open('rb') as f:
+    actual=hashlib.file_digest(f,'sha256').hexdigest()
+    if actual != r['input_sha256']:
+        raise ValueError('Exact accepted field hash mismatch')
+    f.seek(0)
+    with Image.open(f) as im:
+        d=choose_detail_target(im,tuple(r['nominal_size']),authored_crop=r.get('authored_crop'),
+                               target_locked=r.get('target_locked',False))
+print(json.dumps({'schema':'workflowmoves.fast-target-proposal/1','source_file_sha256':actual,
+                  'decision':d.manifest(),'anchor':d.anchor,'actual_review_required':True,
+                  'generation_authorized':False}))
+"""
+    return _json_command([native["framerudiments"]["python"],"-B","-c",script,json.dumps(r)],
+                         "workflowmoves.fast-target-proposal/1")
