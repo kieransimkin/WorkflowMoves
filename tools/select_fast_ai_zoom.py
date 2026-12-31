@@ -83,6 +83,15 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
             "recipe": "explicit_artist_legacy_registered_override",
             "reason": fallback_reason, "requires_separate_actual_proof": True,
         }
+        if not legacy and not fallback_reason:
+            result["recipe_starting_point"] = {
+                "required_for_new_fast_zoom": True,
+                "camera_profile": "raised-cosine-2beat-v1",
+                "generation_profile": "raised-cosine-2beat-native-detail-v1",
+                "camera_guide": "https://github.com/kieransimkin/FrameRudiments/blob/main/docs/eased-fast-zoom-replay.md",
+                "generation_guide": "https://github.com/kieransimkin/RasterMoves/blob/main/docs/fast-native-full-field-recipe.md",
+                "override_policy": "Resolve complete paired defaults first; record intentional project deviations and reason; preserve explicit legacy/frozen jobs",
+            }
         native_requests = (native_plan_request, native_layer_request, native_camera, target_request,native_fast_generation_request)
         if fallback_reason and (require_native_runtime or any(native_requests)):
             raise ValueError("explicit artist override is separate from native overscan execution")

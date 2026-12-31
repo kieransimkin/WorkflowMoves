@@ -414,8 +414,10 @@ def native_fast_generation_plan(native,request_path):
     r=read_json(request_path)
     required={"parent_input","parent_zoom","parent_bounds","nominal_size","depth","structure_prompt","detail_prompt",
               "parent_sha256","model_identity","structure_seed","detail_seed","max_disk_bytes","max_working_bytes"}
-    if not required<=set(r) or set(r)-required-{"anchor","guide","overrides"}:
+    if not required<=set(r) or set(r)-required-{"anchor","guide","overrides","override_reason"}:
         raise ValueError("Unexpected named native generation plan fields")
+    if r.get("overrides") and (not isinstance(r.get("override_reason"),str) or not r["override_reason"].strip()):
+        raise ValueError("Intentional generation default overrides require a recorded project reason")
     script = """
 from pathlib import Path
 import hashlib,json,sys
@@ -434,7 +436,10 @@ with p.open('rb') as f:
 z,b,s=r.pop('parent_zoom'),tuple(r.pop('parent_bounds')),tuple(r.pop('nominal_size'))
 anchor=r.pop('anchor',None)
 geo=OverscanGeometry(z,b,s) if anchor is None else AdaptiveOverscanGeometry(z,b,s,z*2,tuple(anchor))
-print(json.dumps(plan_native_fast_field(geo,**r)))
+reason=r.pop('override_reason',None)
+plan=plan_native_fast_field(geo,**r)
+if reason:plan['project_override_reason']=reason
+print(json.dumps(plan))
 """
     return _json_command([native["rastermoves"]["python"],"-B","-c",script,json.dumps(r)],
                          "rastermoves.fast-native-full-field/1")
