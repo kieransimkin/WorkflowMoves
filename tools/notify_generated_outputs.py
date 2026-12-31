@@ -172,11 +172,24 @@ def run_generator(command, outputs, receipt_path, label):
             os.environ["VIBEFLOW_AUTOSTART"] = old
 
 PROBE = '''
-import json, importlib.metadata
+import json, importlib, importlib.metadata
 from danceflow_vibeflow import moves
-print(json.dumps({"version": importlib.metadata.version("danceflow-vibeflow"),
- "module": moves.__file__, "registry": str(moves.registry_dir()),
- "legacy_registry": str(moves.election_dir()) if hasattr(moves, "election_dir") else None,
+ipc_errors = {}
+for name in ("aiohttp", "socketio", "engineio", "platformdirs"):
+    try:
+        importlib.import_module(name)
+    except Exception as exc:
+        ipc_errors[name] = type(exc).__name__
+registry = legacy_registry = None
+if not ipc_errors:
+    try:
+        registry = str(moves.registry_dir())
+        legacy_registry = str(moves.election_dir()) if hasattr(moves, "election_dir") else None
+    except Exception as exc:
+        ipc_errors["registry"] = type(exc).__name__
+print(json.dumps({"ipc_imports_available": not ipc_errors, "ipc_import_errors": ipc_errors,"version": importlib.metadata.version("danceflow-vibeflow"),
+ "module": moves.__file__, "registry": registry,
+ "legacy_registry": legacy_registry,
  "file_api": all(callable(getattr(moves, n, None)) for n in
  ("ensure_service", "publish_file", "workflow_scope", "has_subscribers"))}))
 '''
@@ -195,6 +208,8 @@ def compatibility(producer_python, tray_registry=None):
     runtime = report["producer_runtime"]
     if not runtime.get("file_api"):
         report["status"] = "producer_api_unavailable"
+    elif runtime.get("ipc_imports_available") is not True:
+        report["status"] = "producer_ipc_dependencies_unavailable"
     elif tray_registry is None:
         report["status"] = "tray_registry_unobserved"
     elif os.path.normcase(os.path.normpath(runtime["registry"])) != os.path.normcase(os.path.normpath(tray_registry)):

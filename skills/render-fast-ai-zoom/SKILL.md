@@ -8,7 +8,10 @@ description: Discover and reuse the fast AI zoom workflow for fast, rapid, twice
 1. Read the owning project's `Workflows/framerudiments-fast-ai-zoom.md` (or
    the WorkflowMoves source guide) before planning a new rapid depth movement.
    Verify the existing renderer, runtime and source recipe rather than
-   rebuilding a known workflow from scratch.
+   rebuilding a known workflow from scratch. Read
+   `Workflows/generated-output-notifications.md` before direct native work.
+   Probe actual producer IPC dependencies and register the owning VibeFlow
+   producer if that entrypoint does not already emit verified notifications.
 2. Run the installed read-only `Tools/select_fast_ai_zoom.py` with actual
    frame rate, push/pull durations in frames, wide/peak zoom, hold, and
    explicit fast intent if requested. Supply `--rastermoves-python` and

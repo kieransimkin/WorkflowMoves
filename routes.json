@@ -1288,6 +1288,7 @@
     "mode": "copy",
     "previous_source": "previous/b5e0633-fast-zoom/skills/render-fast-ai-zoom/SKILL.md",
     "previous_sources": [
+      "previous/54200eb-native-notification-preflight/skills/render-fast-ai-zoom/SKILL.md",
       "previous/0d253bc-native-overscan/skills/render-fast-ai-zoom/SKILL.md",
       "previous/3d15b95-beat-timing/skills/render-fast-ai-zoom/SKILL.md"
     ]
@@ -1298,6 +1299,7 @@
     "mode": "copy",
     "previous_source": "previous/b5e0633-fast-zoom/skills/render-fast-ai-zoom/SKILL.md",
     "previous_sources": [
+      "previous/54200eb-native-notification-preflight/skills/render-fast-ai-zoom/SKILL.md",
       "previous/0d253bc-native-overscan/skills/render-fast-ai-zoom/SKILL.md",
       "previous/3d15b95-beat-timing/skills/render-fast-ai-zoom/SKILL.md"
     ]
@@ -1316,12 +1318,14 @@
   {
     "source": "workflows/generated-output-notifications.md",
     "target": "Workflows/generated-output-notifications.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": ["previous/54200eb-native-notification-preflight/workflows/generated-output-notifications.md"]
   },
   {
     "source": "tools/notify_generated_outputs.py",
     "target": "Tools/WorkflowMoves/notify_generated_outputs.py",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": ["previous/54200eb-native-notification-preflight/tools/notify_generated_outputs.py"]
   },
   {
     "source": "rules/generated-output-notifications.md",

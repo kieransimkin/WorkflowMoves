@@ -121,10 +121,18 @@ class GeneratedOutputs(unittest.TestCase):
                 tool.validate_command(argv)
 
     def test_registry_mismatch_without_start(self):
-        with patch.object(tool, "probe_runtime", return_value={"file_api": True, "registry": "/new"}):
+        with patch.object(tool, "probe_runtime", return_value={"file_api": True, "ipc_imports_available": True, "registry": "/new"}):
             self.assertEqual(tool.compatibility("python", "/old")["status"], "registry_mismatch_check_tray_discovery_support")
             self.assertEqual(tool.compatibility("python", "/new")["status"], "same_registry_not_delivery_proof")
             self.assertEqual(tool.compatibility("python")["status"], "tray_registry_unobserved")
+
+    def test_importable_api_without_transport_is_not_ready(self):
+        runtime = {"file_api": True, "registry": "/new", "ipc_imports_available": False,
+                   "ipc_import_errors": {"aiohttp": "ModuleNotFoundError"}}
+        with patch.object(tool, "probe_runtime", return_value=runtime):
+            result = tool.compatibility("python", "/new")
+        self.assertEqual(result["status"], "producer_ipc_dependencies_unavailable")
+        self.assertEqual(result["producer_runtime"]["ipc_import_errors"], runtime["ipc_import_errors"])
 
     def test_installer_entrypoint_preview_apply_repeat_and_actual_child(self):
         with tempfile.TemporaryDirectory() as temp:

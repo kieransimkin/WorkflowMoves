@@ -24,6 +24,29 @@ installed runtime/API, including standalone wrappers, not only release notes.
 Selected headless/isolated jobs still open their producer socket; they do not
 start a tray merely to send events.
 
+## Direct native controllers and checkpointed work
+
+A low-level model/pixel API may bypass its owning native CLI's notifier.
+Verify the actual entrypoint, not merely imports or release notes. If it does
+not already emit, integrate the released `danceflow_vibeflow.moves` and `cues`
+APIs into the owning controller (or a notification-only observer of settled
+fresh checkpoints). Register `moves.ensure_service(producer=owner)` before
+work even when `VIBEFLOW_AUTOSTART=0`. Do not create a duplicate producer
+for an existing native event. Probe actual IPC dependency imports in the
+selected Python environment, not just the VibeFlow package/API. Use installed
+compatible dependencies; do not mutate a running model or restart the tray.
+
+Use a stable 32-hex CUE update ID derived from immutable job/stage identity,
+monotonically increasing revisions, and verified contiguous accepted counts.
+Hash-check actual terminal/artifact/acceptance receipts before reporting.
+Distinguish a completed stage from a completed render. Pending or rejected
+candidates are not final assets. Use `cues.flush_cues` for short-lived workers;
+queue drain is not receiver acknowledgement. A fresh accepted final seal may
+publish its exact verified file once through the owning `moves.publish_file`.
+Verify the receiver's matching CUE ID/revision or original asset SHA-256;
+never claim visible popup without observation. No historical replay, duplicate
+assets, fabricated progress, or generation rerun to recover a missed alert.
+
 ## Non-native fresh output adapter
 
 Use the runtime with the released `danceflow-vibeflow` asset API, not the
@@ -58,7 +81,7 @@ recover a missed popup.
 python Tools/WorkflowMoves/notify_generated_outputs.py probe --producer-python PATH_TO_ACTUAL_PYTHON --tray-registry OBSERVED_RUNNING_TRAY_REGISTRY
 ```
 
-The probe imports the selected producer API without starting its service.
+The probe imports the selected producer API and IPC dependencies without starting its service. `producer_ipc_dependencies_unavailable` identifies missing or non-importable transport modules, not a tray discovery failure.
 Record its version, module and registry, and establish the running tray's
 actual discovery path from independent process evidence. On Windows, older
 VibeFlow used `%LOCALAPPDATA%/RasterMoves/ipc`; newer producers use

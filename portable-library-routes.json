@@ -872,12 +872,14 @@
   {
     "source": "workflows/generated-output-notifications.md",
     "target": "Workflows/generated-output-notifications.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": ["previous/54200eb-native-notification-preflight/workflows/generated-output-notifications.md"]
   },
   {
     "source": "tools/notify_generated_outputs.py",
     "target": "Tools/WorkflowMoves/notify_generated_outputs.py",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_sources": ["previous/54200eb-native-notification-preflight/tools/notify_generated_outputs.py"]
   },
   {
     "source": "skills/notify-generated-output/SKILL.md",
