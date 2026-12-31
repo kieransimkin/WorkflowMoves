@@ -311,3 +311,29 @@ reuse the old display assets. Explicit locked crop remains authoritative;
 a deliberate independent legacy display anchor is a separate override.
 Verify centered historical parity, actual panned crossings and artist
 visual motif review, not merely camera-coordinate coverage.
+
+## Approved eased two-beat fast replay
+
+The new unauthored known-BPM fast recipe is `raised-cosine-2beat-v1`:
+two beats in, no hold, two beats out. Use native musical clock, cumulative
+endpoint rounding, analytic raised-cosine acceleration/deceleration with
+7/60 s ramps, steady log-depth cruise, and 4/60 s additional quintic time
+mass per actual panned octave. Pull reverses the same physical path, scaled
+to the independently rounded leg. One sharp sample at each wide endpoint
+and apex, existing 216-degree exposure, true 2x internal with one final
+downsample, actual 2x full field overscan/registered target taper unchanged.
+Persist exact geometry, profile, clock, reviewed target decisions, source
+and native receipts, actual preview review and encoding proof.
+
+Use `Tools/select_fast_ai_zoom.py --fps 60 --bpm ACTUAL_BPM --peak-zoom ZOOM
+--framerudiments-python ACTUAL_PYTHON --require-native` without push/pull/hold
+frames for a new default. The selector calls the native profile clock;
+if unavailable, stop rather than silently use the old timing. For a verified
+variable tempo grid, resolve the named native clock directly using
+project MusicalTiming. Explicit authored frames are preserved, and existing
+legacy fallback with unknown BPM or explicit old camera remains untouched.
+The observed reference at 142 BPM yields 0/51/51/101 endpoints, 102 frames
+and 920 fractional samples. Reference size and BPM are not defaults.
+The creative approval applied to that exact clip; its fast temporal proxy
+did not pass, so never claim all new clips are automatically qualified.
+Keep actual native structure/detail ramps and motif caller-authored.

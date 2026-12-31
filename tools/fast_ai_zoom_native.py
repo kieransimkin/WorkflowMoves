@@ -374,3 +374,22 @@ print(json.dumps({'schema':'workflowmoves.fast-target-proposal/1','source_file_s
 """
     return _json_command([native["framerudiments"]["python"],"-B","-c",script,json.dumps(r)],
                          "workflowmoves.fast-target-proposal/1")
+
+
+def native_beat_clock(python, fps, bpm):
+    """Read actual named analytic native beat clock, never hand-round it."""
+    script = """
+import json,sys
+from framerudiments.raster_overscan_zoom import fast_zoom_clock
+from framerudiments.musical_timing import MusicalTiming
+from framerudiments.timeline import BeatClock
+fps,bpm=map(float,sys.argv[1:])
+clock=fast_zoom_clock(fps=fps,timing=MusicalTiming(BeatClock(bpm=bpm),fps))
+if clock.get('recipe_profile')!='raised-cosine-2beat-v1':
+    raise ValueError('Required named fast recipe unavailable')
+print(json.dumps(clock))
+"""
+    value=_json_command([python or sys.executable,"-B","-c",script,str(fps),str(bpm)])
+    if value.get("recipe_profile")!="raised-cosine-2beat-v1" or value["hold_end_frame"]!=value["apex_frame"]:
+        raise ValueError("Named eased two-beat clock unavailable")
+    return value

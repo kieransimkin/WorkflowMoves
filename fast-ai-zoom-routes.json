@@ -21,7 +21,8 @@
     "previous_sources": [
       "previous/0d253bc-native-overscan/tools/select_fast_ai_zoom.py",
       "previous/d25f990-integrated-fast-default/tools/select_fast_ai_zoom.py",
-      "previous/c6b5a29-detail-following/tools/select_fast_ai_zoom.py"
+      "previous/c6b5a29-detail-following/tools/select_fast_ai_zoom.py",
+      "previous/364e25b-panned-target-taper/tools/select_fast_ai_zoom.py"
     ]
   },
   {
@@ -66,7 +67,8 @@
     "previous_sources": [
       "previous/6c63fc2-native-turbo-provenance/tools/fast_ai_zoom_native.py",
       "previous/d25f990-integrated-fast-default/tools/fast_ai_zoom_native.py",
-      "previous/c6b5a29-detail-following/tools/fast_ai_zoom_native.py"
+      "previous/c6b5a29-detail-following/tools/fast_ai_zoom_native.py",
+      "previous/364e25b-panned-target-taper/tools/fast_ai_zoom_native.py"
     ]
   },
   {
