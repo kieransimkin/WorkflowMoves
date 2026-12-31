@@ -339,7 +339,7 @@ class FastAIZoom(unittest.TestCase):
                     self.assertTrue(result["ready_for_render_preflight"])
                     self.assertFalse(result["model_admission_checked"])
                     self.assertEqual(result["frame_count"],4)
-                    invoke.assert_called_once_with(native_status,camera_path)
+                    invoke.assert_called_once_with(native_status,camera_path.resolve())
                     bad=copy.deepcopy(coverage);bad["frames"].pop()
                     with patch.object(native,"native_camera_proof",return_value=bad):
                         with self.assertRaisesRegex(ValueError,"stale or incomplete"):
