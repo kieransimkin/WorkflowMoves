@@ -6,7 +6,8 @@
     "previous_source": "previous/b5e0633-fast-zoom/workflows/framerudiments-fast-ai-zoom.md",
     "previous_sources": [
       "previous/0d253bc-native-overscan/workflows/framerudiments-fast-ai-zoom.md",
-      "previous/3d15b95-beat-timing/workflows/framerudiments-fast-ai-zoom.md"
+      "previous/3d15b95-beat-timing/workflows/framerudiments-fast-ai-zoom.md",
+      "previous/d25f990-integrated-fast-default/workflows/framerudiments-fast-ai-zoom.md"
     ]
   },
   {
@@ -15,7 +16,8 @@
     "mode": "copy",
     "previous_source": "previous/b5e0633-fast-zoom/tools/select_fast_ai_zoom.py",
     "previous_sources": [
-      "previous/0d253bc-native-overscan/tools/select_fast_ai_zoom.py"
+      "previous/0d253bc-native-overscan/tools/select_fast_ai_zoom.py",
+      "previous/d25f990-integrated-fast-default/tools/select_fast_ai_zoom.py"
     ]
   },
   {
@@ -26,7 +28,8 @@
     "previous_sources": [
       "previous/54200eb-native-notification-preflight/skills/render-fast-ai-zoom/SKILL.md",
       "previous/0d253bc-native-overscan/skills/render-fast-ai-zoom/SKILL.md",
-      "previous/3d15b95-beat-timing/skills/render-fast-ai-zoom/SKILL.md"
+      "previous/3d15b95-beat-timing/skills/render-fast-ai-zoom/SKILL.md",
+      "previous/d25f990-integrated-fast-default/skills/render-fast-ai-zoom/SKILL.md"
     ]
   },
   {
@@ -37,7 +40,8 @@
     "previous_sources": [
       "previous/54200eb-native-notification-preflight/skills/render-fast-ai-zoom/SKILL.md",
       "previous/0d253bc-native-overscan/skills/render-fast-ai-zoom/SKILL.md",
-      "previous/3d15b95-beat-timing/skills/render-fast-ai-zoom/SKILL.md"
+      "previous/3d15b95-beat-timing/skills/render-fast-ai-zoom/SKILL.md",
+      "previous/d25f990-integrated-fast-default/skills/render-fast-ai-zoom/SKILL.md"
     ]
   },
   {
@@ -49,7 +53,10 @@
     "source": "tools/fast_ai_zoom_native.py",
     "target": "Tools/fast_ai_zoom_native.py",
     "mode": "copy",
-    "previous_sources": ["previous/6c63fc2-native-turbo-provenance/tools/fast_ai_zoom_native.py"]
+    "previous_sources": [
+      "previous/6c63fc2-native-turbo-provenance/tools/fast_ai_zoom_native.py",
+      "previous/d25f990-integrated-fast-default/tools/fast_ai_zoom_native.py"
+    ]
   },
   {
     "source": "workflows/beat-timed-transitions-and-effects.md",

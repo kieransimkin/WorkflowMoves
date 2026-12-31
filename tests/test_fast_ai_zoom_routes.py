@@ -211,7 +211,7 @@ class FastAIZoom(unittest.TestCase):
                    "nominal_bounds":[.49609375,.49609375,.0078125,.0078125],
                    "output_size":[128,128],"nominal_crop":[32,32,96,96]}
             report={"version":"test-only","module":"test-only","module_path":"test-only",
-                    "module_sha256":"a"*64,"geometry":shape}
+                    "module_sha256":"a"*64,"geometry":shape,"integrated_default":True,"integrated_module_sha256":"b"*64}
             def fake(argv, **kwargs):
                 if "-c" in argv:
                     return subprocess.CompletedProcess(argv,0,native.MARKER+json.dumps(report)+"\n","")
@@ -339,7 +339,7 @@ class FastAIZoom(unittest.TestCase):
                     self.assertTrue(result["ready_for_render_preflight"])
                     self.assertFalse(result["model_admission_checked"])
                     self.assertEqual(result["frame_count"],4)
-                    invoke.assert_called_once_with(native_status,camera_path)
+                    invoke.assert_called_once_with(native_status,camera_path.resolve())
                     bad=copy.deepcopy(coverage);bad["frames"].pop()
                     with patch.object(native,"native_camera_proof",return_value=bad):
                         with self.assertRaisesRegex(ValueError,"stale or incomplete"):
