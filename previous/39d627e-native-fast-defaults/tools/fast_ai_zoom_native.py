@@ -1,0 +1,336 @@
+"""Read-only discovery and invocation of the two native overscan APIs.
+
+No inference, install, downloads or host admission. A version string alone
+does not prove that an installed package exposes the new, compatible API.
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+import subprocess
+import sys
+
+FR_MODULE = "framerudiments.raster_overscan_zoom"
+RM_MODULE = "rastermoves"
+FR_PLAN = "framerudiments.registered-overscan-plan/1"
+FR_COVERAGE = "framerudiments.registered-overscan-coverage/1"
+RM_SCHEMA = "rastermoves.registered-overscan/v1"
+MARKER = "WORKFLOWMOVES_NATIVE_OVERSCAN:"
+MAX_JSON = 16*1024*1024
+
+FR_PROBE = r"""
+import hashlib, json
+from pathlib import Path
+import framerudiments
+import framerudiments.raster_overscan_zoom as m
+from framerudiments.raster_pan_atlas import Rect, AtlasCompositor
+from math import sqrt
+assert callable(AtlasCompositor.fast_zoom) and callable(AtlasCompositor.overscan_zoom)
+assert all(callable(getattr(m, n)) for n in ("plan_overscan_branch", "accepted_nominal_crop",
+    "camera_viewport", "sample_exposure", "prepare_camera_exposure", "prove_coverage"))
+p = m.plan_overscan_branch(64, Rect(.4921875,.4921875,.5078125,.5078125), (64,64), 1)
+assert p.manifest()["schema"] == "framerudiments.registered-overscan-plan/1"
+assert m.COVERAGE_SCHEMA == "framerudiments.registered-overscan-coverage/1"
+assert m.SHUTTER_DEGREES == 216 and tuple(m.INTERVAL_WEIGHTS) == (.26,.48,.26)
+assert p.weights(m.camera_viewport((.5,.5),64),64) == ((0,1.),)
+path = Path(m.__file__).resolve()
+print("WORKFLOWMOVES_NATIVE_OVERSCAN:"+json.dumps({"version":framerudiments.__version__,
+    "module":m.__name__, "module_path":str(path), "module_sha256":hashlib.sha256(path.read_bytes()).hexdigest(),
+    "geometry":p.depths[1].manifest()}))
+"""
+RM_PROBE = r"""
+import hashlib,json
+from pathlib import Path
+import rastermoves
+from rastermoves.refinement import OverscanGeometry, OverscanOptions, run_overscan_layer
+import rastermoves.refinement.overscan as m
+assert callable(run_overscan_layer)
+assert m.SCHEMA == "rastermoves.registered-overscan/v1"
+p = OverscanGeometry(64,(.4921875,.4921875,.015625,.015625),(64,64))
+OverscanOptions("synthetic discovery only","synthetic discovery only").validate(p)
+path=Path(m.__file__).resolve()
+print("WORKFLOWMOVES_NATIVE_OVERSCAN:"+json.dumps({"version":rastermoves.__version__,
+    "module":m.__name__, "module_path":str(path), "module_sha256":hashlib.sha256(path.read_bytes()).hexdigest(),
+    "geometry":p.to_dict()}))
+"""
+
+
+def native_turbo_flag_receipt(report):
+    """Native flag status is not an independent screening receipt."""
+    if "safety_flagged" not in report:
+        return False
+    present, flag = report.get("safety_checker_present"), report["safety_flagged"]
+    # Legacy absent-checker reports recorded False to mean no returned flag.
+    # Preserve that meaning without describing it as a checker pass.
+    return ((present is True and flag is False)
+            or (present is False and (flag is None or flag is False)))
+
+
+def _run(argv, *, timeout=30):
+    try:
+        result = subprocess.run(argv, capture_output=True, text=True, timeout=timeout, check=False)
+    except (OSError, subprocess.TimeoutExpired) as error:
+        raise ValueError(f"Native command not available ({type(error).__name__}): {argv[0]}") from None
+    if result.returncode:
+        raise ValueError(f"Native command failed ({result.returncode}): {argv[3] if len(argv)>3 else argv[0]}")
+    if len(result.stdout.encode()) > MAX_JSON:
+        raise ValueError("Native command output exceeds 16 MiB.")
+    return result.stdout
+
+
+def _probe(python, script, commands):
+    try:
+        out = _run([python, "-B", "-c", script])
+        rows = [line[len(MARKER):] for line in out.splitlines() if line.startswith(MARKER)]
+        if len(rows) != 1:
+            raise ValueError("Native feature probe did not return an exact report.")
+        report = json.loads(rows[0])
+        if not all(report.get(k) for k in ("version","module","module_path","module_sha256","geometry")):
+            raise ValueError("Native feature probe did not identify the actual module.")
+        for argv, options in commands:
+            help_text = _run([python, "-B", "-m", *argv, "--help"])
+            if not all(x in help_text for x in options):
+                raise ValueError("Native command help is missing required options.")
+        return {"available": True, **report, "python": python}
+    except (ValueError, TypeError, KeyError) as err:
+        return {"available": False, "python": python, "reason": str(err),
+                "required": "compatible native overscan source or released runtime; not installed by WorkflowMoves"}
+
+
+def discover(rastermoves_python=None, framerudiments_python=None):
+    rp = rastermoves_python or sys.executable
+    fp = framerudiments_python or sys.executable
+    rm = _probe(rp, RM_PROBE, [([RM_MODULE,"overscan-layer"],
+            ("--parent-zoom","--parent-bounds","--turbo-root","--dry-run","--resume","--max-new-tiles",
+             "--structure-prompt","--detail-prompt","--detail-tile","--detail-overlap"))])
+    fr = _probe(fp, FR_PROBE, [([FR_MODULE,"plan"],("--parent-bounds","--nominal-size","--doublings")),
+                              ([FR_MODULE,"prove"],("camera_manifest",))])
+    compatible = False
+    if rm["available"] and fr["available"]:
+        compatible = all(rm["geometry"].get(k) == fr["geometry"].get(k) for k in
+                         ("zoom","full_bounds","nominal_bounds","output_size","nominal_crop"))
+    return {"available": compatible, "rastermoves": rm, "framerudiments": fr,
+            "geometry_compatible": compatible, "model_admission_checked": False,
+            "reason": None if compatible else
+            "Actual compatible native overscan API/CLI unavailable; stop before generation or render. Preserve frozen jobs. No automatic install or legacy fallback."}
+
+
+def require_native(native):
+    if not native["available"]:
+        raise ValueError(native["reason"])
+
+
+def commands(native):
+    """Argument-vector templates, not executable shell strings or permissions."""
+    rp,fp=native["rastermoves"]["python"],native["framerudiments"]["python"]
+    layer=[rp,"-B","-m",RM_MODULE,"overscan-layer","<accepted-parent.png>","-o","<new-checkpoint-dir>",
+           "--parent-zoom","<parent-zoom>","--parent-bounds","<x>","<y>","<width>","<height>",
+           "--structure-prompt","<shot-structure-prompt>","--detail-prompt","<shot-detail-prompt>",
+           "--turbo-root","<exact-local-SD-Turbo-snapshot>","--device","cuda",
+           "--detail-tile","800","--detail-overlap","192","--turbo-offload","model"]
+    return {
+        "argv_templates_not_authority": True,
+        "available": native["available"],
+        "plan": [fp,"-B","-m",FR_MODULE,"plan","--parent-zoom","<integer-zoom>","--parent-bounds",
+                 "<x>","<y>","<width>","<height>","--nominal-size","<width>","<height>","--doublings","<count>"],
+        "layer_geometry_only": layer+["--dry-run"],
+        "generate_layer_after_actual_resource_and_model_admission": layer,
+        "resume_only_exact_verified_workspace": layer+["--resume"],
+        "prove_camera": [fp,"-B","-m",FR_MODULE,"prove","<actual-fractional-camera.json>"],
+        "python_api": {
+            "generation": "rastermoves.refinement.run_overscan_layer",
+            "geometry": "framerudiments.raster_overscan_zoom.plan_overscan_branch",
+            "compositor": "framerudiments.raster_pan_atlas.AtlasCompositor.fast_zoom",
+            "prepare": "OverscanCompositor.prepare_camera",
+            "render": "OverscanCompositor.render_prepared",
+        },
+    }
+
+
+def read_json(path):
+    with Path(path).open("rb") as stream:
+        raw=stream.read(MAX_JSON+1)
+    if len(raw)>MAX_JSON:
+        raise ValueError("Overscan manifest exceeds 16 MiB.")
+    def unique(rows):
+        result={}
+        for key,value in rows:
+            if key in result:
+                raise ValueError("Duplicate native manifest key.")
+            result[key]=value
+        return result
+    def nonfinite(_):
+        raise ValueError("Nonfinite native manifest number.")
+    return json.loads(raw,object_pairs_hook=unique,parse_constant=nonfinite)
+
+
+def _json_command(argv, schema=None, *, timeout=60):
+    value=json.loads(_run(argv,timeout=timeout))
+    if not isinstance(value,dict) or schema and value.get("schema")!=schema:
+        raise ValueError("Unexpected native JSON contract.")
+    return value
+
+
+def native_plan(native, request_path):
+    require_native(native)
+    r=read_json(request_path)
+    if set(r)!={"parent_zoom","parent_bounds","nominal_size","doublings"}:
+        raise ValueError("Native plan request has unexpected fields.")
+    return _json_command([native["framerudiments"]["python"],"-B","-m",FR_MODULE,"plan",
+                         "--parent-zoom",str(r["parent_zoom"]),"--parent-bounds",*map(str,r["parent_bounds"]),
+                         "--nominal-size",*map(str,r["nominal_size"]),"--doublings",str(r["doublings"])],FR_PLAN)
+
+
+def native_layer_dry_run(native, request_path):
+    require_native(native)
+    r=read_json(request_path)
+    keys={"input","output","parent_zoom","parent_bounds","structure_prompt","detail_prompt","turbo_root"}
+    optional={"device","seed","detail_tile","detail_overlap","structure_edge","flow_edge","turbo_offload","cache_dir"}
+    if not keys<=set(r) or set(r)-keys-optional:
+        raise ValueError("Native layer dry-run request has unexpected fields.")
+    argv=[native["rastermoves"]["python"],"-B","-m",RM_MODULE]
+    if "cache_dir" in r:
+        argv+=["--cache-dir",str(r["cache_dir"])]
+    argv+=["overscan-layer",str(r["input"]),"-o",str(r["output"]),"--parent-zoom",str(r["parent_zoom"]),
+           "--parent-bounds",*map(str,r["parent_bounds"]),"--structure-prompt",str(r["structure_prompt"]),
+           "--detail-prompt",str(r["detail_prompt"]),"--turbo-root",str(r["turbo_root"])]
+    for key in sorted(optional-{"cache_dir"}):
+        if key in r:
+            argv += ["--"+key.replace("_","-"),str(r[key])]
+    value=_json_command(argv+["--dry-run"])
+    if value.get("status")!="geometry-only" or not isinstance(value.get("geometry"),dict):
+        raise ValueError("RasterMoves dry-run was not geometry-only.")
+    return value
+
+
+def native_camera_proof(native, path):
+    require_native(native)
+    result=_json_command([native["framerudiments"]["python"],"-B","-m",FR_MODULE,"prove",str(path)],
+                         FR_COVERAGE)
+    if result.get("geometry_only") is not True or result.get("full_viewport_coverage") is not True:
+        raise ValueError("Native camera proof did not establish geometry coverage.")
+    return result
+
+NATIVE_PROOF_SCHEMA = "workflowmoves.fast-ai-zoom-native-proof.v1"
+
+
+def validate_native_proof(native, proof_path, camera):
+    """Bind actual native RasterMoves artifacts and rerun native camera proof.
+
+    This is evidence/geometry validation; neither real model admission nor
+    independent perceptual judgement is conferred by an accepted manifest.
+    """
+    from fast_ai_zoom_preflight import checked_digest, require, rect, fraction, positive_integer
+    import hashlib
+
+    require_native(native)
+    file=Path(proof_path).resolve()
+    root=file.parent
+    proof=read_json(file)
+    require(proof.get("schema")==NATIVE_PROOF_SCHEMA and proof.get("camera")==camera,
+            "native proof scope or authored camera differs")
+    def checked_path(base, descriptor, label, dims=None):
+        checked_digest(base,descriptor,label,dims)
+        return (base/descriptor["path"]).resolve()
+    def digest(obj):
+        return hashlib.sha256(json.dumps(obj,sort_keys=True,separators=(",",":"),allow_nan=False).encode()).hexdigest()
+    def artifact(base, data, label, dims=None):
+        path=checked_path(base,{"path":data["file"],"sha256":data["sha256"]},label,dims)
+        require(data.get("mode")=="RGB" and (dims is None or data.get("size")==dims),
+                "native RGB artifact metadata differs")
+        return path
+    def workspace_json(base, name):
+        p=base/name
+        require(not p.is_symlink() and p.resolve().is_relative_to(base) and p.is_file(),
+                "missing or unsafe native workspace receipt")
+        return read_json(p)
+    runtime=read_json(checked_path(root,proof["runtime_receipt"],"actual selected runtime receipt"))
+    for name in ("rastermoves","framerudiments"):
+        require(runtime.get(name+"_module_sha256")==native[name]["module_sha256"],
+                "native runtime identity differs from actual installed feature probe")
+    require(proof.get("artist_reviewed") is True,"actual independent artist review required")
+    checked_path(root,proof["artist_review_receipt"],"actual artist review")
+    r=proof["root"]
+    size=proof["nominal_size"]
+    require(type(size) is list and len(size)==2 and all(positive_integer(n) and n%2==0 for n in size),
+            "invalid nominal pixel dimensions")
+    z=r["zoom"]
+    root_bounds=rect(r["nominal_bounds"])
+    previous_bounds=root_bounds
+    checked_path(root,r["accepted_crop"],"root accepted crop",size)
+    previous_hash=r["accepted_crop"]["sha256"]
+    children=proof["children"]
+    require(type(children) is list and len(children)>0,"no accepted native layers")
+    used_crops={previous_hash}
+    used_full=set()
+    for i, child in enumerate(children,1):
+        final_file=checked_path(root,child["receipt"],"immutable accepted RasterMoves final receipt")
+        ws=final_file.parent
+        final=read_json(final_file)
+        require(final.get("schema")==RM_SCHEMA and final.get("status")=="accepted",
+                "native RasterMoves layer has not been accepted")
+        x,y,w,h=previous_bounds
+        nominal=[x+w/4,y+h/4,w/2,h/2]
+        geo={"parent_zoom":z,"zoom":z*2,"parent_nominal_bounds":previous_bounds,
+             "full_bounds":previous_bounds,"nominal_bounds":nominal,"nominal_size":size,
+             "output_size":[2*size[0],2*size[1]],
+             "nominal_crop":[size[0]//2,size[1]//2,3*size[0]//2,3*size[1]//2]}
+        require(final.get("geometry")==geo and final["parent"]["file_sha256"]==previous_hash,
+                "native actual overscan geometry or crop lineage differs")
+        plan=workspace_json(ws,"plan.json")
+        require(digest(plan)==final["plan_sha256"] and plan["geometry"]==geo
+                and plan["parent"]==final["parent"],"native frozen plan differs")
+        structure=workspace_json(ws,"structure.receipt.json")
+        require(digest(structure)==final["structure_receipt_sha256"]
+                and structure["report"]["kind"]=="whole-field-sd15-canny-registered-transport",
+                "native whole-field structure receipt differs")
+        artifact(ws,structure["artifact"],"native structure output",geo["output_size"])
+        require(positive_integer(final.get("total_tiles")) and final.get("completed_tiles")==final["total_tiles"]
+                and final["total_tiles"]==len(plan["tiles"])==len(final["tile_receipts_sha256"]),
+                "native tiles incomplete")
+        for tile,pin in zip(plan["tiles"],final["tile_receipts_sha256"]):
+            require((ws/"tiles").resolve().is_relative_to(ws),"unsafe native tile directory")
+            receipt=workspace_json(ws/"tiles",f"{tile['index']:05d}.receipt.json")
+            report=receipt["report"]
+            require(digest(receipt)==pin and receipt["plan_sha256"]==final["plan_sha256"]
+                    and report["kind"]=="sd-turbo-img2img-native" and report["model"]==plan["turbo"]
+                    and report["executed_denoising_steps"]==1 and report["timesteps"]==[499.0]
+                    and native_turbo_flag_receipt(report), "native SD Turbo tile receipt mismatch")
+            artifact(ws/"tiles",receipt["artifact"],"native tile output",[tile["width"],tile["height"]])
+        qa=final["detail_qa"]
+        require(fraction(qa.get("band_energy_fraction")) and qa["band_energy_fraction"]>=.90
+                and len(qa["region_rms"])==16 and sum(x>=.5 for x in qa["region_rms"])>=12,
+                "native detail QA gate differs")
+        artifact(ws,final["full"],"accepted full native layer",geo["output_size"])
+        artifact(ws,final["nominal"],"accepted native nominal crop",size)
+        previous_hash=final["nominal"]["sha256"]
+        require(previous_hash not in used_crops and final["full"]["sha256"] not in used_full,
+                "native accepted depth repeated")
+        used_crops.add(previous_hash)
+        used_full.add(final["full"]["sha256"])
+        z,previous_bounds=geo["zoom"],nominal
+    require(z>=camera["peak_zoom"],"accepted native layers do not reach authored peak")
+    coverage=proof["coverage"]
+    camera_file=checked_path(root,coverage["camera_manifest"],"actual fractional native camera manifest")
+    camera_data=read_json(camera_file)
+    require(camera_data["parent_zoom"]==r["zoom"] and camera_data["parent_bounds"]==root_bounds
+            and camera_data["nominal_size"]==size and camera_data["doublings"]==len(children),
+            "native camera geometry differs from actual accepted depth chain")
+    clock=camera_data["clock"]
+    first=clock["first_frame"]
+    apex=first+camera["push_frames"]
+    hold_end=apex+camera["hold_frames"]
+    last=hold_end+(camera["pull_frames"] or 0)
+    require(type(first) is int and clock["fps"]==camera["fps"] and clock["apex_frame"]==apex
+            and clock.get("hold_end_frame",apex)==hold_end and clock["last_frame"]==last,
+            "native endpoint-inclusive clock differs from authored camera")
+    result=native_camera_proof(native,camera_file)
+    recorded=read_json(checked_path(root,coverage["receipt"],"actual native coverage proof"))
+    require(result==recorded and len(result["frames"])==last-first+1,
+            "actual native coverage proof is stale or incomplete")
+    return {"schema":NATIVE_PROOF_SCHEMA,"ready_for_render_preflight":True,
+            "actual_native_artifact_hashes_checked":True,"full_viewport_coverage_checked":True,
+            "native_camera_proof_sha256":result["coverage_sha256"],
+            "frame_count":last-first+1,"generated_levels":len(children),
+            "native_receipts_and_artist_review_supplied":True,"model_admission_checked":False,
+            "render_completed":False}

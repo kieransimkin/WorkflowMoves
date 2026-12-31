@@ -33,8 +33,19 @@ assert p.manifest()["schema"] == "framerudiments.registered-overscan-plan/1"
 assert m.COVERAGE_SCHEMA == "framerudiments.registered-overscan-coverage/1"
 assert m.SHUTTER_DEGREES == 216 and tuple(m.INTERVAL_WEIGHTS) == (.26,.48,.26)
 assert p.weights(m.camera_viewport((.5,.5),64),64) == ((0,1.),)
+fast_defaults = False
+if (callable(getattr(m, "fast_zoom_clock", None)) and callable(getattr(m, "fast_zoom_pose", None))
+        and callable(getattr(m.OverscanCompositor, "prepare_fast_camera", None))
+        and callable(getattr(m.OverscanCompositor, "render_fast_prepared", None))):
+    from framerudiments.musical_timing import MusicalTiming
+    from framerudiments.timeline import BeatClock
+    clock = m.fast_zoom_clock()
+    beat_clock = m.fast_zoom_clock(timing=MusicalTiming(BeatClock(bpm=120),60))
+    fields = ("first_frame","apex_frame","hold_end_frame","last_frame")
+    fast_defaults = (tuple(clock[k] for k in fields) == (0,120,132,252) and
+                     tuple(beat_clock[k] for k in fields) == (0,120,135,255) and m.FAST_SUPERSAMPLE == 2)
 path = Path(m.__file__).resolve()
-print("WORKFLOWMOVES_NATIVE_OVERSCAN:"+json.dumps({"version":framerudiments.__version__,
+print("WORKFLOWMOVES_NATIVE_OVERSCAN:"+json.dumps({"fast_defaults":fast_defaults,"version":framerudiments.__version__,
     "module":m.__name__, "module_path":str(path), "module_sha256":hashlib.sha256(path.read_bytes()).hexdigest(),
     "geometry":p.depths[1].manifest()}))
 """
@@ -48,8 +59,12 @@ assert callable(run_overscan_layer)
 assert m.SCHEMA == "rastermoves.registered-overscan/v1"
 p = OverscanGeometry(64,(.4921875,.4921875,.015625,.015625),(64,64))
 OverscanOptions("synthetic discovery only","synthetic discovery only").validate(p)
+fast_defaults = False
+if callable(getattr(OverscanGeometry, "for_fast_output", None)):
+    layout = OverscanGeometry.for_fast_output(1,(0,0,1,1),(384,216)).to_dict()
+    fast_defaults = layout["nominal_size"] == [768,768] and layout["output_size"] == [1536,1536]
 path=Path(m.__file__).resolve()
-print("WORKFLOWMOVES_NATIVE_OVERSCAN:"+json.dumps({"version":rastermoves.__version__,
+print("WORKFLOWMOVES_NATIVE_OVERSCAN:"+json.dumps({"fast_defaults":fast_defaults,"version":rastermoves.__version__,
     "module":m.__name__, "module_path":str(path), "module_sha256":hashlib.sha256(path.read_bytes()).hexdigest(),
     "geometry":p.to_dict()}))
 """
@@ -109,7 +124,17 @@ def discover(rastermoves_python=None, framerudiments_python=None):
     if rm["available"] and fr["available"]:
         compatible = all(rm["geometry"].get(k) == fr["geometry"].get(k) for k in
                          ("zoom","full_bounds","nominal_bounds","output_size","nominal_crop"))
-    return {"available": compatible, "rastermoves": rm, "framerudiments": fr,
+    fast_defaults_available = False
+    if compatible and rm.get("fast_defaults") is True and fr.get("fast_defaults") is True:
+        try:
+            rh = _run([rp,"-B","-m",RM_MODULE,"fast-overscan-plan","--help"])
+            fh = _run([fp,"-B","-m",FR_MODULE,"fast-plan","--help"])
+            fast_defaults_available = ("--output-size" in rh and "--supersample" in rh and
+                all(flag in fh for flag in ("--output-size","--bpm","--push-beats","--hold-pips","--pull-ticks")))
+        except ValueError:
+            pass
+    return {"available": compatible, "fast_defaults_available":fast_defaults_available,
+            "rastermoves": rm, "framerudiments": fr,
             "geometry_compatible": compatible, "model_admission_checked": False,
             "reason": None if compatible else
             "Actual compatible native overscan API/CLI unavailable; stop before generation or render. Preserve frozen jobs. No automatic install or legacy fallback."}
@@ -128,7 +153,21 @@ def commands(native):
            "--structure-prompt","<shot-structure-prompt>","--detail-prompt","<shot-detail-prompt>",
            "--turbo-root","<exact-local-SD-Turbo-snapshot>","--device","cuda",
            "--detail-tile","800","--detail-overlap","192","--turbo-offload","model"]
+    fast_defaults = None
+    if native.get("fast_defaults_available") is True:
+        fast_defaults = {
+            "raster_layout": [rp,"-B","-m",RM_MODULE,"fast-overscan-plan","--parent-zoom","<parent-zoom>",
+                              "--parent-bounds","<x>","<y>","<width>","<height>","--output-size","<w>","<h>"],
+            "camera_plan": [fp,"-B","-m",FR_MODULE,"fast-plan","--parent-zoom","<integer-zoom>",
+                            "--parent-bounds","<x>","<y>","<width>","<height>","--nominal-size","<w>","<h>",
+                            "--doublings","<count>","--output-size","<w>","<h>"],
+            "musical_clock_arguments_when_justified": ["--bpm","<verified-bpm>"],
+            "prepare": "OverscanCompositor.prepare_fast_camera",
+            "render": "OverscanCompositor.render_fast_prepared",
+            "resource_admission_checked": False,
+        }
     return {
+        "fast_defaults": fast_defaults,
         "argv_templates_not_authority": True,
         "available": native["available"],
         "plan": [fp,"-B","-m",FR_MODULE,"plan","--parent-zoom","<integer-zoom>","--parent-bounds",
