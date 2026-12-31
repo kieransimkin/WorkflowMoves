@@ -95,6 +95,8 @@ other authored continuous paths only if every contributing fractional camera
 viewport is wholly covered by actual registered layers. Keep the original
 clock, no spiral or separate per-patch fade. Use one final downsample.
 
+If the installed FrameRudiments version provides `framerudiments.temporal_transition`, use its explicit caller-calibrated clean-camera policy to distinguish actual camera motion, same-view contribution change and local octave-boundary excess. Pin comparable accepted calibration evidence, exact output/ROI/patch sizes and thresholds before prospective evaluation. Require complete actual camera proof and separate fractional coverage; a partial prefix, missing real source support or failing same-view contribution is a hold. Do not flatten semantic content by optimizing a coarse source similarity proxy or relax thresholds to promote a failed recipe.
+
 Verify exact rendered crossing/return frames, motif novelty at each depth,
 source continuity, no local popping/partial patch, full viewport coverage,
 refined texture retention, motion and actual output resolution. Report
