@@ -1377,5 +1377,20 @@
     "mode": "insert",
     "anchor": "## Preflight temporary-directory access",
     "identity": "## Contribute reusable skills and workflows via pull requests"
+  },
+  {
+    "source": "workflows/recursive-semantic-image-pyramid.md",
+    "target": "Workflows/recursive-semantic-image-pyramid.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/render-recursive-semantic-pyramid/SKILL.md",
+    "target": "skill-source/render-recursive-semantic-pyramid/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/render-recursive-semantic-pyramid/SKILL.md",
+    "target": ".agents/skills/render-recursive-semantic-pyramid/SKILL.md",
+    "mode": "copy"
   }
 ]

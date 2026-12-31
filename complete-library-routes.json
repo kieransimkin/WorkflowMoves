@@ -1944,5 +1944,20 @@
     "source": "workflows/contribute-skills-and-workflows.md",
     "target": "Workflows/contribute-skills-and-workflows.md",
     "mode": "copy"
+  },
+  {
+    "source": "workflows/recursive-semantic-image-pyramid.md",
+    "target": "Workflows/recursive-semantic-image-pyramid.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/render-recursive-semantic-pyramid/SKILL.md",
+    "target": "skill-source/render-recursive-semantic-pyramid/SKILL.md",
+    "mode": "copy"
+  },
+  {
+    "source": "skills/render-recursive-semantic-pyramid/SKILL.md",
+    "target": ".agents/skills/render-recursive-semantic-pyramid/SKILL.md",
+    "mode": "copy"
   }
 ]

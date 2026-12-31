@@ -1,0 +1,84 @@
+# Generic recursive semantic image pyramid
+
+Use this route when an arbitrary source image should reveal genuinely new,
+recognizable structures at progressively deeper zoom levels. A projected
+repeat texture or fixed UV material, object-specific shape template, small
+patch reveal or a dissolve between unrelated images is not this result.
+The required creative outcome and the registered camera transition are separate
+acceptance checks. No particular subject, camera size or native model strength
+is assumed or qualified by this workflow.
+
+## Discover and plan the actual native API
+
+Check the exact installed RasterMoves and FrameRudiments source/runtime first:
+`rastermoves semantic-pyramid-plan --help`, `semantic-pyramid-advance --help`,
+`semantic-pyramid-review --help`, and
+`python -m framerudiments.semantic_pyramid --help`. Use the released
+[fast AI zoom route](framerudiments-fast-ai-zoom.md) and actual native geometry
+preflight for a rapid camera. Prefer beat/tick/pip timing on a verified source
+musical clock, explicit authored overrides otherwise; only unknown tempo uses
+the clock fallback. Establish actual output dimensions, source aspect, native
+whole-field geometry, resource admission and model identity before generation.
+A plan, pending PR, model-free test or published version is not installed
+runtime availability or native artistic qualification.
+
+RasterMoves' generic source API accepts an actual opaque accepted root,
+normalized parent world bounds and an explicit layer spec with distinct
+structure motifs, detail prompts and opt-in settings. Explicit `ramps` can
+vary native structure strength/control/guidance and detail prompt weight/gain;
+authored per-depth overrides take precedence. Do not assume any untested ramp
+is the default or qualified. Keep structure generation and fine detail separate,
+retain native model checks, exact source/parent/model/artifact identities, and
+only use actual accepted unblended central crops as subsequent parents.
+
+`semantic-pyramid-plan` is read-only geometry/recipe planning;
+`semantic-pyramid-advance` advances at most one bounded native layer and
+supports exact resume. `semantic-pyramid-review` records the actual review of
+that layer, bound to its final/full/nominal hashes. Require recognizable new
+motif, full-field continuity and registration before continuing. No rejected,
+partial, stale or unreviewed child may become a parent. Preserve technical and
+semantic review as distinct facts; do not fabricate review receipts or use
+failed checkpoints to recover a preview. Complete pyramid sealing revalidates
+all artefacts and reviews.
+
+## Recognizable scenes first, transitions separately
+
+For a creative brief requiring a new recognizable scene at each depth,
+independently plan and visually review that child concept first. Then solve
+its full-field registered continuous transition separately. An optional
+caller-authored monochrome contour guide (or accepted native concept contour)
+may guide a whole-field structure stage alongside the immediate parent's
+coarse Canny. The actual guide must be pinned to full child world bounds,
+native working dimensions, exact bytes/pixels and source provenance; retain
+native actual consumption hash and inherited/combined coverage. Do not paste
+source RGB, a rectangular detail section or viewport-local opacity mask.
+The optional contour guide is not a default and does not guarantee semantic
+novelty. The independent child-first registration method needs its own native
+visual/motion/registration proof before production or default adoption; if an
+installed route cannot achieve that, report the missing capability rather than
+fall back silently to more denoise, repeated texture, a fixed motif or a
+rejected candidate. A failed trial is retained as evidence, not accepted.
+
+## Render only the reviewed registered chain
+
+Open a sealed reviewed chain using
+`framerudiments.semantic_pyramid.open_reviewed_pyramid(root, workspace)`.
+FrameRudiments validates actual source, accepted immediate parent, full/nominal
+crop, native plan/structure/tile receipts, and exact semantic review; its
+bounded two-layer compositor uses the ordinary strict full-viewport scale
+weights and continuous camera exposure. `prepare_fast_camera` and
+`render_fast_prepared` use beat-first defaults and actual 2x final-viewport
+supersampling when installed, never a hardcoded preview resolution. Support
+other authored continuous paths only if every contributing fractional camera
+viewport is wholly covered by actual registered layers. Keep the original
+clock, no spiral or separate per-patch fade. Use one final downsample.
+
+Verify exact rendered crossing/return frames, motif novelty at each depth,
+source continuity, no local popping/partial patch, full viewport coverage,
+refined texture retention, motion and actual output resolution. Report
+geometry-only validation separately from rendered quality; do not claim UHD
+or deep native acceptance from a model-free synthetic test. Follow the
+[generated output notification contract](generated-output-notifications.md)
+for real reviewed progress and freshly accepted final deliverables, no
+notification replay. Contribute reusable changes via
+[WorkflowMoves PR](contribute-skills-and-workflows.md).
