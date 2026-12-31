@@ -1,12 +1,18 @@
 # Fast AI zoom: continuous camera exposure and depth reveal
 
-**New fast default: `raised-cosine-2beat-native-detail-v1`** (RasterMoves),
-paired with FrameRudiments `raised-cosine-2beat-v1`. For new source work use
-the exact original Turbo structure and independent Turbo detail ramp,
-actual full-resolution structure **and** detail native tiles, genuine 2x
-world overscan and 2x internal render, registered target taper and unlocked
-detail-following target planner. No default Canny. The older Canny example
-below is a historical explicit recipe/receipt only, not the new default.
+**Canonical starting point for every newly authored AI fast zoom:** discover
+and resolve the paired named recipes first:
+[FrameRudiments `raised-cosine-2beat-v1`](https://github.com/kieransimkin/FrameRudiments/blob/main/docs/eased-fast-zoom-replay.md)
+and [RasterMoves `raised-cosine-2beat-native-detail-v1`](https://github.com/kieransimkin/RasterMoves/blob/main/docs/fast-native-full-field-recipe.md).
+Clone or resolve their complete defaults together before choosing project
+inputs (prompt, justified tempo/grid, target and output dimensions). Record
+any intentional deviation from the resolved defaults with its reason and
+fresh bounded evidence in the project manifest. Do not substitute a historical
+example or optional technique as the starting point. Preserve existing
+authored/frozen projects and their explicit legacy recipes; do not migrate
+those silently. If the selected runtime lacks either named recipe, hold new
+native work until the actual capability is available, rather than choosing
+a different default.
 
 
 
