@@ -6,7 +6,7 @@ import math
 
 from fast_ai_zoom_preflight import REFERENCE, validate_proof
 from fast_ai_zoom_native import (NATIVE_PROOF_SCHEMA, commands, discover, native_camera_proof,
-    native_layer_dry_run, native_plan, native_target_plan, native_beat_clock, native_fast_profile, native_fast_generation_plan, read_json, require_native, validate_native_proof)
+    native_layer_dry_run, native_plan, native_target_plan, native_beat_clock, native_fast_profile, native_fast_generation_plan, native_bounded_display_budget, read_json, require_native, validate_native_proof)
 
 def select(*, fps: float, push_frames: int, pull_frames: int | None,
            hold_frames: int, wide_zoom: float, peak_zoom: float,
@@ -15,7 +15,8 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
            framerudiments_python: str | None = None, require_native_runtime: bool = False,
            native_plan_request: str | None = None, native_layer_request: str | None = None,
            native_camera: str | None = None, target_request: str | None = None, bpm: float | None = None,
-           native_fast_generation_request: str | None = None, generation_profile: str | None = None) -> dict:
+           native_fast_generation_request: str | None = None, generation_profile: str | None = None,
+           native_display_request: str | None = None) -> dict:
     if not math.isfinite(fps) or fps <= 0:
         raise ValueError("fps must be finite and positive")
     recipe_clock = None
@@ -92,7 +93,7 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
                 "generation_guide": "https://github.com/kieransimkin/RasterMoves/blob/main/docs/fast-native-full-field-recipe.md",
                 "override_policy": "Resolve complete paired defaults first; record intentional project deviations and reason; preserve explicit legacy/frozen jobs",
             }
-        native_requests = (native_plan_request, native_layer_request, native_camera, target_request,native_fast_generation_request)
+        native_requests = (native_plan_request, native_layer_request, native_camera, target_request,native_fast_generation_request,native_display_request)
         if fallback_reason and (require_native_runtime or any(native_requests)):
             raise ValueError("explicit artist override is separate from native overscan execution")
         if not fallback_reason:
@@ -120,6 +121,8 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
                         raise
             if native_fast_generation_request:
                 result["native_fast_generation_plan"] = native_fast_generation_plan(native,native_fast_generation_request)
+            if native_display_request:
+                result["native_display_budget"] = native_bounded_display_budget(native,native_display_request)
             if native_plan_request:
                 result["native_plan"] = native_plan(native,native_plan_request)
             if native_layer_request:
@@ -145,6 +148,9 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
             }
         result["display"] = {
             "blend": "integrated_registered" if fallback_reason else "native_integrated_full_field",
+            "bounded_full_resolution_api": "framerudiments.bounded_integrated.prepare_bounded_integrated_display",
+            "bounded_large_field_required": not fallback_reason,
+            "exposure_profile": "linear-weighted-rgb" if recipe_clock else "authored-camera-profile",
             "static_parent_matched_backward_detail": True,
             "actual_integrated_camera_coverage_required": True,
             "handoff_zoom_default": 1.25, "shutter_degrees": 216,
@@ -160,7 +166,7 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
         result["qa"] = ["fixed_viewport_detail_zoom_local_patch_comparison",
                         "encoded_crossings_and_reversal", "exact_sharp_apex",
                         "shared_wide_pixels", "preserve_authored_clock"]
-    elif proof or fallback_reason or require_native_runtime or native_plan_request or native_layer_request or native_camera or target_request or native_fast_generation_request or generation_profile:
+    elif proof or fallback_reason or require_native_runtime or native_plan_request or native_layer_request or native_camera or target_request or native_fast_generation_request or generation_profile or native_display_request:
         raise ValueError("overscan proof or fallback applies only to a new fast AI zoom")
     return result
 
@@ -187,6 +193,7 @@ def main() -> None:
     parser.add_argument("--target-request", help="Actual accepted full field/hash/nominal geometry; read-only native target proposal")
     parser.add_argument("--native-fast-generation-request",help="Exact accepted parent and named full native tile generation plan")
     parser.add_argument("--generation-profile",choices=("legacy-canny","raised-cosine-2beat-native-detail-v1"))
+    parser.add_argument("--native-display-request",help="Actual registered field geometry and explicit bounded display resource budget")
     try:
         result = select(**vars(parser.parse_args()))
     except (ValueError, OSError, KeyError, TypeError, AttributeError) as error:

@@ -180,3 +180,34 @@ At 4K output, actual nominal 7680×4320 and full field15360×8640 give
 23×13=299 native tiles per pass, not an upscale-only preview or a
 production quality claim. Caller prompts, target coordinates and actual
 tempo remain authored; per-depth artistic exceptions are not defaults.
+
+## Bounded integrated display at actual UHD/native field resolution
+
+For the named new fast recipe, discover
+`framerudiments.bounded_integrated.prepare_bounded_integrated_display`
+before allocating a large actual native field stack. Use
+`Tools/select_fast_ai_zoom.py ... --native-display-request REQUEST.json`
+to call the actual native bounded budget planner for the exact registered
+depths, stripe size and explicit disk/working-array limits. Request fields:
+`fields` (actual ordered depth manifests with ordinal, zoom, nominal_bounds,
+full_bounds, output_size, nominal_crop), `max_display_bytes`,
+`max_working_bytes`, optional `stripe`. Geometry-only, not source acceptance.
+Do not use the older disk workspace that loads whole-field float arrays
+for UHD. Hold missing capabilities or resource budget; no silent fallback.
+
+Supply actual accepted native field paths and SHA-256 vector separately,
+real exclusive/live resource guard, explicit disk/working budgets. The
+bounded compiler preserves global Lanczos support and exact historic
+global reduced-area/cubic filter, field's own nominal crop taper, exact
+backward Gaussian/cubic residual and immutable root. Raw uint8 display
+files and stage receipts are distinct derivatives; changed source,
+unmatched intent or stale profile must stop. The provider uses actual
+native exposure/pose proof, all positive viewport coverage and striped
+sampling, not fitted transition or whole float image. The approved named
+profile uses **linear weighted RGB fractional exposure**; legacy explicit
+profile retains squared-RGB integration. Recipe identity is in the proof.
+For 4K use genuine true8K internal RGB8 and one final Lanczos downsample
+via `render_output`; no resized preview, no new native calls during render.
+Actual full-source native receipts, geometry, manual motif/transition
+review and final encoded proof remain mandatory. A successful synthetic
+strip/cache/budget proof is never actual production acceptance.
