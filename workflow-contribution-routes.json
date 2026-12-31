@@ -1,0 +1,14 @@
+[
+  {
+    "source": "workflows/contribute-skills-and-workflows.md",
+    "target": "Workflows/contribute-skills-and-workflows.md",
+    "mode": "copy"
+  },
+  {
+    "source": "rules/contribute-skills-and-workflows-via-pr.md",
+    "target": "AGENTS.md",
+    "mode": "insert",
+    "anchor": "## Preflight temporary-directory access",
+    "identity": "## Contribute reusable skills and workflows via pull requests"
+  }
+]
