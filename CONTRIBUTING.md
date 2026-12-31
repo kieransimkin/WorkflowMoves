@@ -1,5 +1,9 @@
 # Contributing to WorkflowMoves
 
+## Contribute reusable skills and workflows
+
+New or materially updated reusable skills and workflows must come back to WorkflowMoves via a pull request against current `main`. Follow the [same-task contribution checklist](workflows/contribute-skills-and-workflows.md), including sanitization, tests, guarded installation and actual PR/merge/install evidence. Do not push directly to `main`.
+
 ## Before every new workflow
 
 Check the latest stable official release and the actual installed/imported version before starting; do not infer currency from a directory name or a development checkout. Read the current release notes, tagged capability documentation and relevant Potential problems. Use the [DanceFlow release preflight](https://github.com/kieransimkin/DanceFlow/blob/main/docs/workflows/release-preflight.md) and [complete capability references](https://github.com/kieransimkin/DanceFlow/blob/main/docs/capabilities/index.md).

@@ -1,5 +1,9 @@
 # WorkflowMoves agent guidance
 
+## Contribute reusable skills and workflows via pull requests
+
+Whenever this task creates or materially updates a user-owned reusable skill or workflow, contribute the public-safe generalized source and its associated files back to [WorkflowMoves](https://github.com/kieransimkin/WorkflowMoves) through a pull request against current `main`, as part of the same task. Read the [contribution workflow](https://github.com/kieransimkin/WorkflowMoves/blob/main/workflows/contribute-skills-and-workflows.md), or the installed `Workflows/contribute-skills-and-workflows.md` when present. Use `skill-creator` for new or materially updated skills, check existing coverage, preserve licensing, remove private/project-specific material, test the real entry point and guarded installation, and record the actual PR link and checks in the handoff. Never silently leave a reusable change local-only or push directly to `main`. If delivery is blocked, keep an exact sanitized patch/branch and report the specific blocker and continuation; do not publish unlicensed third-party or bundled/system skills. After merge, reconcile the installed copies with verified canonical source, preserving local customizations and avoiding live job changes. This rule does not authorize other publishing, deployment, model downloads, or disclosure. Existing review and merge gates still apply.
+
 ## Full ecosystem and release preflight
 
 For native lyric model fusion, follow `workflows/stemlab-lyric-fusion.md` and

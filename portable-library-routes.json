@@ -920,5 +920,10 @@
     "source": "skills/audit-installed-workflows/SKILL.md",
     "target": ".agents/skills/audit-installed-workflows/SKILL.md",
     "mode": "copy"
+  },
+  {
+    "source": "workflows/contribute-skills-and-workflows.md",
+    "target": "Workflows/contribute-skills-and-workflows.md",
+    "mode": "copy"
   }
 ]
