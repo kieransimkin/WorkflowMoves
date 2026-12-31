@@ -86,7 +86,10 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
                 "render_completed": False,
             }
         result["display"] = {
-            "blend": "integrated_registered" if fallback_reason else "native_registered_overscan_full_viewport", "shutter_degrees": 216,
+            "blend": "integrated_registered" if fallback_reason else "native_integrated_full_field",
+            "static_parent_matched_backward_detail": True,
+            "actual_integrated_camera_coverage_required": True,
+            "handoff_zoom_default": 1.25, "shutter_degrees": 216,
             "exposure_seconds": .60 / fps,
             "subinterval_weights": [.26, .48, .26],
             "multiple_fractional_views_per_interval_required": True,

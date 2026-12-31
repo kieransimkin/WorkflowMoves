@@ -19,12 +19,16 @@ MARKER = "WORKFLOWMOVES_NATIVE_OVERSCAN:"
 MAX_JSON = 16*1024*1024
 
 FR_PROBE = r"""
-import hashlib, json
+import hashlib, json, inspect
 from pathlib import Path
 import framerudiments
 import framerudiments.raster_overscan_zoom as m
 from framerudiments.raster_pan_atlas import Rect, AtlasCompositor
 from math import sqrt
+import cv2
+import framerudiments.integrated_full_field as integrated
+assert inspect.signature(AtlasCompositor.fast_zoom).parameters["compositor"].default == "integrated"
+assert callable(integrated.open_reviewed_integrated_pyramid) and callable(integrated.prepare_integrated_display_workspace)
 assert callable(AtlasCompositor.fast_zoom) and callable(AtlasCompositor.overscan_zoom)
 assert all(callable(getattr(m, n)) for n in ("plan_overscan_branch", "accepted_nominal_crop",
     "camera_viewport", "sample_exposure", "prepare_camera_exposure", "prove_coverage"))
@@ -36,7 +40,8 @@ assert p.weights(m.camera_viewport((.5,.5),64),64) == ((0,1.),)
 path = Path(m.__file__).resolve()
 print("WORKFLOWMOVES_NATIVE_OVERSCAN:"+json.dumps({"version":framerudiments.__version__,
     "module":m.__name__, "module_path":str(path), "module_sha256":hashlib.sha256(path.read_bytes()).hexdigest(),
-    "geometry":p.depths[1].manifest()}))
+    "geometry":p.depths[1].manifest(),"integrated_default":True,
+    "integrated_module_sha256":hashlib.sha256(Path(integrated.__file__).read_bytes()).hexdigest()}))
 """
 RM_PROBE = r"""
 import hashlib,json
@@ -106,13 +111,13 @@ def discover(rastermoves_python=None, framerudiments_python=None):
     fr = _probe(fp, FR_PROBE, [([FR_MODULE,"plan"],("--parent-bounds","--nominal-size","--doublings")),
                               ([FR_MODULE,"prove"],("camera_manifest",))])
     compatible = False
-    if rm["available"] and fr["available"]:
+    if rm["available"] and fr["available"] and fr.get("integrated_default") is True and fr.get("integrated_module_sha256"):
         compatible = all(rm["geometry"].get(k) == fr["geometry"].get(k) for k in
                          ("zoom","full_bounds","nominal_bounds","output_size","nominal_crop"))
     return {"available": compatible, "rastermoves": rm, "framerudiments": fr,
             "geometry_compatible": compatible, "model_admission_checked": False,
             "reason": None if compatible else
-            "Actual compatible native overscan API/CLI unavailable; stop before generation or render. Preserve frozen jobs. No automatic install or legacy fallback."}
+            "Actual compatible native overscan and integrated-default API/CLI unavailable; stop before generation or render. Preserve frozen jobs. No automatic install or legacy fallback."}
 
 
 def require_native(native):
@@ -141,6 +146,8 @@ def commands(native):
             "generation": "rastermoves.refinement.run_overscan_layer",
             "geometry": "framerudiments.raster_overscan_zoom.plan_overscan_branch",
             "compositor": "framerudiments.raster_pan_atlas.AtlasCompositor.fast_zoom",
+            "verified_integrated_chain": "framerudiments.integrated_full_field.open_reviewed_integrated_pyramid",
+            "explicit_strict_override": "AtlasCompositor.fast_zoom(..., compositor=\"strict\")",
             "prepare": "OverscanCompositor.prepare_camera",
             "render": "OverscanCompositor.render_prepared",
         },

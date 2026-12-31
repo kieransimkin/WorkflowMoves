@@ -14,7 +14,7 @@ For a musical zoom, author push, apex hold and pull in beats or integral ticks/p
 
 Run the installed read-only standard-library selector against the authored
 camera timing. For example a 60 fps two-second push, 12-frame hold and
-two-second return from 1× to 131072×:
+two-second return from 1Ã— to 131072Ã—:
 
 ```shell
 python Tools/select_fast_ai_zoom.py --fps 60 --push-frames 120 --pull-frames 120 --hold-frames 12 --wide-zoom 1 --peak-zoom 131072
@@ -61,9 +61,10 @@ Native interfaces (use the observed exact runtime):
 - `FRAMERUDIMENTS_PYTHON -m framerudiments.raster_overscan_zoom plan
   --parent-zoom N --parent-bounds X Y W H --nominal-size WIDTH HEIGHT
   --doublings COUNT` emits actual normalized geometry. `prove CAMERA.json`
-  checks the complete actual fractional camera schedule. Native API:
-  `plan_overscan_branch`, `AtlasCompositor.fast_zoom`,
-  `prepare_camera`, `render_prepared`.
+  checks the complete actual fractional camera schedule. Native API: `plan_overscan_branch`, `AtlasCompositor.fast_zoom`
+  (the restored integrated display default), `prepare_camera`, `render_prepared`.
+  This raw geometry CLI is not the final integrated-camera coverage proof;
+  prepare the actual integrated compositor and verify all its fractional contributors.
 - To invoke these read-only native commands through the selector itself,
   use `--native-plan-request PLAN.json` (keys `parent_zoom`,
   `parent_bounds`, `nominal_size`, `doublings`), `--native-layer-request
@@ -86,22 +87,35 @@ to copy private media; reuse the algorithm with the new job's actual viewport,
 trajectory and source. On other projects consult the approved local equivalent
 and the tagged native runtime; record the exact source/module hashes.
 
-**Generation and registration are now required, not a display-only cure.**
+**Generation and registration are required, and the historic integrated display is the default.**
+The previous adjacent-only overscan route omitted the proven static backward detail integration.
+The existing `AtlasCompositor.integrated_zoom` remains the exact compatible nominal-stack route.
+For actual overscan fields use the integrated `fast_zoom` default or
+`framerudiments.integrated_full_field.open_reviewed_integrated_pyramid`
+with exact accepted chain, explicit display workspace and disk budget.
+Static parent edge match separates broad colour and fine texture (.22/.93 and .48/.995 taper),
+then carries only the backward Gaussian (.78) filtered residual into coarser display copies.
+The root and all raw native generation parents stay byte-identical. Use Coral historical opening
+ratio1.25, normal overlap -.93 to +.70 octave, and the support-constrained final endpoint.
+A specifically authored project handoff may differ; pass it explicitly.
+A partial prefix must declare the actual branch final zoom, not pretend the current candidate is the final endpoint.
+No unaligned timed opacity patch or native source feedback. The old adjacent-only
+compositor remains available as explicit `compositor="strict"`, not a silent fallback.
 For a new fast job, use this actual tested baseline and record shot-specific
 model hashes, strength, prompt, seed, size and guide choices; never replace a
 frozen job or silently alter the existing general plateau settings.
 
 - Double the **linear world footprint** of each nominal child, not merely its
-  pixel resolution. A nominal 1536² child has a generated 3072² overscan field.
-  In the approved 64×→128× reference, the full child covers the previous
-  64× parent viewport `[.4921875,.4921875,.015625,.015625]`, normalized
-  `[x,y,width,height]`. The 128× nominal field is the central half of that
-  world extent; its pixel crop is `[768,768,2304,2304]` in the 3072² output.
+  pixel resolution. A nominal 1536Â² child has a generated 3072Â² overscan field.
+  In the approved 64Ã—â†’128Ã— reference, the full child covers the previous
+  64Ã— parent viewport `[.4921875,.4921875,.015625,.015625]`, normalized
+  `[x,y,width,height]`. The 128Ã— nominal field is the central half of that
+  world extent; its pixel crop is `[768,768,2304,2304]` in the 3072Â² output.
   The next child derives from that **accepted, unblended central crop only**,
   never a blended display, future-detail feedback, or a clipped patch.
 - Condition the entire parent field using compatible **SD1.5 base +
   SD1.5 Canny ControlNet** with the native checker. Actual tested global
-  768² field, base snapshot `451f4fe16113bff5a5d2269ed5ad43b0592e9a14`,
+  768Â² field, base snapshot `451f4fe16113bff5a5d2269ed5ad43b0592e9a14`,
   Canny snapshot `115a470d547982438f70198e353a921996e2e819`, seed2047,
   img2img .15, configured20 steps, observed timesteps [101,51,1] and three
   real ControlNet calls, Canny30/90, scale1.2, guidance4.5, safety [false].
@@ -110,21 +124,21 @@ frozen job or silently alter the existing general plateau settings.
 - Use RasterMoves 0.8.0 learned CPU 4x-SPANkendata ONNX fp32, model SHA-256
   `7478c40953a5902efd785ef1fe8e07a8bb7e7ee9b1977273550813ceefae6348`,
   tile192/overlap24/pad12 in the reference. Upscale the global structural
-  field 768→3072, transport the registered geometry to the learned native
-  1536→3072 baseline, keep the full field. Confirm correspondence before
+  field 768â†’3072, transport the registered geometry to the learned native
+  1536â†’3072 baseline, keep the full field. Confirm correspondence before
   adding new detail.
 - Apply **separate** SD Turbo, revision
   `b261bac6fd2cf515557d5d0707481eafa0485ec2`, CUDA FP16 actual model offload,
   Torch2.7.1+cu128, Diffusers0.39.0, reference prompt embedding .8, seed2035,
   .5 denoise/2 requested steps/actual timestep [499], 800px tiles with
   nominal overlap192 (edge-aligned minimum232 at3072), all25 completed.
-  Filter residual detail to .25–.40 cycles/output-pixel (source Nyquist .25)
+  Filter residual detail to .25â€“.40 cycles/output-pixel (source Nyquist .25)
   and transport it into the registered baseline. Never attach the SD1.5
   ControlNet to SD Turbo; these are compatible but separate stages.
 - Maintain full-viewport, scale-driven overlap and the same exact registered
   path on push and pull. Evaluate actual world coverage for every fractional
   camera sample **before** any nonzero child alpha. No clipped tile, recursive
-  future feedback, unaligned dissolve, or patient alpha hiding an invalid
+  native-generation feedback, unaligned dissolve, or alpha hiding an invalid
   footprint. Do not use a generated image as a parent until its central
   crop and actual registration review pass. Preserve source prompts, raw
   depths, camera clock and authored settings.
@@ -137,7 +151,7 @@ frozen job or silently alter the existing general plateau settings.
   native manifest `fed47f78f98fc6b7af0d27553438eb99986084f1e86c154caebb32593955eba1`;
   sample coverage proof `a0ce99f5cc7da28e02151685fbd4322213981301ff395ce86cba2941ec842b30`.
   Do not require those historical hashes of new assets.
-- Use **216° shutter (0.60 frame; 10 ms at 60 fps)**. The established
+- Use **216Â° shutter (0.60 frame; 10 ms at 60 fps)**. The established
   implementation samples three weighted exposure sub-intervals centred on
   the authored continuous camera (0.26, 0.48, 0.26). Integrate multiple closely
   spaced camera views within each interval using real fractional sampling
@@ -161,8 +175,8 @@ frozen job or silently alter the existing general plateau settings.
 - For UHD output requested with added native detail, generate genuine
   SD Turbo detail with the owning project's verified RasterMoves recipe
   and retain registered geometry; interpolation alone is insufficient.
-  Render the composite at 2× final width and height (e.g. 7680×4320 to
-  3840×2160), stream a single high-quality downsample to the encoder, and
+  Render the composite at 2Ã— final width and height (e.g. 7680Ã—4320 to
+  3840Ã—2160), stream a single high-quality downsample to the encoder, and
   apply lyric/caption design at the intended supersampled resolution. Do
   not upsample a finished preview or claim pixels generated above the native
   layer resolution. Use bounded RAM/disk/temp preflight and preserve source.
@@ -173,6 +187,8 @@ Supply `--proof ACTUAL-NATIVE-PROOF.json --require-native`. The selector
 does not perform inference or generate missing images. A successful native
 feature probe, receipt validation and replayed geometry proof are still
 not host admission, finished render acceptance or permission to download.
+The raw geometry proof must be followed by actual integrated display preparation,
+complete fractional positive-weight viewport proof and the frozen calibrated clean-camera/visual QA.
 
 Use `workflowmoves.fast-ai-zoom-native-proof.v1`, with the exact selector
 `camera`, `nominal_size: [width,height]`, root `zoom` and normalized
