@@ -443,3 +443,28 @@ print(json.dumps(plan))
 """
     return _json_command([native["rastermoves"]["python"],"-B","-c",script,json.dumps(r)],
                          "rastermoves.fast-native-full-field/1")
+
+
+def native_bounded_display_budget(native,request_path):
+    require_native(native)
+    r=read_json(request_path)
+    required={"fields","max_display_bytes","max_working_bytes"}
+    if not required<=set(r) or set(r)-required-{"stripe"}:
+        raise ValueError("Unexpected bounded display request fields")
+    script = """
+import json,sys
+from framerudiments.raster_overscan_zoom import OverscanDepth,_from_xywh
+from framerudiments.detail_following_zoom import PannedOverscanPlan
+from framerudiments.bounded_integrated import bounded_display_budget
+r=json.loads(sys.argv[1]);fields=r['fields']
+ds=tuple(OverscanDepth(x['ordinal'],x['zoom'],_from_xywh(x['nominal_bounds']),
+    _from_xywh(x['full_bounds']),tuple(x['output_size']),tuple(x['nominal_crop'])) for x in fields)
+p=PannedOverscanPlan(ds,())
+budget=bounded_display_budget(p,stripe=r.get('stripe',32))
+if budget['required_disk_bytes']>r['max_display_bytes'] or budget['required_working_bytes']>r['max_working_bytes']:
+    raise ValueError('Explicit bounded display budget insufficient')
+print(json.dumps({'schema':'workflowmoves.bounded-display-budget/1','geometry_only':True,
+   'budget':budget,'actual_native_and_visual_proof_required':True}))
+"""
+    return _json_command([native["framerudiments"]["python"],"-B","-c",script,json.dumps(r)],
+                         "workflowmoves.bounded-display-budget/1")
