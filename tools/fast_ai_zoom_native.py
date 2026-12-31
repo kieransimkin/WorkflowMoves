@@ -393,3 +393,48 @@ print(json.dumps(clock))
     if value.get("recipe_profile")!="raised-cosine-2beat-v1" or value["hold_end_frame"]!=value["apex_frame"]:
         raise ValueError("Named eased two-beat clock unavailable")
     return value
+
+
+def native_fast_profile(native):
+    require_native(native)
+    script = """
+import json
+from rastermoves.refinement.fast_native_recipe import fast_native_depth_recipe
+print(json.dumps({'profile':'raised-cosine-2beat-native-detail-v1',
+                  'first_seven_depths':[fast_native_depth_recipe(i) for i in range(1,8)]}))
+"""
+    result=_json_command([native["rastermoves"]["python"],"-B","-c",script])
+    if result.get("profile")!="raised-cosine-2beat-native-detail-v1":
+        raise ValueError("Actual native fast generation recipe unavailable")
+    return result
+
+
+def native_fast_generation_plan(native,request_path):
+    require_native(native)
+    r=read_json(request_path)
+    required={"parent_input","parent_zoom","parent_bounds","nominal_size","depth","structure_prompt","detail_prompt",
+              "parent_sha256","model_identity","structure_seed","detail_seed","max_disk_bytes","max_working_bytes"}
+    if not required<=set(r) or set(r)-required-{"anchor","guide","overrides"}:
+        raise ValueError("Unexpected named native generation plan fields")
+    script = """
+from pathlib import Path
+import hashlib,json,sys
+from PIL import Image
+from rastermoves.refinement.overscan import OverscanGeometry,AdaptiveOverscanGeometry
+from rastermoves.refinement.fast_native_recipe import plan_native_fast_field
+r=json.loads(sys.argv[1])
+p=Path(r.pop('parent_input'))
+with p.open('rb') as f:
+    if hashlib.file_digest(f,'sha256').hexdigest()!=r['parent_sha256']:
+        raise ValueError('Accepted native parent hash differs')
+    f.seek(0)
+    with Image.open(f) as im:
+        if im.mode!='RGB' or list(im.size)!=r['nominal_size']:
+            raise ValueError('Accepted actual native parent RGB size differs')
+z,b,s=r.pop('parent_zoom'),tuple(r.pop('parent_bounds')),tuple(r.pop('nominal_size'))
+anchor=r.pop('anchor',None)
+geo=OverscanGeometry(z,b,s) if anchor is None else AdaptiveOverscanGeometry(z,b,s,z*2,tuple(anchor))
+print(json.dumps(plan_native_fast_field(geo,**r)))
+"""
+    return _json_command([native["rastermoves"]["python"],"-B","-c",script,json.dumps(r)],
+                         "rastermoves.fast-native-full-field/1")

@@ -43,7 +43,8 @@ class FastAIZoom(unittest.TestCase):
             self.assertFalse(actual["changes_camera_or_generation"])
             self.assertEqual(actual["camera"]["hold_frames"], 12)
             self.assertEqual(actual["generation"]["overscan_linear"], 2)
-            self.assertEqual(actual["generation"]["structure"]["controlnet_family"], "sd1.5-canny")
+            self.assertEqual(actual["generation"]["structure"]["family"], "sd-turbo")
+            self.assertTrue(actual["generation"]["structure"]["native_full_resolution_tiles"])
             self.assertFalse(actual["generation"]["detail"]["controlnet_applied"])
             self.assertFalse(actual["render_preflight"]["ready_for_render_preflight"])
             self.assertEqual(actual["display"]["shutter_degrees"], 216)
@@ -195,7 +196,7 @@ class FastAIZoom(unittest.TestCase):
         self.assertFalse(result["render_preflight"]["ready_for_render_preflight"])
         self.assertIn("unavailable",result["native_runtime"]["reason"])
         self.assertEqual(result["native_commands"]["python_api"]["generation"],
-                         "rastermoves.refinement.run_overscan_layer")
+                         "rastermoves.refinement.fast_native_recipe.run_native_tile_batch")
         self.assertNotEqual(subprocess.run(tool+["--require-native"],capture_output=True).returncode,0)
         frozen=json.loads(subprocess.check_output(tool+["--frozen"]))
         self.assertNotIn("native_runtime",frozen)

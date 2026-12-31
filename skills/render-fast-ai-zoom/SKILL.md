@@ -1,7 +1,17 @@
 ---
 name: render-fast-ai-zoom
-description: Discover and reuse the fast AI zoom workflow for fast, rapid, twice-as-fast, beat-synchronised, bouncing, push-pull, or short continuous FrameRudiments/RasterMoves depth moves; also use when small detail patches appear or flicker during a rapid zoom. Select true 2Ã— world overscan, whole-field compatible Canny structure conditioning, registered learned baseline and separate SD Turbo detail, then the restored historic static parent-matched full-viewport display integration (backward filtered detail; immutable raw source) plus continuous 216-degree exposure and gradual apex sharpness before encoding. Do not apply to frozen jobs or static image upscales.
+description: Discover and reuse the fast AI zoom workflow for fast, rapid, twice-as-fast, beat-synchronised, bouncing, push-pull, or short continuous FrameRudiments/RasterMoves depth moves; also use when small detail patches appear or flicker during a rapid zoom. Select true 2Ã— world overscan, actual native full-resolution SD Turbo structure and detail tiles, registered learned baseline, then the restored historic static parent-matched full-viewport display integration (backward filtered detail; immutable raw source) plus continuous 216-degree exposure and gradual apex sharpness before encoding. Do not apply to frozen jobs or static image upscales.
 ---
+
+**New fast default: `raised-cosine-2beat-native-detail-v1`** (RasterMoves),
+paired with FrameRudiments `raised-cosine-2beat-v1`. For new source work use
+the exact original Turbo structure and independent Turbo detail ramp,
+actual full-resolution structure **and** detail native tiles, genuine 2x
+world overscan and 2x internal render, registered target taper and unlocked
+detail-following target planner. No default Canny. The older Canny example
+below is a historical explicit recipe/receipt only, not the new default.
+
+
 
 # Render fast AI zooms
 
@@ -13,21 +23,22 @@ description: Discover and reuse the fast AI zoom workflow for fast, rapid, twice
    Probe actual producer IPC dependencies and register the owning VibeFlow
    producer if that entrypoint does not already emit verified notifications.
 2. Run the installed read-only `Tools/select_fast_ai_zoom.py` with actual
-   frame rate, push/pull durations in frames, wide/peak zoom, hold, and
+   frame rate, justified BPM for the named default (or authored frame durations), wide/peak zoom, and
    explicit fast intent if requested. Supply `--rastermoves-python` and
    `--framerudiments-python` for the actual environments and `--require-native`.
    Require the actual integrated fast renderer default in the selected native runtime. Stop on missing features; do not install packages or run a legacy wrapper.
    The selector emits actual native CLI/API contracts and can perform only
    geometry-only native plan/dry-run/prove. Record the result with the preflight;
    preserve frozen jobs and explicit author overrides.
-3. Generate each new child from the accepted central crop of its unblended
+3. Generate each new child from the exact reviewed nominal crop of its unblended
    parent: 2Ã— **linear world overscan**, genuine 3072Â² for a nominal 1536Â².
-   Use whole-field SD1.5 Canny ControlNet with its compatible base and checker,
-   learned CPU SPAN and exact registered transport, then a separate SD Turbo
-   detail pass (never SD Turbo with the SD1.5 ControlNet). Record actual
+   Use the named actual full-field native Turbo tiled recipe for separate
+   structure and detail, learned CPU SPAN, exact registered transport,
+   and optional same-world semantic guide adjunct only. Canny is explicit
+   legacy only, never with SD Turbo. Record actual
    model/runtime identities, crop, native callbacks/timesteps, tile overlap,
    filtered detail, all-region correspondence and artist review.
-4. Re-run the selector with `--proof ACTUAL-NATIVE-MANIFEST.json --require-native`;
+4. For the explicit historical native Canny route, re-run with `--proof ACTUAL-NATIVE-MANIFEST.json --require-native`; for the named full-native route verify its own exact stage/assembly/review receipts and actual integrated coverage, not the older proof schema.
    the manifest binds immutable RasterMoves accepted final receipts and
    FrameRudiments endpoint-inclusive native camera proof. It must verify
    every positive-alpha fractional viewport is wholly covered by its actual
@@ -128,3 +139,38 @@ and 920 fractional samples. Reference size and BPM are not defaults.
 The creative approval applied to that exact clip; its fast temporal proxy
 did not pass, so never claim all new clips are automatically qualified.
 Keep actual native structure/detail ramps and motif caller-authored.
+
+## Full native generation defaults
+
+The fast selector now exposes the named real tiled generation stage;
+`--native-fast-generation-request REQUEST.json` invokes the native
+RasterMoves `plan_native_fast_field` from verified actual parent source,
+caller prompts/model identity/seeds, registered geometry and explicit
+resource budgets. Requirement: available named native recipe; old Canny
+`--native-layer-request` or a carried-in legacy proof is an explicit
+historical route. Do not pass a legacy proof off as new native field proof.
+
+Requested structure .05/.15/.25/.375/.50/.625/.75 plateau; exact native
+mapping for first two uses .2 strength, 5 configured steps t199, static
+new native residual .25/.75. Separate detail embedding
+.50/.55/.60/.65/.70/.75 plateau, actual .5/2 steps/t499, guidance zero.
+Both full-resolution stages use actual native 864 tiles, overlap minimum192,
+distributed complementary coverage and explicit disk-backed budget;
+global low-resolution guide is only an optional same-world semantic
+condition. Existing learned parent CPU SPAN with contextual tile and
+registered actual child crop, band .25–.40, gain1.35 unless explicitly
+authorized otherwise. Independent review, unchanged native behavior,
+and actual positive residual/receipt are compulsory.
+
+Use native `create_native_fast_backend`, `learned_parent_tile`,
+`structure_condition_tile`, `run_native_tile_batch`, and
+`assemble_native_stage`; actual bounded dispatch only after live admission.
+Detail needs actual reviewed full structure. Disk-backed whole-field
+static residual and separable FFT avoid monolithic full-RAM arrays; preserve
+the monolithic 64MP gate. Verify exact assembled native output, actual
+geometry/temporal/visual admission and encoded source before declaring
+acceptance. Use genuine actual receipt notifications.
+At 4K output, actual nominal 7680×4320 and full field15360×8640 give
+23×13=299 native tiles per pass, not an upscale-only preview or a
+production quality claim. Caller prompts, target coordinates and actual
+tempo remain authored; per-depth artistic exceptions are not defaults.
