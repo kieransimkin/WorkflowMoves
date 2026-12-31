@@ -26,6 +26,16 @@ RasterMoves' generic source API accepts an actual opaque accepted root,
 normalized parent world bounds and an explicit layer spec with distinct
 structure motifs, detail prompts and opt-in settings. Explicit `ramps` can
 vary native structure strength/control/guidance and detail prompt weight/gain;
+where the exact installed RasterMoves version supports explicit
+structure_backend="sd-turbo-img2img", callers can select true separate
+whole-field native Turbo structure and detail passes with zero guidance,
+explicit structure_strength/structure_steps, compatible working dimensions,
+and optional structure_prompt_weight ramp. That provider uses the published
+native model configuration unchanged and the existing learned full-field
+SPAN transport; it is not a default or proof of native artistic quality.
+For a deliberately recurring motif, set allow_repeated_structure_prompt=true
+only when supported and explicitly desired. Repetition of prompt wording is
+not evidence of new forms: actual new-scale structure still needs review.
 authored per-depth overrides take precedence. Do not assume any untested ramp
 is the default or qualified. Keep structure generation and fine detail separate,
 retain native model checks, exact source/parent/model/artifact identities, and
@@ -53,7 +63,19 @@ native working dimensions, exact bytes/pixels and source provenance; retain
 native actual consumption hash and inherited/combined coverage. Do not paste
 source RGB, a rectangular detail section or viewport-local opacity mask.
 The optional contour guide is not a default and does not guarantee semantic
-novelty. The independent child-first registration method needs its own native
+novelty. The separate model-free source interfaces, when installed and verified, are
+`python -m rastermoves.refinement.child_registration --help` and
+`python -m framerudiments.semantic_keyframes --help`. The first registers an
+independently generated, named-form-reviewed child using real padded candidate
+pixels, reciprocal feature correspondence, complete source coverage and
+geometry/motion gates. A second exact visual review must accept actual
+registered motif/continuity. Working-size or held registration cannot be a
+native full-resolution layer or next parent. The full-reviewed chain reader
+requires exact source and immediate-parent hashes and actual full-field
+registered artifacts. Use real independently generated intermediate concepts
+when macro structure cannot register; no fade, patch, invented borders, or
+reuse of held results.
+The independent child-first registration method needs its own native
 visual/motion/registration proof before production or default adoption; if an
 installed route cannot achieve that, report the missing capability rather than
 fall back silently to more denoise, repeated texture, a fixed motif or a
@@ -63,7 +85,7 @@ rejected candidate. A failed trial is retained as evidence, not accepted.
 
 Open a sealed reviewed chain using
 `framerudiments.semantic_pyramid.open_reviewed_pyramid(root, workspace)`.
-FrameRudiments validates actual source, accepted immediate parent, full/nominal
+For an explicitly accepted, full-native independent child registration chain use the installed `framerudiments.semantic_keyframes.open_reviewed_child_chain(root, workspaces)` instead; reject working-only registrations. FrameRudiments validates actual source, accepted immediate parent, full/nominal
 crop, native plan/structure/tile receipts, and exact semantic review; its
 bounded two-layer compositor uses the ordinary strict full-viewport scale
 weights and continuous camera exposure. `prepare_fast_camera` and
