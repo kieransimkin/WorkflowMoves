@@ -46,3 +46,22 @@ description: Discover and reuse the fast AI zoom workflow for fast, rapid, twice
    is implied by this skill.
 
 For a music-synchronised zoom, read `Workflows/beat-timed-transitions-and-effects.md`: author push/apex hold/pull musical boundaries, then resolve exact encoded frames before selecting/proving. Preserve physical shutter/exposure, focus return and frozen or explicitly clock-authored timings.
+ 
+## Direct common-world temporal diagnosis
+
+Use the native FrameRudiments `evaluate_clean_camera` with optional
+`resampling_attribution_sha256` only after independently validating the
+same renderer, calibrated ROI, patch scale, camera timing and actual source.
+Compare previous/current contribution weights directly at the same current
+world pixel centers; report camera-only error separately using the warped
+previous frame versus the previous weights sampled directly in that world.
+Keep all old absolute caps and old boundary results. A warp-only boundary
+failure may be attributed only when direct structural excess passes,
+camera-only excess independently exceeds the same failed component cap,
+and for the maximum-patch component the peak patch position coincides.
+No unrelated camera artifact, unsupported physical ROI, failed absolute
+cap or structural change can be excused. Validate unchanged-source moving
+camera and abrupt patch/content translation/full-switch negative controls;
+preserve original holds, frozen calibration, actual coverage, native
+provenance, separate visual review and complete push/pull proof. No automatic
+fallback, threshold change or new default.
