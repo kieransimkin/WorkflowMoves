@@ -255,6 +255,23 @@ class FastAIZoom(unittest.TestCase):
         finally:
             sys.path.pop(0)
 
+    def test_native_turbo_flag_receipt_distinguishes_absence(self):
+        sys.path.insert(0,str(ROOT/"tools"))
+        try:
+            import fast_ai_zoom_native as native
+            for present, flag, expected in (
+                (True, False, True), (False, None, True), (False, False, True),
+                (True, None, False), (True, True, False), (False, True, False),
+                (None, False, False), (False, 0, False),
+            ):
+                with self.subTest(present=present,flag=flag):
+                    self.assertIs(native.native_turbo_flag_receipt({"safety_checker_present":present,
+                        "safety_flagged":flag}),expected)
+            self.assertFalse(native.native_turbo_flag_receipt({"safety_checker_present":False}))
+            self.assertFalse(native.native_turbo_flag_receipt({"safety_flagged":False}))
+        finally:
+            sys.path.pop(0)
+
     def test_native_receipt_chain_and_endpoint_inclusive_proof(self):
         # Synthetic files and native proof stub exercise the new receipt
         # contract without depending on optional native packages in ordinary CI.
@@ -294,7 +311,7 @@ class FastAIZoom(unittest.TestCase):
                 put(ws/"structure.receipt.json",structure)
                 tile={"plan_sha256":digest(plan),"artifact":artifact(ws/"tiles"/"00000.png",128,32),
                       "report":{"kind":"sd-turbo-img2img-native","model":model,"executed_denoising_steps":1,
-                                "timesteps":[499.0],"safety_flagged":False}}
+                                "timesteps":[499.0],"safety_checker_present":False,"safety_flagged":None}}
                 put(ws/"tiles"/"00000.receipt.json",tile)
                 final={"schema":native.RM_SCHEMA,"status":"accepted","geometry":g,"parent":parent_identity,
                        "plan_sha256":digest(plan),"structure_receipt_sha256":digest(structure),"completed_tiles":1,

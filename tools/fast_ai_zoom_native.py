@@ -55,6 +55,17 @@ print("WORKFLOWMOVES_NATIVE_OVERSCAN:"+json.dumps({"version":rastermoves.__versi
 """
 
 
+def native_turbo_flag_receipt(report):
+    """Native flag status is not an independent screening receipt."""
+    if "safety_flagged" not in report:
+        return False
+    present, flag = report.get("safety_checker_present"), report["safety_flagged"]
+    # Legacy absent-checker reports recorded False to mean no returned flag.
+    # Preserve that meaning without describing it as a checker pass.
+    return ((present is True and flag is False)
+            or (present is False and (flag is None or flag is False)))
+
+
 def _run(argv, *, timeout=30):
     try:
         result = subprocess.run(argv, capture_output=True, text=True, timeout=timeout, check=False)
@@ -284,7 +295,7 @@ def validate_native_proof(native, proof_path, camera):
             require(digest(receipt)==pin and receipt["plan_sha256"]==final["plan_sha256"]
                     and report["kind"]=="sd-turbo-img2img-native" and report["model"]==plan["turbo"]
                     and report["executed_denoising_steps"]==1 and report["timesteps"]==[499.0]
-                    and report["safety_flagged"] is False, "native SD Turbo tile receipt mismatch")
+                    and native_turbo_flag_receipt(report), "native SD Turbo tile receipt mismatch")
             artifact(ws/"tiles",receipt["artifact"],"native tile output",[tile["width"],tile["height"]])
         qa=final["detail_qa"]
         require(fraction(qa.get("band_energy_fraction")) and qa["band_energy_fraction"]>=.90
