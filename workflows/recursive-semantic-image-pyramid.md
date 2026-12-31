@@ -81,6 +81,23 @@ installed route cannot achieve that, report the missing capability rather than
 fall back silently to more denoise, repeated texture, a fixed motif or a
 rejected candidate. A failed trial is retained as evidence, not accepted.
 
+## Optional bounded adaptive depths
+
+Where installed, discover `python -m rastermoves.refinement.adaptive_pyramid --help`
+and `python -m framerudiments.adaptive_zoom --help`. This is an explicit source
+architecture, not an artistically qualified default. It declares actual log-depth
+intervals, fractional supported native nominal crop, independent 2× full-field
+pixels, exact immediate accepted parent lineage, frozen temporal-policy SHA,
+and explicit native call/step/subdivision bounds. A technically accepted actual
+candidate with reviewed temporal or visual hold may insert a genuine new midpoint;
+native/flagged/unmatched failure stops. Never reuse held pixels or invent details.
+Denser levels alone may fail more badly at very rapid physical camera speed;
+restore actual integrated display treatment rather than blindly subdividing.
+Only sealed completed reviewed native journal and exact root display/nominal
+may enter production. The modern default fast display route is integrated; see
+`open_reviewed_integrated_adaptive` with explicit disk workspace and actual final
+camera proof, not adaptive raw adjacent-only geometry as an aesthetic substitute.
+
 ## Render only the reviewed registered chain
 
 Open a sealed reviewed chain using
@@ -93,7 +110,7 @@ weights and continuous camera exposure. `prepare_fast_camera` and
 supersampling when installed, never a hardcoded preview resolution. Support
 other authored continuous paths only if every contributing fractional camera
 viewport is wholly covered by actual registered layers. Keep the original
-clock, no spiral or separate per-patch fade. Use one final downsample.
+clock, no spiral or separate per-patch fade. Use one final downsample. For actual fast display render, prefer the restored integrated `AtlasCompositor.fast_zoom` default and reviewed chain `open_reviewed_integrated_pyramid`; the original reviewed raw-chain opening is a geometry/provenance proof or explicit strict alternate, not the default artistic treatment. Static parent-matched broad/fine taper and backward filtered display-only detail are the known smoothness fix, never feed them into native generation.
 
 If the installed FrameRudiments version provides `framerudiments.temporal_transition`, use its explicit caller-calibrated clean-camera policy to distinguish actual camera motion, same-view contribution change and local octave-boundary excess. Pin comparable accepted calibration evidence, exact output/ROI/patch sizes and thresholds before prospective evaluation. Require complete actual camera proof and separate fractional coverage; a partial prefix, missing real source support or failing same-view contribution is a hold. Do not flatten semantic content by optimizing a coarse source similarity proxy or relax thresholds to promote a failed recipe.
 
