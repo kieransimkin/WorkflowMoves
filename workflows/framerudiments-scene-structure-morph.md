@@ -1,79 +1,92 @@
-# Scene-to-scene structure morph with AI-generated bridges
+# Scene-to-scene structure morph with a shared edge-fitted control mesh
 
-Use this generic workflow for two different images whose structures should physically
-transform into one another. A normal dissolve, spatial reveal, or the useful
-`structure_handoff` effect does not satisfy this request by itself. Preserve that
-separate effect when the user wants a content-aware reveal.
+The default for physically transforming the structure of one image into another
+is **a single continuous edge mesh morph**, using exactly two authorized source
+images. Do not generate intermediate scene images or use sequential dissolves as
+a substitute. Keep the separate content-aware `structure_handoff` effect for
+creative reveal requests. Prepared AI bridge sequences remain a separately
+named, explicitly requested creative technique, not this default.
 
-## 1. Pin both images and the musical clock
+## Pin the sources and musical clock
 
-Use two authorized endpoint images at a common target aspect ratio. Preserve the
-exact originals: normalize working geometry once, record dimensions and SHA-256,
-and do not replace endpoints with generated approximations. Choose the duration
-on the project's verified beat grid when known; follow
-[beat-timed transitions and effects](beat-timed-transitions-and-effects.md).
-For a silent demonstration use an explicitly stated example clock. Do not
-invent a song tempo or beat phase.
+Normalize both working images to a common output aspect ratio and size,
+preserving original source SHA-256 and exact working endpoint pixels. Use
+[beat-timed transitions and effects](beat-timed-transitions-and-effects.md):
+prefer the actual source-bound beat grid and explicit beat duration when BPM
+is known. Do not guess tempo or phase.
 
-## 2. Generate coherent scene structure bridges
+## Prepare one shared edge-fitted topology
 
-Run the reusable provider-independent request planner:
+Require the installed native FrameRudiments `edge_mesh_morph` transition
+and `framerudiments.edge_mesh_morph.EdgeMeshMorph` callable; version text
+alone is insufficient. No model downloads or generated in-between images.
 
-```sh
-python Tools/scene_morph_plan.py --left START.png --right END.png --count 2
+- Detect multi-scale contour structure in both images, adapt a common handle
+  grid to the global and local edge distributions, and jointly fit corresponding
+  endpoint handles with measured contour orientation/strength and motion priors.
+- Where a grid cell has no nearby edge, search farther. Permit multiple handles
+  to bunch on the same detected structural line rather than forcing an evenly
+  distributed grid. Relax only the handles involved in potentially collapsed or
+  flipped triangles; preserve shared topology and independently verify the
+  minimum triangle area for **all** continuous progress, not just sampled frames.
+- Every handle travels continuously between the two fitted positions. Both
+  textures are sampled through the same interpolated mesh. Reliable same-surface
+  regions can interpolate material. Do not use a timed patch reveal or let
+  unrelated triangles switch material on their own. For explicit occlusion,
+  obtain two reviewed region masks using native segmentation (RasterMoves
+  or FrameRudiments); register their coherent boundary contours to the mesh.
+  The separate region mode computes visibility from the interpolated signed
+  distance to the warped contours and local surface support, not a centre
+  dissolve or a time-based reveal.
+- Where the automatic fit is semantically inadequate, nominate paired normalized
+  contour landmarks through visual analysis, then snap them to actual nearby
+  measured edges and fit the same constrained mesh. Do not hard-code subject-
+  specific points into the reusable tool. Record actual fit residuals; a
+  landmark input alone does not prove exact correspondence.
+
+## Native graph and repeatable preview
+
+Use the effect graph's native two-input transition, for example:
+
+```json
+{"id":"scene","type":"transition","inputs":["start","end"],
+ "transition_style":"edge_mesh_morph","mesh_cells":12,
+ "timing":{"clock":"continuous","start_beat":0,"duration_beats":4,"preset":"linear"}}
 ```
 
-It emits exact reference pins, normalized bridge positions and generic prompts.
-Send the two actual images and each prompt to the available image generation
-provider capable of using both references. The request's fractions are not
-claims that a model obeyed them. The intermediate must be a solid new scene
-whose contours, surfaces and relative positions genuinely transform from A to
-B; reject ghosted superposition, centre wipes, unrelated replacement scenes,
-or a nearly unchanged endpoint. Avoid inventing a subject-specific algorithm.
+An optional static `mesh_landmarks` list contains paired normalized points
+`{"from":[x,y],"to":[x,y]}`; use reviewed points rather than arbitrary
+positions unrelated to contours. For explicitly requested occlusion, route
+the two reviewed equal-size grayscale mattes into the native four-input
+transition:
 
-Review the actual ordered images together. If neighboring structures change
-too much, recursively generate another bridge using those *neighboring* images
-as references, providing their existing fractions through `--left-position`
-and `--right-position`. Reassess the local correspondence and visual continuity.
-Start with two intermediates; cap the native chain at eight images including
-the endpoints. If that is insufficient, report it and prepare a separately
-bounded multi-chain plan instead of relabelling a dissolve as a successful morph.
-Do not run a generator without actual available access or new model downloads
-unless authorized. No model is invoked during the final native rendering.
-
-## 3. Use the native effect graph, not a one-off compositor
-
-Require an installed FrameRudiments build exposing
-`framerudiments.scene_morph.scene_morph_graph`. Keep approved intermediates at
-the common working size and record their source, SHA-256, generation metadata
-and actual fractions. Build a native chain:
-
-```python
-from fractions import Fraction
-from framerudiments.scene_morph import scene_morph_graph
-recipe = scene_morph_graph(
-    ["start", "bridge-a", "bridge-b", "end"],
-    start_beat=0, duration_beats=4,
-    positions=[0, Fraction(1, 3), Fraction(2, 3), 1],
-)
+```json
+{"id":"scene","type":"transition","inputs":["start","end","start-matte","end-matte"],
+ "transition_style":"edge_mesh_region_morph","mesh_cells":12,
+ "timing":{"clock":"continuous","start_beat":0,"duration_beats":4,"preset":"linear"}}
 ```
 
-Supply the ordered pinned image nodes to the existing effect DAG. The helper
-uses `scene_morph_step` with beat-clock stages: interpolate only the adjacent
-approved structures, never the two far endpoints across the whole scene.
-For one-off native previews, `SceneMorph(images, positions)` prepares only one
-adjacent optical flow pair at a time. Preserve exact pixels at every keyframe
-and the source endpoints. A low local-flow confidence is evidence to refine
-that interval, not evidence of successful semantic correspondence.
+For bounded native previews instantiate `EdgeMeshMorph(start, end, cells=12)`
+once, or provide both region masks with `occlusion=True`. Render each exact
+frame progress; use `report()` and `vertices(progress)` to audit fit. The mesh
+is independent of frame order. Static configuration and continuous progress
+are not separate timing systems. Do not invent a region if the matte is
+unavailable; report that occlusion is not yet established and retain the
+continuous warp for comparison.
 
-## 4. Verify and deliver
+## Verify before production
 
-Render a small 60fps silent preview on the same clock first. Observe the entire
-transition at normal speed and inspect intermediate frames: actual structure
-evolution, continuous movement, no ghosted full-scene fade, popping,
-independent small patches or center-out reveal. Compare against an ordinary
-crossfade. If the native interpolation is still insufficient, refine the
-bridge with actual generated imagery. Only then render the intended size and
-frame rate with the approved source-bound clock. Keep input hashes, chosen
-intermediates, exact timing and native report with the project; use the generated
-output notification workflow and retain final files, not excess previews.
+Render a small 60fps silent side-by-side comparison with a plain crossfade and
+a mesh overlay first. Inspect the entire sequence and intermediate frames:
+moving matched contours, bunched handles and coherent masked occlusion, no folds, no
+transparent cracks, exact endpoints, no stages or centre reveal. Record measured
+edge-fit distances, handle movement, repeated contour assignment, continuous
+minimum-area proof, visibility behavior and residual ghosting. Tighten or
+refine correspondences when visual structure still does not match; do not
+assume an edge-proximity metric proves semantic correspondence.
+
+Then render at the intended size/rate and approved beat clock using the native
+effect graph, following generated-output notification and storage limits. No
+new intermediary image assets are required. If a user explicitly requests
+AI-generated scene bridges instead, the earlier optional `scene_morph_plan.py`
+and native `scene_morph_graph` support that distinct technique, not this one.
