@@ -2,8 +2,8 @@
 
 **Canonical starting point for every newly authored AI fast zoom:** discover
 and resolve the paired named recipes first:
-[FrameRudiments `raised-cosine-2beat-v1`](https://github.com/kieransimkin/FrameRudiments/blob/main/docs/eased-fast-zoom-replay.md)
-and [RasterMoves `raised-cosine-2beat-native-detail-v1`](https://github.com/kieransimkin/RasterMoves/blob/main/docs/fast-native-full-field-recipe.md).
+[FrameRudiments `raised-cosine-2beat-smooth-pan-v2`](https://github.com/kieransimkin/FrameRudiments/blob/main/docs/eased-fast-zoom-replay.md)
+and [RasterMoves `raised-cosine-2beat-native-detail-swept-pan-v2`](https://github.com/kieransimkin/RasterMoves/blob/main/docs/fast-native-full-field-recipe.md).
 Clone or resolve their complete defaults together before choosing project
 inputs (prompt, justified tempo/grid, target and output dimensions). Record
 any intentional deviation from the resolved defaults with its reason and
@@ -330,11 +330,12 @@ visual motif review, not merely camera-coordinate coverage.
 
 ## Approved eased two-beat fast replay
 
-The new unauthored known-BPM fast recipe is `raised-cosine-2beat-v1`:
+The new unauthored known-BPM fast recipe is `raised-cosine-2beat-smooth-pan-v2`:
 two beats in, no hold, two beats out. Use native musical clock, cumulative
 endpoint rounding, analytic raised-cosine acceleration/deceleration with
-7/60 s ramps, steady log-depth cruise, and 4/60 s additional quintic time
-mass per actual panned octave. Pull reverses the same physical path, scaled
+7/60 s ramps and steady log-depth cruise. Independent C2 time-domain pan
+uses fixed explicit windows (default proposal duration 37/60 s at any FPS)
+without bending the zoom clock. Pull reverses the same physical path, scaled
 to the independently rounded leg. One sharp sample at each wide endpoint
 and apex, existing 216-degree exposure, true 2x internal with one final
 downsample, actual 2x full field overscan/registered target taper unchanged.
@@ -353,6 +354,44 @@ and 920 fractional samples. Reference size and BPM are not defaults.
 The creative approval applied to that exact clip; its fast temporal proxy
 did not pass, so never claim all new clips are automatically qualified.
 Keep actual native structure/detail ramps and motif caller-authored.
+
+## Default smooth detail-following pan: camera first
+
+Choose or propose target positions using actual low-resolution/accepted imagery,
+then freeze independent time-domain quintic pan segments before generating
+the final full-resolution fields. The default 37-frame window at 60 fps is a
+physical duration, not a beat override; fit each window to the authored leg.
+Retain authored locked target/pose and existing explicit historic
+`raised-cosine-2beat-v1` / `raised-cosine-2beat-native-detail-v1` profiles
+unchanged. Never trigger a stop/pan merely because a new depth is crossed.
+
+Submit `--native-smooth-pan-request REQUEST.json` to the selector with exact
+`fields` (native ordinal, zoom, nominal_bounds, full_bounds, output_size,
+nominal_crop), `clock` (including new profile), `aspect` and optional
+`peak_zoom`, `segments` ([start,end,dx,dy,power] in inward-leg frame/world
+units), `handoff_zoom`. The native FR preflight includes all positive
+fractional shutter samples/contributors and a dense 100-samples/frame sweep.
+Use the returned selected sweep receipt and parent-aligned, outward-rounded
+field requests; preserve exact nominal crops. If a wider root is needed,
+request a real source rather than padding pixels. Generate both native
+structure and detail over expanded real pixels; use the registered previous
+full source and exact integer parent crop, not resized preview imagery.
+Pass the selected receipt JSON path as `sweep_receipt` with exact
+`parent_source_bounds` and `parent_source_size` in an expanded
+`--native-fast-generation-request`. Use `sweep_receipt_sha256` in the
+bounded display request. Geometry-only receipts never qualify or accept imagery.
+
+If intentionally reusing existing expensive fields, set
+`reuse_existing: true` and review the exact candidate. The first alternative
+uses verified wide time-quintic-squared pan with pre=1.5/post=1 octaves and
+16-frame mass at 60 fps (approved 20.02-frame example), followed only if
+necessary by bounded C2 depth-Hermite with .6 endpoint interval, pre/post=.15
+and mass 6 frames at 60 fps. Both require full positive contributor and dense
+coverage and independent visual approval; otherwise use explicit expansion.
+No silent legacy or clipped-field fallback. Re-prove the exact final
+expanded geometry and all native actual source hashes before rendering.
+Use the same 216° physical shutter, 2× oversampling, registered static taper,
+model ramps, actual native resolution and single downsample.
 
 ## Full native generation defaults
 

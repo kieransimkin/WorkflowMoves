@@ -10,7 +10,7 @@ class NativeBeatRecipeRoute(TestCase):
     def test_native_clock_default_and_authored_explicit(self):
         native={"available":True,"reason":None}
         clock={"fps":60.0,"first_frame":0,"apex_frame":51,"hold_end_frame":51,
-               "last_frame":101,"recipe_profile":"raised-cosine-2beat-v1"}
+               "last_frame":101,"recipe_profile":"raised-cosine-2beat-smooth-pan-v2"}
         opts={"fps":60,"wide_zoom":1,"peak_zoom":131072,"pull_frames":None,"hold_frames":None,"bpm":142}
         with patch.object(selection,"native_beat_clock",return_value=clock) as resolve, patch.object(selection,"discover",return_value=native), patch.object(selection,"commands",return_value={}):
             result=selection.select(**opts,push_frames=None)

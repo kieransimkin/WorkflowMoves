@@ -23,11 +23,11 @@ class FastAIZoom(unittest.TestCase):
             from unittest.mock import patch
             runtime={"available":True,"rastermoves":{"python":"rm-python"},"framerudiments":{"python":"fr-python"}}
             expected="global-order-float32-quantized-stripes-v1"
-            profile={"profile":"raised-cosine-2beat-native-detail-v1","assembly_profile":expected}
-            binding={"profile":expected,"provider":expected,"callable":True}
+            profile={"profile":"raised-cosine-2beat-native-detail-swept-pan-v2","assembly_profile":expected,"swept_geometry":True}
+            binding={"profile":expected,"provider":expected,"callable":True,"camera_profile":"raised-cosine-2beat-smooth-pan-v2","swept_api":True}
             with patch.object(native,"_json_command",side_effect=[profile.copy(),binding]):
                 self.assertEqual(native.native_fast_profile(runtime)["frame_owned_assembly"],binding)
-            with patch.object(native,"_json_command",return_value={"profile":profile["profile"]}):
+            with patch.object(native,"_json_command",return_value={"profile":profile["profile"],"swept_geometry":True}):
                 with self.assertRaisesRegex(ValueError,"no fallback"):
                     native.native_fast_profile(runtime)
             with patch.object(native,"_json_command",side_effect=[profile.copy(),{"profile":"legacy"}]):

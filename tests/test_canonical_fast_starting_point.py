@@ -19,8 +19,11 @@ class CanonicalFastStartingPoint(TestCase):
             result=selector.select(**opts)
             pair=result["recipe_starting_point"]
             self.assertTrue(pair["required_for_new_fast_zoom"])
-            self.assertEqual(pair["camera_profile"],"raised-cosine-2beat-v1")
-            self.assertEqual(pair["generation_profile"],"raised-cosine-2beat-native-detail-v1")
+            self.assertEqual(pair["pan_policy"]["preferred"],"independent-time-quintic-v1")
+            self.assertTrue(pair["pan_policy"]["never_silent_legacy"])
+            self.assertEqual(selector.select(**opts,generation_profile="raised-cosine-2beat-native-detail-v1")["profile"],"preserve_frozen")
+            self.assertEqual(pair["camera_profile"],"raised-cosine-2beat-smooth-pan-v2")
+            self.assertEqual(pair["generation_profile"],"raised-cosine-2beat-native-detail-swept-pan-v2")
             self.assertNotIn("recipe_starting_point",selector.select(**opts,generation_profile="legacy-canny"))
             self.assertNotIn("recipe_starting_point",selector.select(**opts,frozen=True))
 
@@ -43,3 +46,18 @@ class CanonicalFastStartingPoint(TestCase):
                 argv=call.call_args.args[0]
                 self.assertEqual(json.loads(argv[-1])["override_reason"],request["override_reason"])
                 self.assertIn("project_override_reason",argv[-2])
+
+    def test_smooth_pan_preflight_request_reuse_is_explicit(self):
+        n={"available":True,"framerudiments":{"python":"actual-python"}}
+        request={"fields":[],"clock":{},"aspect":1,"reuse_existing":False}
+        with tempfile.TemporaryDirectory() as temp:
+            p=Path(temp)/"request.json"
+            p.write_text(json.dumps(request))
+            with patch.object(native,"_json_command",return_value={"geometry_only":True,"render_ready":False}) as call:
+                result=native.native_smooth_pan_preflight(n,p)
+                self.assertFalse(result["render_ready"])
+                self.assertFalse(json.loads(call.call_args.args[0][-1])["reuse_existing"])
+            request["reuse_existing"]="yes"
+            p.write_text(json.dumps(request))
+            with self.assertRaisesRegex(ValueError,"boolean"):
+                native.native_smooth_pan_preflight(n,p)

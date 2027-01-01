@@ -1851,7 +1851,8 @@
       "previous/4c932f1-unified-native-fast/workflows/framerudiments-fast-ai-zoom.md",
       "previous/c6f71d1-canonical-starting-point/workflows/framerudiments-fast-ai-zoom.md",
       "previous/78319b2-bounded-display/workflows/framerudiments-fast-ai-zoom.md",
-      "previous/d95556a-bounded-source-assembly/workflows/framerudiments-fast-ai-zoom.md"
+      "previous/d95556a-bounded-source-assembly/workflows/framerudiments-fast-ai-zoom.md",
+      "previous/3a36434-smooth-pan-predecessor/workflows/framerudiments-fast-ai-zoom.md"
     ]
   },
   {
@@ -1867,7 +1868,8 @@
       "previous/4c932f1-unified-native-fast/tools/select_fast_ai_zoom.py",
       "previous/c6f71d1-canonical-starting-point/tools/select_fast_ai_zoom.py",
       "previous/78319b2-bounded-display/tools/select_fast_ai_zoom.py",
-      "previous/d95556a-bounded-source-assembly/tools/select_fast_ai_zoom.py"
+      "previous/d95556a-bounded-source-assembly/tools/select_fast_ai_zoom.py",
+      "previous/3a36434-smooth-pan-predecessor/tools/select_fast_ai_zoom.py"
     ]
   },
   {
@@ -1886,7 +1888,8 @@
       "previous/4c932f1-unified-native-fast/skills/render-fast-ai-zoom/SKILL.md",
       "previous/c6f71d1-canonical-starting-point/skills/render-fast-ai-zoom/SKILL.md",
       "previous/78319b2-bounded-display/skills/render-fast-ai-zoom/SKILL.md",
-      "previous/d95556a-bounded-source-assembly/skills/render-fast-ai-zoom/SKILL.md"
+      "previous/d95556a-bounded-source-assembly/skills/render-fast-ai-zoom/SKILL.md",
+      "previous/3a36434-smooth-pan-predecessor/skills/render-fast-ai-zoom/SKILL.md"
     ]
   },
   {
@@ -1905,7 +1908,8 @@
       "previous/4c932f1-unified-native-fast/skills/render-fast-ai-zoom/SKILL.md",
       "previous/c6f71d1-canonical-starting-point/skills/render-fast-ai-zoom/SKILL.md",
       "previous/78319b2-bounded-display/skills/render-fast-ai-zoom/SKILL.md",
-      "previous/d95556a-bounded-source-assembly/skills/render-fast-ai-zoom/SKILL.md"
+      "previous/d95556a-bounded-source-assembly/skills/render-fast-ai-zoom/SKILL.md",
+      "previous/3a36434-smooth-pan-predecessor/skills/render-fast-ai-zoom/SKILL.md"
     ]
   },
   {
@@ -1925,7 +1929,8 @@
       "previous/4c932f1-unified-native-fast/tools/fast_ai_zoom_native.py",
       "previous/c6f71d1-canonical-starting-point/tools/fast_ai_zoom_native.py",
       "previous/78319b2-bounded-display/tools/fast_ai_zoom_native.py",
-      "previous/d95556a-bounded-source-assembly/tools/fast_ai_zoom_native.py"
+      "previous/d95556a-bounded-source-assembly/tools/fast_ai_zoom_native.py",
+      "previous/3a36434-smooth-pan-predecessor/tools/fast_ai_zoom_native.py"
     ]
   },
   {
