@@ -481,3 +481,5 @@ Use the [musical timing contract](workflows/beat-timed-transitions-and-effects.m
 ## Audit actual installed workflows and consolidate local improvements
 
 Use [installed workflow reconciliation](workflows/installed-workflow-reconciliation.md) and [`audit-installed-workflows`](skills/audit-installed-workflows/SKILL.md) when comparing real project and Codex skill installations with canonical WorkflowMoves. Preview `installed-workflow-reconciliation-routes.json` before applying the reviewed subset. Exact predecessor upgrades retain customized files; installation, discovery and active-chat adoption remain separate evidence. The dedicated manifest includes the associated portable improvements to media QA, rhythm-driven effects, source-response profiling, audio verification and recovery guidance.
+
+New native AI zoom field assembly uses the default bounded exact stripe path via FrameRudiments and RasterMoves. See [fast AI zoom workflow](workflows/framerudiments-fast-ai-zoom.md). Preserve real admission, receipts and separate artistic review.

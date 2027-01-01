@@ -211,3 +211,7 @@ via `render_output`; no resized preview, no new native calls during render.
 Actual full-source native receipts, geometry, manual motif/transition
 review and final encoded proof remain mandatory. A successful synthetic
 strip/cache/budget proof is never actual production acceptance.
+
+## Default bounded native field assembly
+
+Use the FrameRudiments-owned `native_field_assembly.assemble_native_zoom_stage` with the actual compatible RasterMoves `global-order-float32-quantized-stripes-v1` profile and an actual per-stripe physical guard. The selector probes both runtimes for this default; no fallback to monolithic float accumulation, silent installs, or changes to frozen jobs. Preserve native source identity and full actual resolution, exact global overlap maths, technical and temporal/visual review, separate actual stage acceptance, and real memory measurements for the current runtime.
