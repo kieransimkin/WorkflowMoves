@@ -1,6 +1,6 @@
 # WorkflowMoves
 
-For AI scene-to-scene structural morphs, use [the prepared bridge workflow](workflows/framerudiments-scene-structure-morph.md).
+For continuous scene-to-scene structural morphs, use [the edge-fitted mesh workflow](workflows/framerudiments-scene-structure-morph.md).
 Preview the guarded routes with `python install.py --root PROJECT --routes scene-structure-morph-routes.json --check`.
 
 

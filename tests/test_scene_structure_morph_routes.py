@@ -40,5 +40,17 @@ class SceneMorphRoutes(unittest.TestCase):
             self.assertEqual(refined["bridges"][0]["position"],"1/6")
             self.assertNotEqual(subprocess.run(cmd+["--count","7"],capture_output=True).returncode,0)
             text=(root/"Workflows/framerudiments-scene-structure-morph.md").read_text()
-            self.assertIn("scene_morph_graph",text)
-            self.assertIn("recursively generate another bridge",text)
+            self.assertIn("edge_mesh_morph",text)
+            self.assertIn("Do not generate intermediate scene images",text)
+            self.assertIn("bunch on the same detected structural line",text)
+            # Exact old workflow and old managed discovery block upgrade,
+            # preserving adjacent user text.
+            (root/"Workflows/framerudiments-scene-structure-morph.md").write_bytes(
+                (ROOT/"previous/5bda253-scene-bridge/workflows/framerudiments-scene-structure-morph.md").read_bytes())
+            old=(ROOT/"previous/5bda253-scene-bridge/rules/scene-structure-morph.md").read_text()
+            (root/"AGENTS.md").write_text("CUSTOM\n"+old+"\n## Author musical transitions and effects in beat units\n")
+            self.assertEqual({r["status"] for r in install.install(root,ROOT,check=True,manifest=MANIFEST)},{"pending","current"})
+            install.install(root,ROOT,manifest=MANIFEST)
+            self.assertIn("CUSTOM",(root/"AGENTS.md").read_text())
+            self.assertIn("edge_mesh_morph",(root/"AGENTS.md").read_text())
+            self.assertEqual({r["status"] for r in install.install(root,ROOT,check=True,manifest=MANIFEST)},{"current"})

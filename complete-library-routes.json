@@ -2009,7 +2009,8 @@
   {
     "target": "Workflows/framerudiments-scene-structure-morph.md",
     "source": "workflows/framerudiments-scene-structure-morph.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/5bda253-scene-bridge/workflows/framerudiments-scene-structure-morph.md"
   },
   {
     "target": "Tools/scene_morph_plan.py",

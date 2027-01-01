@@ -1442,7 +1442,8 @@
   {
     "target": "Workflows/framerudiments-scene-structure-morph.md",
     "source": "workflows/framerudiments-scene-structure-morph.md",
-    "mode": "copy"
+    "mode": "copy",
+    "previous_source": "previous/5bda253-scene-bridge/workflows/framerudiments-scene-structure-morph.md"
   },
   {
     "target": "Tools/scene_morph_plan.py",
@@ -1454,6 +1455,7 @@
     "source": "rules/scene-structure-morph.md",
     "mode": "insert",
     "anchor": "## Author musical transitions and effects in beat units",
-    "identity": "## Route scene-to-scene structure morphs through prepared bridges"
+    "identity": "## Route scene-to-scene structure morphs through prepared bridges",
+    "previous_source": "previous/5bda253-scene-bridge/rules/scene-structure-morph.md"
   }
 ]
