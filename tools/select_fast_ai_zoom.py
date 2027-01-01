@@ -79,7 +79,8 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
             "recipe":"raised-cosine-2beat-native-detail-v1","overscan_linear":2,
             "supersample":2,"structure":{"family":"sd-turbo","native_full_resolution_tiles":True},
             "detail":{"family":"sd-turbo","native_full_resolution_tiles":True,"controlnet_applied":False},
-            "actual_native_full_field_plan_required":True,"requires_actual_review":True
+            "actual_native_full_field_plan_required":True,"requires_actual_review":True,
+            "assembly_profile":"global-order-float32-quantized-stripes-v1","assembly_guard_required":True
         }) if not fallback_reason else {
             "recipe": "explicit_artist_legacy_registered_override",
             "reason": fallback_reason, "requires_separate_actual_proof": True,
@@ -107,7 +108,7 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
                 if "python_api" in cmd:
                     cmd["python_api"]["generation"]="rastermoves.refinement.fast_native_recipe.run_native_tile_batch"
                     cmd["python_api"]["native_fast_plan"]="rastermoves.refinement.fast_native_recipe.plan_native_fast_field"
-                    cmd["python_api"]["native_fast_assembly"]="rastermoves.refinement.fast_native_recipe.assemble_native_stage"
+                    cmd["python_api"]["native_fast_assembly"]="framerudiments.native_field_assembly.assemble_native_zoom_stage"
                     cmd["python_api"]["native_fast_create_backend"]="rastermoves.refinement.fast_native_recipe.create_native_fast_backend"
             if require_native_runtime or any(native_requests):
                 require_native(native)

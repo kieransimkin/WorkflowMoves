@@ -16,6 +16,26 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = "fast-ai-zoom-routes.json"
 
 class FastAIZoom(unittest.TestCase):
+    def test_named_default_requires_frame_owned_striped_native_assembly(self):
+        sys.path.insert(0,str(ROOT/"tools"))
+        try:
+            import fast_ai_zoom_native as native
+            from unittest.mock import patch
+            runtime={"available":True,"rastermoves":{"python":"rm-python"},"framerudiments":{"python":"fr-python"}}
+            expected="global-order-float32-quantized-stripes-v1"
+            profile={"profile":"raised-cosine-2beat-native-detail-v1","assembly_profile":expected}
+            binding={"profile":expected,"provider":expected,"callable":True}
+            with patch.object(native,"_json_command",side_effect=[profile.copy(),binding]):
+                self.assertEqual(native.native_fast_profile(runtime)["frame_owned_assembly"],binding)
+            with patch.object(native,"_json_command",return_value={"profile":profile["profile"]}):
+                with self.assertRaisesRegex(ValueError,"no fallback"):
+                    native.native_fast_profile(runtime)
+            with patch.object(native,"_json_command",side_effect=[profile.copy(),{"profile":"legacy"}]):
+                with self.assertRaisesRegex(ValueError,"FrameRudiments"):
+                    native.native_fast_profile(runtime)
+        finally:
+            sys.path.pop(0)
+
     def test_default_and_complete_discovery_install_real_selector(self):
         rows = json.loads((ROOT / MANIFEST).read_text(encoding="utf-8"))
         self.assertEqual(len(rows), 7)

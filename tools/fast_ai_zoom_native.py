@@ -400,12 +400,27 @@ def native_fast_profile(native):
     script = """
 import json
 from rastermoves.refinement.fast_native_recipe import fast_native_depth_recipe
+from rastermoves.refinement.disk_backed_field import ASSEMBLY_PROFILE
 print(json.dumps({'profile':'raised-cosine-2beat-native-detail-v1',
+                  'assembly_profile':ASSEMBLY_PROFILE,
                   'first_seven_depths':[fast_native_depth_recipe(i) for i in range(1,8)]}))
 """
     result=_json_command([native["rastermoves"]["python"],"-B","-c",script])
     if result.get("profile")!="raised-cosine-2beat-native-detail-v1":
         raise ValueError("Actual native fast generation recipe unavailable")
+    expected="global-order-float32-quantized-stripes-v1"
+    if result.get("assembly_profile")!=expected:
+        raise ValueError("Actual RasterMoves bounded source assembly unavailable; no fallback")
+    assembly_script = """
+import json
+from framerudiments.native_field_assembly import ASSEMBLY_PROFILE, assemble_native_zoom_stage
+from rastermoves.refinement.disk_backed_field import ASSEMBLY_PROFILE as rm_profile
+print(json.dumps({'profile':ASSEMBLY_PROFILE,'provider':rm_profile,'callable':callable(assemble_native_zoom_stage)}))
+"""
+    assembly=_json_command([native["framerudiments"]["python"],"-B","-c",assembly_script])
+    if assembly!={"profile":expected,"provider":expected,"callable":True}:
+        raise ValueError("Actual FrameRudiments bounded assembly entrypoint/provider unavailable")
+    result["frame_owned_assembly"]=assembly
     return result
 
 

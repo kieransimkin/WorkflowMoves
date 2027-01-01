@@ -419,3 +419,9 @@ via `render_output`; no resized preview, no new native calls during render.
 Actual full-source native receipts, geometry, manual motif/transition
 review and final encoded proof remain mandatory. A successful synthetic
 strip/cache/budget proof is never actual production acceptance.
+
+## Default bounded native field assembly
+
+For actual structure and detail field assembly, call FrameRudiments `framerudiments.native_field_assembly.assemble_native_zoom_stage` with an actual per-stripe physical guard and the exact RasterMoves native stage receipt vector. Require the installed compatible `global-order-float32-quantized-stripes-v1` provider; no monolithic fallback or silent installation. RasterMoves owns the exact complementary overlap, globally ordered float32 sum and RGB8 quantization in at most 512-row stripes. A proven matched baseline/condition/native triplet uses the same pre-overlap static residual and retains all physical, native, hard geometry and temporal/visual checks.
+
+At full 15360x8640 overscan the three float32 accumulators shrink from 4,777,574,400 bytes to at most 283,115,520 bytes. Full-size byte-equivalence and measured memory on one runtime support the method, not a universal memory threshold. Measure the actual current stage/runtime, preserve original model checks, exact source and failed receipts, and never resume an unmatched native intent or claim a successful source from a partial stripe. FrameRudiments remains the stage owner and publisher, not a duplicate RasterMoves implementation.
