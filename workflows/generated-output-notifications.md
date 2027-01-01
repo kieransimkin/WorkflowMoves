@@ -48,6 +48,22 @@ never claim visible popup without observation. No historical replay, duplicate
 assets, fabricated progress, or generation rerun to recover a missed alert.
 
 
+For FrameRudiments native zoom workers, prefer the actual selected runtime's
+`framerudiments.native_stage_progress` publisher
+([contract](https://github.com/kieransimkin/FrameRudiments/blob/main/docs/native-stage-progress.md)).
+Probe the module in the real producer interpreter before work; a durable
+worker may generate valid tiles without importing VibeFlow at all.
+The FrameRudiments parent orchestrator supplies the verified ordered
+terminal receipt hashes and immutable plan/attempt identity at measured
+new structure and detail checkpoints. Use a separate field-assembly and
+field-review stage; a 299/299 detail tile event is not a completed/accepted
+layer. An accepted final asset still uses the normal owning asset
+publisher. Never announce old states as live generation, regenerate
+tiles just to show them, or duplicate an existing native notification.
+If this capability is absent in the selected release, use the existing
+verified observer below only where it genuinely applies and report the
+missing producer integration. Do not silently swap runtimes.
+
 For a verified current non-notifying checkpointed native controller, import
 `AcceptedCheckpointObserver` from `Tools/WorkflowMoves/notify_generated_outputs.py`.
 Run one lightweight observer from the compatible native IPC interpreter, outside
