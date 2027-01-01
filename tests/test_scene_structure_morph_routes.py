@@ -41,6 +41,9 @@ class SceneMorphRoutes(unittest.TestCase):
             self.assertNotEqual(subprocess.run(cmd+["--count","7"],capture_output=True).returncode,0)
             text=(root/"Workflows/framerudiments-scene-structure-morph.md").read_text()
             self.assertIn("edge_mesh_morph",text)
+            self.assertIn("mesh_match_mode",text)
+            self.assertIn("edge_mesh_strong_morph",text)
+            self.assertIn("bidirectional pixel constraints",text)
             self.assertIn("Do not generate intermediate scene images",text)
             self.assertIn("bunch on the same detected structural line",text)
             # Exact old workflow and old managed discovery block upgrade,
@@ -53,4 +56,18 @@ class SceneMorphRoutes(unittest.TestCase):
             install.install(root,ROOT,manifest=MANIFEST)
             self.assertIn("CUSTOM",(root/"AGENTS.md").read_text())
             self.assertIn("edge_mesh_morph",(root/"AGENTS.md").read_text())
+            self.assertEqual({r["status"] for r in install.install(root,ROOT,check=True,manifest=MANIFEST)},{"current"})
+
+    def test_prior_continuous_mesh_install_upgrades_without_user_changes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            (root/"Workflows").mkdir()
+            old=ROOT/"previous/5df307b-edge-mesh"
+            (root/"Workflows/framerudiments-scene-structure-morph.md").write_bytes(
+                (old/"workflows/framerudiments-scene-structure-morph.md").read_bytes())
+            managed=(old/"rules/scene-structure-morph.md").read_text()
+            (root/"AGENTS.md").write_text("CUSTOM\n"+managed+"\n## Author musical transitions and effects in beat units\n")
+            self.assertEqual({r["status"] for r in install.install(root,ROOT,check=True,manifest=MANIFEST)},{"pending"})
+            install.install(root,ROOT,manifest=MANIFEST)
+            self.assertIn("CUSTOM",(root/"AGENTS.md").read_text())
             self.assertEqual({r["status"] for r in install.install(root,ROOT,check=True,manifest=MANIFEST)},{"current"})
