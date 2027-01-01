@@ -22,8 +22,14 @@ and `framerudiments.edge_mesh_morph.EdgeMeshMorph` callable; version text
 alone is insufficient. No model downloads or generated in-between images.
 
 - Detect multi-scale contour structure in both images, adapt a common handle
-  grid to the global and local edge distributions, and jointly fit corresponding
-  endpoint handles with measured contour orientation/strength and motion priors.
+  grid to the global and local edge distributions. Choose `mesh_match_mode: network`
+  with 16 mesh cells as the default. Every detected edge point participates in the
+  bidirectional pixel constraints; many-to-one mappings are allowed. The legacy
+  `local` mode remains available for reproducing earlier approved renders.
+- For extra-strong structural motion, select `edge_mesh_strong_morph`. It transports
+  broad and medium contrast structures first, then matches the complete fine-edge
+  network in the shared deformed coordinate space. This is a separate effect;
+  preserve the ordinary continuous mesh, region occlusion, and earlier reveals.
 - Where a grid cell has no nearby edge, search farther. Permit multiple handles
   to bunch on the same detected structural line rather than forcing an evenly
   distributed grid. Relax only the handles involved in potentially collapsed or
@@ -50,10 +56,19 @@ Use the effect graph's native two-input transition, for example:
 
 ```json
 {"id":"scene","type":"transition","inputs":["start","end"],
- "transition_style":"edge_mesh_morph","mesh_cells":12,
+ "transition_style":"edge_mesh_morph","mesh_match_mode":"network","mesh_cells":16,
  "timing":{"clock":"continuous","start_beat":0,"duration_beats":4,"preset":"linear"}}
 ```
 
+When the user asks for Strong Structure Morph, select the separate native style:
+
+```json
+{"id":"scene","type":"transition","inputs":["start","end"],
+ "transition_style":"edge_mesh_strong_morph","mesh_cells":16,
+ "timing":{"clock":"continuous","start_beat":0,"duration_beats":4,"preset":"linear"}}
+```
+
+For a direct preview, use `EdgeMeshMorph(start, end, cells=16, match_mode="strong")`.
 An optional static `mesh_landmarks` list contains paired normalized points
 `{"from":[x,y],"to":[x,y]}`; use reviewed points rather than arbitrary
 positions unrelated to contours. For explicitly requested occlusion, route
@@ -66,7 +81,7 @@ transition:
  "timing":{"clock":"continuous","start_beat":0,"duration_beats":4,"preset":"linear"}}
 ```
 
-For bounded native previews instantiate `EdgeMeshMorph(start, end, cells=12)`
+For bounded native previews instantiate `EdgeMeshMorph(start, end, cells=16, match_mode="network")`
 once, or provide both region masks with `occlusion=True`. Render each exact
 frame progress; use `report()` and `vertices(progress)` to audit fit. The mesh
 is independent of frame order. Static configuration and continuous progress
@@ -80,7 +95,8 @@ Render a small 60fps silent side-by-side comparison with a plain crossfade and
 a mesh overlay first. Inspect the entire sequence and intermediate frames:
 moving matched contours, bunched handles and coherent masked occlusion, no folds, no
 transparent cracks, exact endpoints, no stages or centre reveal. Record measured
-edge-fit distances, handle movement, repeated contour assignment, continuous
+edge-fit distances, full bidirectional pixel coverage, coarse and final handle
+motion, repeated contour assignment, continuous
 minimum-area proof, visibility behavior and residual ghosting. Tighten or
 refine correspondences when visual structure still does not match; do not
 assume an edge-proximity metric proves semantic correspondence.
