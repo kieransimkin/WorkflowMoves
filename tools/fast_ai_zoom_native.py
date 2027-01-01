@@ -17,6 +17,9 @@ FR_COVERAGE = "framerudiments.registered-overscan-coverage/1"
 RM_SCHEMA = "rastermoves.registered-overscan/v1"
 MARKER = "WORKFLOWMOVES_NATIVE_OVERSCAN:"
 MAX_JSON = 16*1024*1024
+CAMERA_PROFILE = "raised-cosine-2beat-smooth-pan-v2"
+GENERATION_PROFILE = "raised-cosine-2beat-native-detail-swept-pan-v2"
+LEGACY_GENERATION_PROFILE = "raised-cosine-2beat-native-detail-v1"
 
 FR_PROBE = r"""
 import hashlib, json, inspect
@@ -385,12 +388,12 @@ from framerudiments.musical_timing import MusicalTiming
 from framerudiments.timeline import BeatClock
 fps,bpm=map(float,sys.argv[1:])
 clock=fast_zoom_clock(fps=fps,timing=MusicalTiming(BeatClock(bpm=bpm),fps))
-if clock.get('recipe_profile')!='raised-cosine-2beat-v1':
+if clock.get('recipe_profile')!='raised-cosine-2beat-smooth-pan-v2':
     raise ValueError('Required named fast recipe unavailable')
 print(json.dumps(clock))
 """
     value=_json_command([python or sys.executable,"-B","-c",script,str(fps),str(bpm)])
-    if value.get("recipe_profile")!="raised-cosine-2beat-v1" or value["hold_end_frame"]!=value["apex_frame"]:
+    if value.get("recipe_profile")!=CAMERA_PROFILE or value["hold_end_frame"]!=value["apex_frame"]:
         raise ValueError("Named eased two-beat clock unavailable")
     return value
 
@@ -399,14 +402,14 @@ def native_fast_profile(native):
     require_native(native)
     script = """
 import json
-from rastermoves.refinement.fast_native_recipe import fast_native_depth_recipe
+from rastermoves.refinement.fast_native_recipe import fast_native_depth_recipe, PROFILE, SweptNativeFieldGeometry
 from rastermoves.refinement.disk_backed_field import ASSEMBLY_PROFILE
-print(json.dumps({'profile':'raised-cosine-2beat-native-detail-v1',
+print(json.dumps({'profile':PROFILE, 'swept_geometry': callable(SweptNativeFieldGeometry),
                   'assembly_profile':ASSEMBLY_PROFILE,
                   'first_seven_depths':[fast_native_depth_recipe(i) for i in range(1,8)]}))
 """
     result=_json_command([native["rastermoves"]["python"],"-B","-c",script])
-    if result.get("profile")!="raised-cosine-2beat-native-detail-v1":
+    if result.get("profile")!=GENERATION_PROFILE or result.get("swept_geometry") is not True:
         raise ValueError("Actual native fast generation recipe unavailable")
     expected="global-order-float32-quantized-stripes-v1"
     if result.get("assembly_profile")!=expected:
@@ -415,10 +418,13 @@ print(json.dumps({'profile':'raised-cosine-2beat-native-detail-v1',
 import json
 from framerudiments.native_field_assembly import ASSEMBLY_PROFILE, assemble_native_zoom_stage
 from rastermoves.refinement.disk_backed_field import ASSEMBLY_PROFILE as rm_profile
-print(json.dumps({'profile':ASSEMBLY_PROFILE,'provider':rm_profile,'callable':callable(assemble_native_zoom_stage)}))
+from framerudiments.smooth_fast_pan import PROFILE, SmoothFastPanCamera, swept_pan_requirements
+from framerudiments.detail_following_zoom import expanded_swept_plan
+print(json.dumps({'profile':ASSEMBLY_PROFILE,'provider':rm_profile,'callable':callable(assemble_native_zoom_stage),
+                  'camera_profile': PROFILE,'swept_api':all(map(callable,(SmoothFastPanCamera,swept_pan_requirements,expanded_swept_plan)))}))
 """
     assembly=_json_command([native["framerudiments"]["python"],"-B","-c",assembly_script])
-    if assembly!={"profile":expected,"provider":expected,"callable":True}:
+    if assembly!={"profile":expected,"provider":expected,"callable":True,"camera_profile":CAMERA_PROFILE,"swept_api":True}:
         raise ValueError("Actual FrameRudiments bounded assembly entrypoint/provider unavailable")
     result["frame_owned_assembly"]=assembly
     return result
@@ -429,16 +435,16 @@ def native_fast_generation_plan(native,request_path):
     r=read_json(request_path)
     required={"parent_input","parent_zoom","parent_bounds","nominal_size","depth","structure_prompt","detail_prompt",
               "parent_sha256","model_identity","structure_seed","detail_seed","max_disk_bytes","max_working_bytes"}
-    if not required<=set(r) or set(r)-required-{"anchor","guide","overrides","override_reason"}:
+    if not required<=set(r) or set(r)-required-{"anchor","guide","overrides","override_reason","profile","sweep_receipt","parent_source_bounds","parent_source_size"}:
         raise ValueError("Unexpected named native generation plan fields")
-    if r.get("overrides") and (not isinstance(r.get("override_reason"),str) or not r["override_reason"].strip()):
+    if (r.get("overrides") or r.get("profile") == LEGACY_GENERATION_PROFILE) and (not isinstance(r.get("override_reason"),str) or not r["override_reason"].strip()):
         raise ValueError("Intentional generation default overrides require a recorded project reason")
     script = """
 from pathlib import Path
 import hashlib,json,sys
 from PIL import Image
 from rastermoves.refinement.overscan import OverscanGeometry,AdaptiveOverscanGeometry
-from rastermoves.refinement.fast_native_recipe import plan_native_fast_field
+from rastermoves.refinement.fast_native_recipe import plan_native_fast_field, SweptNativeFieldGeometry
 r=json.loads(sys.argv[1])
 p=Path(r.pop('parent_input'))
 with p.open('rb') as f:
@@ -446,11 +452,28 @@ with p.open('rb') as f:
         raise ValueError('Accepted native parent hash differs')
     f.seek(0)
     with Image.open(f) as im:
-        if im.mode!='RGB' or list(im.size)!=r['nominal_size']:
+        if im.mode!='RGB' or list(im.size)!=r.get('parent_source_size',r['nominal_size']):
             raise ValueError('Accepted actual native parent RGB size differs')
 z,b,s=r.pop('parent_zoom'),tuple(r.pop('parent_bounds')),tuple(r.pop('nominal_size'))
 anchor=r.pop('anchor',None)
 geo=OverscanGeometry(z,b,s) if anchor is None else AdaptiveOverscanGeometry(z,b,s,z*2,tuple(anchor))
+receipt_path=r.pop('sweep_receipt',None)
+parent_source_bounds=r.pop('parent_source_bounds',None); parent_source_size=r.pop('parent_source_size',None)
+if receipt_path:
+    with Path(receipt_path).open('rb') as f:
+        data=f.read(16*1024*1024+1)
+    if len(data)>16*1024*1024: raise ValueError('Oversized sweep receipt')
+    receipt=json.loads(data)
+    field=receipt['fields'][r['depth']]
+    extensions=tuple(field['extension_pixels_ltrb'])
+    if any(extensions) or parent_source_bounds is not None:
+        if parent_source_bounds is None or parent_source_size is None:
+            raise ValueError('Exact registered source full bounds/size required for swept field')
+        geo=SweptNativeFieldGeometry(geo,extensions,tuple(parent_source_bounds),tuple(parent_source_size),
+                                     tuple(field['required_full_bounds']))
+    r['sweep_receipt']=receipt
+elif parent_source_bounds is not None or parent_source_size is not None:
+    raise ValueError('Actual expanded parent source requires sweep receipt')
 reason=r.pop('override_reason',None)
 plan=plan_native_fast_field(geo,**r)
 if reason:plan['project_override_reason']=reason
@@ -464,17 +487,17 @@ def native_bounded_display_budget(native,request_path):
     require_native(native)
     r=read_json(request_path)
     required={"fields","max_display_bytes","max_working_bytes"}
-    if not required<=set(r) or set(r)-required-{"stripe"}:
+    if not required<=set(r) or set(r)-required-{"stripe","sweep_receipt_sha256"}:
         raise ValueError("Unexpected bounded display request fields")
     script = """
 import json,sys
 from framerudiments.raster_overscan_zoom import OverscanDepth,_from_xywh
-from framerudiments.detail_following_zoom import PannedOverscanPlan
+from framerudiments.detail_following_zoom import PannedOverscanPlan,SweptPannedOverscanPlan
 from framerudiments.bounded_integrated import bounded_display_budget
 r=json.loads(sys.argv[1]);fields=r['fields']
 ds=tuple(OverscanDepth(x['ordinal'],x['zoom'],_from_xywh(x['nominal_bounds']),
     _from_xywh(x['full_bounds']),tuple(x['output_size']),tuple(x['nominal_crop'])) for x in fields)
-p=PannedOverscanPlan(ds,())
+p=SweptPannedOverscanPlan(ds,(),r['sweep_receipt_sha256']) if 'sweep_receipt_sha256' in r else PannedOverscanPlan(ds,())
 budget=bounded_display_budget(p,stripe=r.get('stripe',32))
 if budget['required_disk_bytes']>r['max_display_bytes'] or budget['required_working_bytes']>r['max_working_bytes']:
     raise ValueError('Explicit bounded display budget insufficient')
@@ -483,3 +506,41 @@ print(json.dumps({'schema':'workflowmoves.bounded-display-budget/1','geometry_on
 """
     return _json_command([native["framerudiments"]["python"],"-B","-c",script,json.dumps(r)],
                          "workflowmoves.bounded-display-budget/1")
+
+def native_smooth_pan_preflight(native, request_path):
+    """Plan exact swept camera coverage before native generation, not acceptance."""
+    require_native(native)
+    r=read_json(request_path)
+    if not {"fields","clock","aspect"}<=set(r) or set(r)-{"fields","clock","aspect","peak_zoom","segments","reuse_existing","handoff_zoom"}:
+        raise ValueError("Unexpected smooth pan request fields")
+    if "reuse_existing" in r and type(r["reuse_existing"]) is not bool:
+        raise ValueError("Explicit reuse_existing must be boolean")
+    script = """
+import json,sys
+from framerudiments.raster_overscan_zoom import OverscanDepth,_from_xywh
+from framerudiments.detail_following_zoom import PannedOverscanPlan,expanded_swept_plan
+from framerudiments.integrated_full_field import IntegratedFieldPlan
+from framerudiments.smooth_fast_pan import (PROFILE,SmoothFastPanCamera,swept_pan_requirements,select_reused_smooth_pan)
+r=json.loads(sys.argv[1])
+if r['clock'].get('recipe_profile')!=PROFILE: raise ValueError('Exact new camera recipe required')
+ds=tuple(OverscanDepth(x['ordinal'],x['zoom'],_from_xywh(x['nominal_bounds']),_from_xywh(x['full_bounds']),
+                        tuple(x['output_size']),tuple(x['nominal_crop'])) for x in r['fields'])
+p=PannedOverscanPlan(ds,());ip=IntegratedFieldPlan(p,r.get('handoff_zoom',1.25))
+opts=dict(aspect=r['aspect'],peak_zoom=r.get('peak_zoom'),segments=r.get('segments'))
+if r.get('reuse_existing',False):
+    camera,result=select_reused_smooth_pan(ip,r['clock'],**opts)
+else:
+    camera=SmoothFastPanCamera(p,r['clock'],**opts)
+    result={'selected':swept_pan_requirements(ip,camera),'requires_visual_review':True}
+receipt=result['selected']
+if receipt['existing_geometry_covers']:
+    result['planned_fields']=p.manifest()
+elif not any(receipt['fields'][0]['extension_pixels_ltrb']):
+    result['planned_fields']=expanded_swept_plan(ip,receipt).manifest()
+else:
+    result['requires_real_wider_root']=True
+result.update(schema='workflowmoves.smooth-fast-pan-preflight/1',geometry_only=True,render_ready=False)
+print(json.dumps(result))
+"""
+    return _json_command([native["framerudiments"]["python"],"-B","-c",script,json.dumps(r)],
+                         "workflowmoves.smooth-fast-pan-preflight/1")

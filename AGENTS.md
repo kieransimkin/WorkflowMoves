@@ -30,6 +30,10 @@ Downloaded model weights and model caches belong under `models/` in the owning D
 Fast, rapid, beat-bounce and one-beat push/pull requests, or an authored leg
 of two seconds or less, must discover the `render-fast-ai-zoom` skill and
 `workflows/framerudiments-fast-ai-zoom.md` before choosing the display recipe.
+For new fast AI zooms start with the independent-time smooth C2 detail-following
+camera, plan exact swept native full-field coverage before final inference,
+and record all explicit reuse/expansion decisions. Preserve authored/frozen
+profiles; no silent fallback.
 Check the actual camera cadence, the 216° shutter/exposure integration and the
 nine-frame apex focus return. For a new fast AI zoom, default to true 2×
 linear world overscan, compatible whole-field SD1.5 Canny conditioning,

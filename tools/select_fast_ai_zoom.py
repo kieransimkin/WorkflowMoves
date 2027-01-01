@@ -6,7 +6,7 @@ import math
 
 from fast_ai_zoom_preflight import REFERENCE, validate_proof
 from fast_ai_zoom_native import (NATIVE_PROOF_SCHEMA, commands, discover, native_camera_proof,
-    native_layer_dry_run, native_plan, native_target_plan, native_beat_clock, native_fast_profile, native_fast_generation_plan, native_bounded_display_budget, read_json, require_native, validate_native_proof)
+    native_layer_dry_run, native_plan, native_target_plan, native_beat_clock, native_fast_profile, native_fast_generation_plan, native_bounded_display_budget, read_json, require_native, validate_native_proof, native_smooth_pan_preflight, CAMERA_PROFILE, GENERATION_PROFILE, LEGACY_GENERATION_PROFILE)
 
 def select(*, fps: float, push_frames: int, pull_frames: int | None,
            hold_frames: int, wide_zoom: float, peak_zoom: float,
@@ -16,7 +16,9 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
            native_plan_request: str | None = None, native_layer_request: str | None = None,
            native_camera: str | None = None, target_request: str | None = None, bpm: float | None = None,
            native_fast_generation_request: str | None = None, generation_profile: str | None = None,
-           native_display_request: str | None = None) -> dict:
+           native_display_request: str | None = None, native_smooth_pan_request: str | None = None) -> dict:
+    if generation_profile == LEGACY_GENERATION_PROFILE and not fallback_reason:
+        frozen = True
     if not math.isfinite(fps) or fps <= 0:
         raise ValueError("fps must be finite and positive")
     recipe_clock = None
@@ -61,6 +63,8 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
         "changes_camera_or_generation": False,
         "workflow": "Workflows/framerudiments-fast-ai-zoom.md",
     }
+    if generation_profile == LEGACY_GENERATION_PROFILE and frozen:
+        result["explicit_preserved_generation_profile"] = generation_profile
     if recipe_clock:
         result["camera_recipe"] = recipe_clock
     if profile == "fast_ai_zoom":
@@ -68,18 +72,18 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
             raise ValueError("explicit fallback must be reviewed separately from overscan proof")
         if fallback_reason is not None and not fallback_reason.strip():
             raise ValueError("explicit artist fallback requires a reason")
-        if generation_profile not in (None,"legacy-canny","raised-cosine-2beat-native-detail-v1"):
+        if generation_profile not in (None,"legacy-canny",GENERATION_PROFILE,LEGACY_GENERATION_PROFILE):
             raise ValueError("Unknown generation profile")
         legacy = generation_profile=="legacy-canny" or native_layer_request is not None or proof is not None
-        if generation_profile=="raised-cosine-2beat-native-detail-v1" and legacy:
+        if generation_profile==GENERATION_PROFILE and legacy:
             raise ValueError("Legacy native layer/proof cannot qualify the named full native generation route")
         if native_fast_generation_request and legacy:
             raise ValueError("Named native tiled plan is distinct from explicit legacy route")
         result["generation"] = (REFERENCE if legacy else {
-            "recipe":"raised-cosine-2beat-native-detail-v1","overscan_linear":2,
+            "recipe":GENERATION_PROFILE,"overscan_linear":2,
             "supersample":2,"structure":{"family":"sd-turbo","native_full_resolution_tiles":True},
             "detail":{"family":"sd-turbo","native_full_resolution_tiles":True,"controlnet_applied":False},
-            "actual_native_full_field_plan_required":True,"requires_actual_review":True,
+            "actual_native_full_field_plan_required":True,"camera_first_swept_field_required":True,"requires_actual_review":True,
             "assembly_profile":"global-order-float32-quantized-stripes-v1","assembly_guard_required":True
         }) if not fallback_reason else {
             "recipe": "explicit_artist_legacy_registered_override",
@@ -88,13 +92,16 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
         if not legacy and not fallback_reason:
             result["recipe_starting_point"] = {
                 "required_for_new_fast_zoom": True,
-                "camera_profile": "raised-cosine-2beat-v1",
-                "generation_profile": "raised-cosine-2beat-native-detail-v1",
+                "camera_profile": CAMERA_PROFILE,
+                "generation_profile": GENERATION_PROFILE,
                 "camera_guide": "https://github.com/kieransimkin/FrameRudiments/blob/main/docs/eased-fast-zoom-replay.md",
                 "generation_guide": "https://github.com/kieransimkin/RasterMoves/blob/main/docs/fast-native-full-field-recipe.md",
                 "override_policy": "Resolve complete paired defaults first; record intentional project deviations and reason; preserve explicit legacy/frozen jobs",
+                "pan_policy": {"preferred":"independent-time-quintic-v1","default_window_seconds":37/60,
+                               "reuse_candidates":["verified-wide-time-quintic-reuse-v1","verified-bounded-depth-hermite-reuse-v1"],
+                               "dense_samples_per_frame":100,"require_real_swept_fields":True,"never_silent_legacy":True},
             }
-        native_requests = (native_plan_request, native_layer_request, native_camera, target_request,native_fast_generation_request,native_display_request)
+        native_requests = (native_plan_request, native_layer_request, native_camera, target_request,native_fast_generation_request,native_display_request,native_smooth_pan_request)
         if fallback_reason and (require_native_runtime or any(native_requests)):
             raise ValueError("explicit artist override is separate from native overscan execution")
         if not fallback_reason:
@@ -128,6 +135,8 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
                 result["native_plan"] = native_plan(native,native_plan_request)
             if native_layer_request:
                 result["native_layer_dry_run"] = native_layer_dry_run(native,native_layer_request)
+            if native_smooth_pan_request:
+                result["smooth_pan_preflight"] = native_smooth_pan_preflight(native,native_smooth_pan_request)
             if native_camera:
                 result["native_camera_geometry"] = native_camera_proof(native,native_camera)
             result["target_policy"] = {"mode":"detail_following_unless_locked","requires_actual_review":True}
@@ -167,7 +176,7 @@ def select(*, fps: float, push_frames: int, pull_frames: int | None,
         result["qa"] = ["fixed_viewport_detail_zoom_local_patch_comparison",
                         "encoded_crossings_and_reversal", "exact_sharp_apex",
                         "shared_wide_pixels", "preserve_authored_clock"]
-    elif proof or fallback_reason or require_native_runtime or native_plan_request or native_layer_request or native_camera or target_request or native_fast_generation_request or generation_profile or native_display_request:
+    elif proof or fallback_reason or require_native_runtime or native_plan_request or native_layer_request or native_camera or target_request or native_fast_generation_request or (generation_profile and generation_profile != LEGACY_GENERATION_PROFILE) or native_display_request or native_smooth_pan_request:
         raise ValueError("overscan proof or fallback applies only to a new fast AI zoom")
     return result
 
@@ -193,7 +202,8 @@ def main() -> None:
     parser.add_argument("--native-camera", help="Actual fractional camera JSON; invoke native FR prove")
     parser.add_argument("--target-request", help="Actual accepted full field/hash/nominal geometry; read-only native target proposal")
     parser.add_argument("--native-fast-generation-request",help="Exact accepted parent and named full native tile generation plan")
-    parser.add_argument("--generation-profile",choices=("legacy-canny","raised-cosine-2beat-native-detail-v1"))
+    parser.add_argument("--generation-profile",choices=("legacy-canny",GENERATION_PROFILE,LEGACY_GENERATION_PROFILE))
+    parser.add_argument("--native-smooth-pan-request",help="Camera-first request, exact swept fields before native generation")
     parser.add_argument("--native-display-request",help="Actual registered field geometry and explicit bounded display resource budget")
     try:
         result = select(**vars(parser.parse_args()))
