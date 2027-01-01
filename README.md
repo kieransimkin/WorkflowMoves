@@ -1,5 +1,9 @@
 # WorkflowMoves
 
+For AI scene-to-scene structural morphs, use [the prepared bridge workflow](workflows/framerudiments-scene-structure-morph.md).
+Preview the guarded routes with `python install.py --root PROJECT --routes scene-structure-morph-routes.json --check`.
+
+
 [RasterMoves 0.8 and FrameRudiments](workflows/danceflow-runtime-versions.md#rastermoves-080-with-framerudiments) covers the wheel, the native CLI and the focused [installer routes](rastermoves-0-8-routes.json).
 
 Check the [18 tool releases](workflows/danceflow/capabilities/index.md). To preview every workflow, both skill locations and the lyric review helpers in a clean project, run `python install.py --root PROJECT --routes complete-library-routes.json --check` from the package root. Remove `--check` to install, then repeat the preview. Review local customisations separately. The [complete manifest](complete-library-routes.json) leaves starter selection to the runtime installer.

@@ -44,6 +44,17 @@ frozen jobs, raw model depths,
 timing and prompts; any alternate artist-approved path requires separate
 actual evidence, never automatic fallback.
 
+## Route scene-to-scene structure morphs through prepared bridges
+
+When the structure of one scene should physically become another, discover
+`Workflows/framerudiments-scene-structure-morph.md` and
+`Tools/scene_morph_plan.py` before choosing a transition. Generate and verify
+coherent intermediate scenes using both actual image references, recursively refine
+weak adjacent structures, then use the native FrameRudiments beat-timed
+`scene_morph_graph` with exact pinned endpoints. A crossfade or
+`structure_handoff` content-aware dissolve is a separate effect, not proof of
+a true scene morph. Never assume a prompt produced a valid bridge.
+
 ## Author musical transitions and effects in beat units
 
 For new music-synchronised transitions, effects, blends, fades, holds, cues and camera boundaries, follow `Workflows/beat-timed-transitions-and-effects.md`. Prefer beats, integral 16 ticks or 64 pips per beat (not MIDI PPQ) when BPM or a reliable beat map is known; prefer the exact source-bound variable StemLab grid with an explicit source/excerpt/repeat anchor. Use one explicit unit per value, resolve actual endpoints and preserve existing authored numeric/frozen jobs, explicitly requested clock durations and physical shutter, measured and resource clocks. Do not guess BPM or phase or claim unsupported native fields; check the actual installed runtime, then verify rendered boundaries.

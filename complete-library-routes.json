@@ -2005,5 +2005,15 @@
     "source": "skills/render-recursive-semantic-pyramid/SKILL.md",
     "target": ".agents/skills/render-recursive-semantic-pyramid/SKILL.md",
     "mode": "copy"
+  },
+  {
+    "target": "Workflows/framerudiments-scene-structure-morph.md",
+    "source": "workflows/framerudiments-scene-structure-morph.md",
+    "mode": "copy"
+  },
+  {
+    "target": "Tools/scene_morph_plan.py",
+    "source": "tools/scene_morph_plan.py",
+    "mode": "copy"
   }
 ]
