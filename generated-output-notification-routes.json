@@ -3,15 +3,20 @@
     "source": "workflows/generated-output-notifications.md",
     "target": "Workflows/generated-output-notifications.md",
     "mode": "copy",
-    "previous_sources": ["previous/54200eb-native-notification-preflight/workflows/generated-output-notifications.md",
-      "previous/1535b07-accepted-checkpoint-observer/workflows/generated-output-notifications.md"]
+    "previous_sources": [
+      "previous/54200eb-native-notification-preflight/workflows/generated-output-notifications.md",
+      "previous/1535b07-accepted-checkpoint-observer/workflows/generated-output-notifications.md",
+      "previous/d95556a-native-stage-progress/workflows/generated-output-notifications.md"
+    ]
   },
   {
     "source": "tools/notify_generated_outputs.py",
     "target": "Tools/WorkflowMoves/notify_generated_outputs.py",
     "mode": "copy",
-    "previous_sources": ["previous/54200eb-native-notification-preflight/tools/notify_generated_outputs.py",
-      "previous/1535b07-accepted-checkpoint-observer/tools/notify_generated_outputs.py"]
+    "previous_sources": [
+      "previous/54200eb-native-notification-preflight/tools/notify_generated_outputs.py",
+      "previous/1535b07-accepted-checkpoint-observer/tools/notify_generated_outputs.py"
+    ]
   },
   {
     "source": "rules/generated-output-notifications.md",

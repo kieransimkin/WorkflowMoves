@@ -383,7 +383,13 @@ Detail needs actual reviewed full structure. Disk-backed whole-field
 static residual and separable FFT avoid monolithic full-RAM arrays; preserve
 the monolithic 64MP gate. Verify exact assembled native output, actual
 geometry/temporal/visual admission and encoded source before declaring
-acceptance. Use genuine actual receipt notifications.
+acceptance. Use genuine actual receipt notifications. The parent
+FrameRudiments orchestrator owns measured structure-native, detail-native,
+field-assembly and field-review cues; RasterMoves owns its native generated
+outputs. At actual new verified checkpoint receipts use the selected
+runtime's `framerudiments.native_stage_progress` API where available, as
+described in `generated-output-notifications.md`. No complete layer claim
+until actual field review, and no replay of an earlier missed event.
 At 4K output, actual nominal 7680×4320 and full field15360×8640 give
 23×13=299 native tiles per pass, not an upscale-only preview or a
 production quality claim. Caller prompts, target coordinates and actual

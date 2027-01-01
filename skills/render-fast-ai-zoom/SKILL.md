@@ -28,6 +28,10 @@ a different default.
    `Workflows/generated-output-notifications.md` before direct native work.
    Probe actual producer IPC dependencies and register the owning VibeFlow
    producer if that entrypoint does not already emit verified notifications.
+   Prefer FrameRudiments' verified native-stage publisher at actual new
+   structure/detail receipt boundaries when present. Keep assembly and
+   field acceptance separate; check the tray receiver receipt, not just
+   the transmission. Do not rerun stages solely for notifications.
 2. Run the installed read-only `Tools/select_fast_ai_zoom.py` with actual
    frame rate, justified BPM for the named default (or authored frame durations), wide/peak zoom, and
    explicit fast intent if requested. Supply `--rastermoves-python` and
